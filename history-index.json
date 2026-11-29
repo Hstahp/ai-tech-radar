@@ -1,8 +1,272 @@
 {
-  "generated_at": "2026-11-28T00:01:14.583Z",
+  "generated_at": "2026-11-29T00:01:14.462Z",
   "days": 30,
-  "items_count": 328,
+  "items_count": 342,
   "items": [
+    {
+      "digest_date": "2026-11-29",
+      "key": "82d791fb8b445f867df4b900dafea46b4c644ccda7c50c31b996f86a13ddc4a8",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "e85bddad496113adefd6790acd261eb322b4c68bffec1c5cb6cab9cf04abdd46",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Gmail \"Send as\" ends January 2027",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "699839fb3828135a7babe8e1d4ad48fefbbe3dedbcbd3ae2ce647728a03fd256",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "1ac8a88a3f424e22459dcc11c1e4809fcb8094c3837140b371177be23717f805",
+      "title": "Nightmare mode: simulating disk failures",
+      "url": "https://antithesis.com/blog/2026/nightmare-mode",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Nightmare mode: simulating disk failures",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "124067d1f8103d8cd136adcdeca27d75039f7694739f888b8bfa75bb4a9a5466",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Hi HN - I made a small daily puzzle&#x2F;trivia&#x2F;real-world knowledge game where you have to drag the Venn diagram to match the data. It&#x27;s a test of your intuition about real-world stats and data! Please check it out:<p><a href=\"https:&#x2F;&#x2F;trost.co&#x2F;venndetta&#x2F;\" rel=\"nofollow",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "c6a43a45d7c87ff4c25c0957e52178a65329644f310cd8d926854ff4a7296941",
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "url": "https://pippin.chat/",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Hi guys,<p>Made a quick way of messaging your agents when you&#x27;re out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone&#x2F;tablet.<p>It&#x27;s free, no account is needed and it&#x2",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "bb7d17bdebf7d9e2a04799c631fc2d772d3726f035a4d5d8ec71c35a24f7500a",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "06b667dabc4ef3a8081840af3de7a6bc0ebdaac0e2d74bcfb31c399a3240217b",
+      "title": "Loom seamlessly combines weaving, knitting and braiding",
+      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Loom seamlessly combines weaving, knitting and braiding",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "1dfaec3ec05c58150569d55192e9dd63d773538b9538a91ee9e3f4c6ba416460",
+      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "url": "https://arxiv.org/abs/2611.34232",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps. On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points; the gap is uneven across platforms, with frontier models exceeding humans on Linux but trailing them by more than 25 points on iOS and macOS. These results indicate that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
+      "score": 0.608
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "f9a402f3d05b71e6287458cbf917739e32b24f2398e9e8e212465629dfb530d2",
+      "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+      "url": "https://arxiv.org/abs/2611.34051",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and modification directions during erasure, which yields non-normal erase operators whose directional gains accumulate across tokens, triggering exponential state growth even without new writes. To resolve this, we propose , employing symmetric erasure to ensure non-expansive state propagation and decay-regulated residual writing to preserve writing flexibility. Theoretically, we establish an O(T) upper bound on recurrent state growth while retaining chunkwise parallel computation. Experiments on ~1.6B parameter models show that  achieves stable training alongside improved long-context retrieval. Compared to GDN-2, it boosts the 128K average RULER score by 6.80 points in the recurrent setting and average accuracy across nine downstream tasks by 0.62 points in the hybrid setting.",
+      "score": 0.576
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "f6e9e53386579aa80adab164214d03ff98e702b8fdb04597bc512d9cfd822ab1",
+      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
+      "url": "https://arxiv.org/abs/2611.33885",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object should reappear, while its appearance must be recovered from earlier observations. We introduce LayoutRecall, a multi-round editor that stores and reuses appearance in the local coordinate systems of 3D boxes. Box-Surface Latent Memory retains image latents on box faces and retrieves them along rays in the target view. Geometry-Aligned Memory Conditioning supplies the retrieved tokens to a FLUX.2 editor using target-view positions, shared box-local embeddings, and object-wise attention. A correspondence loss encourages the editor to attend to matching observations during denoising. We also introduce LayoutLoop, a multi-round 3D layout-controlled image editing benchmark with calibrated layouts and designed revisits. We conduct extensive experiments on LayoutLoop and real-scene data to verify the ability of our method. The project page is at https://ykchizs.github.io/layoutrecall.github.io/.",
+      "score": 0.552
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "0d0c22525f2f3fc81bd91e4ed83816433119b15cf99cebad94746761c2193615",
+      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "url": "https://arxiv.org/abs/2611.34813",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable path to visual reasoning has not been tested against a symbolic alternative under the same conditions. We therefore pose the same tasks, with identical inputs, output specification and evaluator, to both media: rather than denoising pixels, a coding agent writes a program that renders the answer video, which an unmodified rule-based evaluator scores. On VBVR-Pro-Bench (Xu et al., 2026), a 500-instance suite spanning five cognitive categories with symbolic ground truth, the agent receives the same first frame and prompt as the video model, with no access to ground truth, metadata or generation models, and one attempt per instance. Three closed-model agents (Codex with gpt-6-astra, Claude Code with Fable 5.1 and Gemini CLI with Gemini 3.1 Pro) score 0.923, 0.894 and 0.893, each more than 0.22 above the strongest video model. Among 23 runnable open-weight models, the best, GLM-5, reaches 0.572, above all video models except the RL-trained one. Together, we show that for tasks whose solutions can be computed from a first frame and a prompt, program synthesis is currently a substantially more reliable route to visual reasoning than video generation. We further distinguish depictive programs, which navigate the image to recover a transferable scheme, from propositional programs, which operate on hard-coded values, revealing how visual reasoning unfolds in agent-written programs and what it implies for its nature of reasoning in general.",
+      "score": 0.552
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "809cf97dbbeca1541df381dd25f5dd60c6ef075b30b28734616d08d84540092c",
+      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+      "url": "https://arxiv.org/abs/2611.34693",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the response path. We introduce ShowNow, a fine-grained speculative streaming framework that uses computation available during playback to prepare action-conditioned futures before input arrives. Single-latent commitment enables frequent decisions, while configurable preparation covers one to eight actions. We construct a matched multi-future dataset to train alternative continuations from a common state; shared-history tree execution and fused commitment make their preparation efficient. On a single H100, our 5B model sustains 480p generation at 16 fps with eight prepared futures. In ViZDoom, the complete ShowNow deployment reduces median input-to-display latency from 620 to 208 ms relative to the native-block SolarWM-FT deployment. Matched-policy experiments reduce restart empty ticks from 1.56% to 0.09% (94%) and improve on-time responses to action changes. These results establish complementary roles for fine-grained commitment and advance preparation, with measured trade-offs in visual fidelity and long-horizon consistency. ShowNow turns playback-time computation into responsive visual interaction. Project: https://github.com/showlab/ShowNow.",
+      "score": 0.544
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "f41e96568ec9db1d4fb7b107010cc8c614a0beaf95cd2e6c9cda1062400bd9e9",
+      "title": "Revisiting LLMs as Context Engineers",
+      "url": "https://arxiv.org/abs/2611.30494",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM itself as the engineer that draws generalizable instructions or experiences from offline trials as context. Although these methods resemble how humans learn from experiences, it remains unclear when and how LLMs can engineer effective context from data. To answer the question, we first establish a benchmark composed of datasets with different reasoning patterns. We compared different LCE methods with different LLM families in 8B size, showing that there is no single winner for all tasks, even compared with simple baselines like chain-of-thought. Even when scaling model capabilities via more parameters or generation iterations, LCEs do not consistently boost existing performance. Across all datasets and models, the performance gains of LCEs are negatively correlated (r=-0.5, ple 0.05) with the diversity of the failure modes of reasoning trajectories. Investigating how LCEs work, we find that (1) the improvement in instruction adherence can explain some success of LCEs; (2) one major bottleneck is whether LLMs can extract effective experiences out of natively diverse failures. Through this study, we uncover the limited capabilities of LCEs in abstracting principled contexts from diverse failure modes and understand how LCEs work, providing guidelines for future work.",
+      "score": 0.536
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "0e3024095248d9735c5be4131ea38b14c52670855dc59b42254d4357c8fc27a9",
+      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+      "url": "https://arxiv.org/abs/2611.31619",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect. We call that quantity the resolution of a board and introduce Vernier, a tool that computes it from the files a board already publishes. Vernier also reports which entries a board cannot separate from its leader and whether its order changes when unrelated parties submit. GIFT-Eval resolves 6.8 rank places, and its displayed neighbours sit 0.91 apart. The ten places of its top ten hold fewer than two resolvable steps. fev-bench, Chronos Benchmark II and TIME show the same pattern: their resolution is 3.6 to 19 times the gap between neighbours. With each of its 2,554 series as an independent source, BOOM is the one board that resolves its top ten. Below the resolution the order depends on who else submitted: across four boards, rules that rank against the pool reversed 43 top-ten pairs with neither entry rerun, in one update in seven. Boards also do not record how much history a model receives. On 70 configurations, shortening it raised the error of three of four open models, two of them by 15%. We release Vernier, which runs this report with one command on any leaderboard that publishes per-dataset scores: https://github.com/therealram18/vernier",
+      "score": 0.536
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "f4d3618c1409abc07caf911e8e5587b70afe2169f26365cfdfa4c06ac2d4be01",
+      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+      "url": "https://arxiv.org/abs/2611.30723",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language modeling harder. Unified tokenizers combine both, but representing acoustic detail and linguistic content within a single feature space can cause interference between the two objectives, and existing approaches typically align acoustic representations to fixed semantic targets from a frozen teacher. We propose Bidirectionally Aligned Semantic-Acoustic Tokenization (BiSAT), a unified tokenization framework with separate acoustic and semantic branches aligned by a shared-index mechanism. This design learns acoustic and semantic representations in separate continuous spaces while producing a single discrete code sequence, and it jointly optimizes both encoders without relying on fixed semantic teacher targets. Based on BiSAT, we develop BiSAT-TTS, a zero-shot text-to-speech system comprising an autoregressive text-speech LM and a conditional flow-matching acoustic decoder. Reconstruction, downstream understanding, and diagnostic analyses show that BiSAT effectively preserves semantic and acoustic information in the code stream, performs well on in-the-wild and out-of-domain speech, and learns complementary codebook representations. The frozen-code understanding results also support its feasibility and potential for code-based reward modeling in reinforcement learning post-training. BiSAT-TTS performs comparably to state-of-the-art speech LM-based TTS baselines with less training data, further supporting BiSAT's effectiveness for speech language modeling. The audio demos are available at https://seekmind-lab.github.io/bisat-demo.",
+      "score": 0.528
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "9f8c1a12acbd04dacb9d0fd004d83aafe695817554b538da598c1f611c0de7de",
+      "title": "Red2076-arch/waifu2x-image-upscaler-windows",
+      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "score": 0.94
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "5f7194fcaceeca8070e57ba1d492c7f60d61b8248ea0ef47e430c225641a1009",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "a600b22c06f703e43e40b043cea95c4ad989c3a22eaeb4319b417ea4f0efac5d",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "13d84a0fbee445581fac9a31a1011e712df125f49ea67c1892fe2805b6d63e68",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "c43fa15a03d966955c636fa2f0a9784e9406a6c74f9c1ccac898d2f0bfe78cd8",
+      "title": "chanke17/KuroCat",
+      "url": "https://github.com/chanke17/KuroCat",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+      "score": 0.68
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "80e65bc0b0b7d278f8bb43fbf892c658a32f06990928650ae7a3905be9604599",
+      "title": "Moh4696/inkworks-skill",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "score": 0.616
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "6eacbfeb04929f952cc4bed72897f86b5a6ce8c7a2a90677c8fff8241d92817b",
+      "title": "EL4CTEO/shrink-anything",
+      "url": "https://github.com/EL4CTEO/shrink-anything",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
+      "score": 0.612
+    },
+    {
+      "digest_date": "2026-11-29",
+      "key": "cd7c829442ae16332e907291696a8ab31656f738e644c2c517ffa3e502ae772e",
+      "title": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "score": 0.54
+    },
     {
       "digest_date": "2026-11-28",
       "key": "fb8bde07edc4fdf07d67d31f6d649324e0c2995bdd9104102ebefb09b437be4d",
@@ -198,7 +462,7 @@
       "category": "repo",
       "section": "repo",
       "tags": null,
-      "purpose": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "purpose": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "score": 0.94
     },
     {
@@ -3500,116 +3764,6 @@
       "tags": null,
       "purpose": "🛡️ BLA (Blind LLM Agents) — Adversarial defense shield that protects binaries, Electron apps, JS bundles, Python, and WebAssembly against AI reverse-engineering agents like REA. Poison -> Exhaust -> Hallucinate.",
       "score": 0.94
-    },
-    {
-      "digest_date": "2026-10-30",
-      "key": "ff1ebca6f559787f35b4f41fc8c6c0fdbffee3c2f5e975856bdc2ce732778173",
-      "title": "Chained PHP2Shell exploit roots 25 servers, including US Government servers",
-      "url": "https://dreamgroup.com/blog/chained-php2shell-exploit-roots-25-servers",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Chained PHP2Shell exploit roots 25 servers, including US Government servers",
-      "score": 0.7476
-    },
-    {
-      "digest_date": "2026-10-30",
-      "key": "815e9f76383a90122a5efa264e464937c82e515631936c699eed9c27b99af25b",
-      "title": "LLM Voice",
-      "url": "https://martinfowler.com/bliki/LLM-Voice.html",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "LLM Voice",
-      "score": 0.702
-    },
-    {
-      "digest_date": "2026-10-30",
-      "key": "09b80fe03886ba3bba7fb7f536f9ac4d86318d029345f52c639cdee43c060b81",
-      "title": "What we know so far about Spain train crash",
-      "url": "https://www.bbc.com/news/articles/cm8xz7pkd0jjo",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "What we know so far about Spain train crash",
-      "score": 0.6396
-    },
-    {
-      "digest_date": "2026-10-30",
-      "key": "a1f8d24a51e36d46298d421e548d8eae69829234ac148f77efd2fa95ddfac22a",
-      "title": "Zombie stats: Where the numbers AI quotes come from",
-      "url": "https://trakkr.ai/trakkr-research/zombie-stats",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Zombie stats: Where the numbers AI quotes come from",
-      "score": 0.6388
-    },
-    {
-      "digest_date": "2026-10-30",
-      "key": "2cf1fb795ba0396c9bccccb3fef5e5568e0b47f7e5c2500057928a764f1aaa0e",
-      "title": "We ran AI agent swarms in Minecraft and Mindustry",
-      "url": "https://labs.ycombinator.com/projects/games/index.html",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "We ran AI agent swarms in Minecraft and Mindustry",
-      "score": 0.6108
-    },
-    {
-      "digest_date": "2026-10-30",
-      "key": "b96a53d108527e57771c8562434f5ba561d178c0aeda94b290d8cf9a44e05e32",
-      "title": "ZiChuanLan/agent-purge",
-      "url": "https://github.com/ZiChuanLan/agent-purge",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
-      "score": 0.89
-    },
-    {
-      "digest_date": "2026-10-30",
-      "key": "eea6fa6e160f5eae94af990d3bdb29c098c1f610c62220d598ce37b87226ffcd",
-      "title": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-10-30",
-      "key": "dd9400311fbaa81628b715293de179e48134843d00ac5b1be49bc2355cbd7c47",
-      "title": "t3dotgg/tstack",
-      "url": "https://github.com/t3dotgg/tstack",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "The agent skills I use every day. Works with Claude Code and Codex.",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-10-30",
-      "key": "413b56795fe49c36b52c96fda5508a8bb16c88b082e088af4c248ae4ee504644",
-      "title": "andyhuo520/digital-human-koubo",
-      "url": "https://github.com/andyhuo520/digital-human-koubo",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-10-30",
-      "key": "7836bad8e3afc7ed28762c5609e81c8189c9702076342569d5d6d35a7190b692",
-      "title": "DenisSergeevitch/ex-ussr-kinship-research",
-      "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
-      "score": 0.86
     }
   ]
 }
