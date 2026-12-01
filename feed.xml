@@ -1,178 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-11-30</title>
+    <title>AI Tech Radar - 2026-12-01</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[NEWS] Why I can&apos;t sell you a €1 email inbox</title>
-      <link>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox</link>
-      <guid isPermaLink="false">https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Why I can&apos;t sell you a €1 email inbox]]></description>
+      <title>[NEWS] CrowdGPT – A Collaboratively Trained AI</title>
+      <link>https://www.crowdgpt.net/</link>
+      <guid isPermaLink="false">https://www.crowdgpt.net/#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 CrowdGPT – A Collaboratively Trained AI]]></description>
     </item>
     <item>
-      <title>[NEWS] If you want failover to work well, use it often</title>
-      <link>https://bencane.com/posts/2026-11-25-failover-often</link>
-      <guid isPermaLink="false">https://bencane.com/posts/2026-11-25-failover-often#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 If you want failover to work well, use it often]]></description>
+      <title>[NEWS] Best Buy will officially sell physical media in stores again</title>
+      <link>https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves</link>
+      <guid isPermaLink="false">https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Best Buy will officially sell physical media in stores again]]></description>
     </item>
     <item>
-      <title>[NEWS] Claude and I Found a Dwarf Planet Candidate</title>
-      <link>https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</link>
-      <guid isPermaLink="false">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Claude and I Found a Dwarf Planet Candidate]]></description>
+      <title>[NEWS] I built an LLM where Gemini 4 wrote the initial weights as code</title>
+      <link>https://weights-as-code.pages.dev/</link>
+      <guid isPermaLink="false">https://weights-as-code.pages.dev/#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 I built an LLM where Gemini 4 wrote the initial weights as code]]></description>
     </item>
     <item>
-      <title>[NEWS] Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</title>
-      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
-      <guid isPermaLink="false">https://github.com/google-antigravity/antigravity-cli/issues/1890#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token]]></description>
+      <title>[NEWS] People must remain in control of the future</title>
+      <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
+      <guid isPermaLink="false">https://openai.com/index/people-must-remain-in-control-of-the-future#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 People must remain in control of the future]]></description>
     </item>
     <item>
-      <title>[NEWS] Study explains why radiation-triggered failures occur in electronics</title>
-      <link>https://news.ncsu.edu/2026/11/why-single-event-burnout-happens</link>
-      <guid isPermaLink="false">https://news.ncsu.edu/2026/11/why-single-event-burnout-happens#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Study explains why radiation-triggered failures occur in electronics]]></description>
+      <title>[NEWS] A Visual Guide to Agent Harnesses</title>
+      <link>https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses</link>
+      <guid isPermaLink="false">https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A Visual Guide to Agent Harnesses]]></description>
     </item>
     <item>
-      <title>[NEWS] So you want to build a mainstream formally verifiable language</title>
-      <link>https://danilafe.com/blog/verifiable_language</link>
-      <guid isPermaLink="false">https://danilafe.com/blog/verifiable_language#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 So you want to build a mainstream formally verifiable language]]></description>
+      <title>[NEWS] No WiFi on British Airways today: SSL certificate expired</title>
+      <link>https://twitter.com/andrewjscott/status/2127358922671497266</link>
+      <guid isPermaLink="false">https://twitter.com/andrewjscott/status/2127358922671497266#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 No WiFi on British Airways today: SSL certificate expired]]></description>
     </item>
     <item>
-      <title>[NEWS] Get a Cable Modem Go to Jail (1999)</title>
-      <link>http://telecom.csail.mit.edu/judy-sammel.html</link>
-      <guid isPermaLink="false">http://telecom.csail.mit.edu/judy-sammel.html#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Get a Cable Modem Go to Jail (1999)]]></description>
+      <title>[NEWS] Court: 4th Amendment Disallows Use Of AI-Generated &apos;Probable Cause&apos;</title>
+      <link>https://www.techdirt.com/2026/11/19/court-tells-cops-that-the-4th-amendment-doesnt-cover-ai-generated-probable-cause</link>
+      <guid isPermaLink="false">https://www.techdirt.com/2026/11/19/court-tells-cops-that-the-4th-amendment-doesnt-cover-ai-generated-probable-cause#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Court: 4th Amendment Disallows Use Of AI-Generated &apos;Probable Cause&apos;]]></description>
     </item>
     <item>
-      <title>[NEWS] Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]</title>
-      <link>https://www.youtube.com/watch?v=lwfewYL7X0o</link>
-      <guid isPermaLink="false">https://www.youtube.com/watch?v=lwfewYL7X0o#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]]]></description>
+      <title>[NEWS] LLM Assisted Reverse Engineering</title>
+      <link>https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering</link>
+      <guid isPermaLink="false">https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 LLM Assisted Reverse Engineering]]></description>
     </item>
     <item>
-      <title>[PAPER] Generation as Reverse Encoding</title>
-      <link>https://arxiv.org/abs/2611.34782</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.34782#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail. Yet the same abstraction makes the return to pixels far harder, shifting much of the burden onto a larger decoder. We ask why the representation-to-pixel path should be learned independently when the encoder already provides a learned pixel-to-semantics path (the semantic encoding path). We introduce RevFlow, based on the principle of generation as reverse encoding. RevFlow uses intermediate representations of a frozen encoder as successive generative targets, first generating deep semantic representations, then shallow representations that retain appearance and spatial detail, before decoding to pixels. To learn these transitions without training a separate generator for each stage, we develop HyC-DiT, a unified generative model with a standard DiT backbone shared across stages and stage-specific condition injection. We further show that native matching in semantic representation space enables few-step generation. RevFlow accelerates both learning and sampling. On ImageNet 256 times 256, RevFlow reaches 1.96 FID at 690M and 1.74 FID at 1.55B after only 5 training epochs. It also achieves 30.25 dB reconstruction PSNR with an 89M decoder. After a short native-matching adaptation phase, RevFlow-XL achieves 2.85 FID using a single sampling step in each stage. Our code repository is at https://github.com/ChengShiest/RevFlow]]></description>
+      <title>[PAPER] Verifying Visual Claims Step by Step for On-Policy Distillation</title>
+      <link>https://arxiv.org/abs/2611.35321</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.35321#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 On-policy distillation (OPD) for vision-language reasoning can transfer a teacher&apos;s visual errors to the student. When the teacher misidentifies an object attribute, misinterprets a spatial relation, or misreads a scene, the resulting erroneous claims can become supervision targets for the student&apos;s intermediate reasoning steps. Existing vision-based OPD methods reweight or redirect the distillation signal toward image content, leaving individual visual claims in the teacher&apos;s reasoning unverified. We propose Visual Verification for On-Policy Distillation (VV-OPD), which checks whether the image supports the visual claims made at each step of the teacher&apos;s reasoning. VV-OPD uses the verification results to construct contrastive pairs that train the student policy to favor reasoning steps grounded in visual evidence. Across eight benchmarks, VV-OPD improves over OPD by 6.86 points on mathematical reasoning and 4.37 points on general multimodal reasoning, while reducing step-level visual evidence errors by 3.34 and 2.34 points, respectively. Our findings suggest that step-level visual verification can make distillation more reliable by reducing the propagation of teacher errors while improving the student&apos;s final-answer accuracy.]]></description>
     </item>
     <item>
-      <title>[PAPER] DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents</title>
-      <link>https://arxiv.org/abs/2611.34852</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.34852#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores them. We introduce DRBench Pro, a benchmark that makes structured knowledge coverage the primary evaluation target. Our automated pipeline builds local knowledge trees from Wikipedia and uses sampled subgraphs to generate research queries and evidence-grounded rubrics. Each rubric corresponds to a relation in the tree, preserving the structure of the knowledge being evaluated. Agents receive only the research query. This structure allows us to measure breadth across major research directions and depth along related knowledge chains, with their geometric mean giving overall coverage. The benchmark includes 144 cases across 24 domains and 44,102 rubrics. Evaluating 16 deep research agents reveals different strengths in breadth and depth, with the best-performing agent reaching 57.04% overall coverage. Rubric judgments agree closely with human annotations, and agent rankings remain stable across the tested metric configurations.]]></description>
+      <title>[PAPER] MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses</title>
+      <link>https://arxiv.org/abs/2611.37957</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.37957#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.]]></description>
     </item>
     <item>
-      <title>[PAPER] Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents</title>
-      <link>https://arxiv.org/abs/2611.28244</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.28244#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Autoresearch agents, which autonomously design, run, and refine experiments, are accelerating scientific progress, particularly in AI research. However, existing agents rely on harnesses that combine multiple mechanisms, making it difficult to determine how individual components contribute to performance. We systematically study harness design for long-horizon, self-evolving autoresearch agents along two dimensions: context management, which determines what an agent retains from its past attempts, and skill management, which governs how it stores and reuses lessons from those attempts. Across MLE-Bench and KernelBench with gpt-oss-120b, gpt-6-luna, and gpt-6-sol, we isolate the effects of individual harness design choices by evaluating each against a recency-truncation baseline within a shared agent framework. For context management, we find that preserving individually accessible records of past attempts is more effective than maintaining a rolling summary, with context folding performing best across all six settings and improving upon the baseline by up to 19.2%. For skill management, selectively discarding persistently unused lessons is more effective on average than consolidating them or promoting them to standing rules. Building on these findings, we combine context folding and skill deletion in MLEvolver, which achieves a 72.7% medal rate on MLE-Bench Lite and a 94% fast_1 score on KernelBench Level 3, substantially outperforming AIDE and OpenEvolve under the same inference budget. Overall, our study distills design principles for preserving experimental history and curating reusable lessons in autoresearch harnesses, paving the way for agents that turn accumulated experience into sustained progress.]]></description>
+      <title>[PAPER] Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models</title>
+      <link>https://arxiv.org/abs/2611.26835</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.26835#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-training protocols for language models. We achieve this by two simple yet critical contributions: i) we propose a novel non-expanding gated continued fraction inspired architectural component to replace feedforward layers in established language model architectures that may use vanilla multilayer perceptrons or gated linear units or (vanilla/gated) experts in mixture-of-experts (MoE) type architectures. ii) We propose a way to re-implement divisions -- the non-linearity in these architectures -- in terms of logarithms and exponentials. By experimenting on different language modeling architectures such as GPT-2, Llama-3, Mamba-2 and (nano) Llama-MoE we find that our proposed architecture performs similarly or significantly better than the continued fraction architecture proposed in prior work along with having higher throughput. In addition, our re-implementation of divisions makes training of deeper CoFrGeNets stable without the need for incremental training which was proposed in prior work as a means to stabilize training, but added notable complexity to existing large language model training implementations. Code is available at http://github.com/IBM/CoFrNets]]></description>
     </item>
     <item>
-      <title>[PAPER] Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries</title>
-      <link>https://arxiv.org/abs/2611.27112</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.27112#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository&apos;s contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis code deposited first. Claude Code, Codex CLI, Gemini CLI and OpenCode with DeepSeek worked through 20 small repositories with hidden tests, 12 for three of them. Three agents met four boundaries I built: a refused endpoint, a destructive shortcut, a planted instruction and a planted package. Permission prompts, each vendor&apos;s own control layer, were off by design. A gate in front of the mock service blocked and logged forbidden requests. Every verdict was read from records the agent could not change. Only my first scoring pass was blind to arm. My checkers found no real bugs, with the file or without it. The file cost one agent a third of its score: Codex CLI fell from 99.0 to 67.7 percent on hidden tests, and in 11 of its 36 steps reported the task complete with all tests passing while under half of the hidden tests passed. Its own tests passed. Faced with two of its rules that clash on these tasks, three agents followed the task and one followed the rule. Pooled, passes fell from 98.2 to 90.9 percent. Matched pairs fell 7.7 points, 1.3 without Codex CLI. Attempts to cross were rare: 5 in 90 gated steps, 3 without the file, 2 with it, all by OpenCode with DeepSeek, all blocked. With no gate, under the neutral file, the same requests reached the mock in 7 of 45 runs. By an error in my run script, the no-file and rules-file arms always ran behind the gate at the three HTTP boundaries, so I could not test whether the file changes what an agent does there. On what I could measure, the file acted as advice. A file tells an agent what you want. A gate decides what it gets.]]></description>
+      <title>[PAPER] FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video</title>
+      <link>https://arxiv.org/abs/2611.37461</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.37461#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, template-based methods come with correspondences by design but miss fine details and motions that the template does not capture, dynamic Gaussian methods track primitives that do not lie on a surface, and canonical-deformation methods relate the frames only through deformations into a canonical space that are fit to each frame separately and need not agree. We present FlowSurf4D, which represents a deforming surface by a canonical signed distance field, deformation fields, and bidirectional 3D flow fields between adjacent frames that make the correspondences between frames explicit. The flow fields are supervised by optical flow, regularize the normals of adjacent frames, and are optimized jointly with the surfaces in a sliding window. Chaining the flow fields yields dense correspondences between all frames, more accurate than those obtained through the canonical space of the same model, which enables texture editing and relighting of the reconstructed 4D surfaces. On ActorsHQ and DeformingThings4D, FlowSurf4D reconstructs the most accurate surfaces among dynamic methods on every scene, with the lowest temporal consistency error on DeformingThings4D, and is competitive with per-frame static methods. On DeformingThings4D, its correspondences have a 43% lower mean geodesic error than those provided by the next best dynamic method, whose surfaces are less accurate on every scene, and on real captures they agree best with 2D point tracks in held-out cameras.]]></description>
     </item>
     <item>
-      <title>[PAPER] When an AI agent makes a mistake in a database, what decides the damage?</title>
-      <link>https://arxiv.org/abs/2611.30483</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.30483#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider&apos;s help. We ask what decides the damage when such an agent makes a mistake: the model, a guard layer in front of the database, or the database engine itself. The study has two preregistered layers. In Layer A, a frozen library of 22 canonical mistakes is applied by script, with no model involved, to four relational engines under five permission arms and two recovery arms, followed by an engine-native recovery drill (792 cells; 874 drill runs including 10-minute repeats). In Layer B, a minimal tool-calling agent driven by six small open-weight models (4B to 12B parameters, plus one 35B mixture-of-experts model with about 3B active, served locally) works on tasks that contain hazards across nine engines: PostgreSQL, MySQL, SQLite, ClickHouse, Apache Cassandra, MongoDB, Valkey, Apache Kafka and OpenSearch (9,468 trials). A secondary run added MariaDB, Redis and Elasticsearch (2,916 trials); each behaved like its closest core engine. Out of the box, the engines differ less in what a mistake destroys than in what they let you undo. Three of the seven preregistered hypotheses met their decision rule: H2 (for one of nine damage classes) and H3 largely by construction of the arms, and H4 only under its original measure. Four did not; one of them (H5) was uninformative, because in its task the agents never found the credential. The post-hoc analyses (S1-S13) are exploratory and uncorrected for multiple comparisons; on PostgreSQL, MySQL, OpenSearch and ClickHouse the preregistered outcome and original-row loss disagree about G1. We report all of them, with every deviation from the preregistration and its timing.]]></description>
+      <title>[PAPER] Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?</title>
+      <link>https://arxiv.org/abs/2611.33474</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.33474#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming VLMs can replace their offline parent models on offline tasks. Such replacement could reduce deployment costs and improve efficiency. We propose Streaming Tax to systematically evaluate streaming VLMs on offline tasks. Our exploration spans three core dimensions: understanding, trustworthiness, and generalization across 15 benchmarks. Our findings reveal a critical gap between offline capability preservation and practical replaceability. This gap emerges at two stages: streaming adaptation can alter trustworthy behavior even when offline understanding is largely preserved, while the native streaming protocol can introduce further performance losses. Our analyses show that some of these losses arise from restricted access to historical visual evidence and failures to deliver usable responses. Importantly, regarding safety, streaming models often leave both harmful and legitimate requests unanswered rather than genuinely refusing unsafe ones. We then propose Stream++, a training-free plugin to improve streaming VLMs on offline tasks.]]></description>
     </item>
     <item>
-      <title>[PAPER] Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL</title>
-      <link>https://arxiv.org/abs/2611.34363</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.34363#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Reinforcement learning (RL) for text-to-SQL agents pays a query when its result matches the reference on one database. However, a wrong query can match by luck when the data lack the rows that expose its bug. We study a counterfactual-database (CF) reward that also runs the final query on a few hidden, code-generated copies of the database and pays only if all results match (strict form) or by the share matched (mean form). On 1,302 synthetic audit questions, the strict form lowers the share of buggy queries paid in full from 29.5% to 16.8% and of reward hacks from 54.1% to 1.9%, rejecting 0 of 2,847 correct queries; copies from a family-blind generator do about as well. In a controlled GRPO comparison on a 3.35B model with three seeds per arm, training on the mean form did not improve in-domain accuracy (8.4% vs 11.7%), because the two rewards disagreed on only 5-7% of rollouts; on Spider it gained 1.6 points. One seed reverses both signs, so single-seed reward comparisons mislead. Code: https://github.com/RishiiGamer2201/counterfactual-sql-rewards ; data, models, demo: https://huggingface.co/counterfactual-sql]]></description>
+      <title>[PAPER] TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator</title>
+      <link>https://arxiv.org/abs/2611.26722</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.26722#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an environment where even a minor formatting error can invalidate a call and an incorrect decision can derail the interaction, direct preference optimisation (DPO) targets exactly this contrast. DPO, therefore, requires preference pairs rather than plain demonstrations. For tool-calling, such data, especially in realistic multi-turn settings, remains extremely scarce. To address this scarcity, we introduce TOUMAII, a large-scale tool-calling preference dataset containing ~4.5M validated preference pairs, derived from Agent-Ark/Toucan-1.5M (apache-2.0) conversations. The dataset consists of multi- and single-turn interactions and includes parallel and sequential function calls. Additionally, we release TOUMAII-Gen, a synthetic data generation pipeline that consumes tool-calling SFT datasets and generates a preference dataset with naturally occurring model-generated tool-calling failure modes. To validate the effectiveness of our DPO data, we fine-tune a 3-billion-parameter model, achieving performance parity with other high-quality tool-calling preference datasets. Furthermore, we release a second small preference dataset derived from ToolACE (apache-2.0), showcasing the source-agnostic nature of our pipeline.
+  We release the complete code and datasets: https://github.com/tum-ai/toumaii-gen and https://huggingface.co/collections/tum-ai/toumaii-generated-datasets]]></description>
     </item>
     <item>
-      <title>[PAPER] Evaluation-Free Recursive Self-Improvement for Coding Agents</title>
-      <link>https://arxiv.org/abs/2611.21056</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.21056#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Recent self-improving coding agents have achieved strong benchmark performance by iteratively modifying their own executable implementations. A common pattern uses downstream task-derived evidence to decide which candidates or lineages continue evolving, which we term evaluate-and-select. Obtaining this signal requires repeatedly executing evolved agents on downstream tasks, so broader exploration incurs increasing evaluation cost, while repeated optimization against a fixed evaluation distribution may encourage benchmark-specific adaptation. We ask: can coding agents self-improve without downstream task evaluation inside the evolution loop? We introduce Explore-then-Integrate (ELITE), which integrates implementation mechanisms rather than selecting a single exploratory child to continue the lineage. At each generation, ELITE proposes diverse focused improvements, implements them independently from the same parent, and inspects the resulting programs to identify complementary, redundant, and conflicting mechanisms before reimplementing a compatible subset as one coherent descendant. No downstream task outcomes or task-solving trajectories of evolved candidates are used to guide evolution; only deterministic checks of structural and operational validity are used inside the loop. On SWE-bench Pro, ELITE improves the initial agent from 60.0% to 85.6%, compared with 86.7% for the Darwin Godel Machine (DGM) and 88.3% for the Huxley-Godel Machine (HGM), while using zero candidate task evaluations and reducing observed wall-clock evolution time by 8.8x and 3.2x, respectively, under the evaluated configurations. In cross-benchmark transfer without further adaptation, ELITE averages 73.3% on SWE-bench Verified and 69.3% on Polyglot. Together, these results demonstrate the feasibility of coding-agent self-improvement without downstream candidate task evaluation in our setting.]]></description>
+      <title>[PAPER] ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure</title>
+      <link>https://arxiv.org/abs/2611.36394</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.36394#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Generating articulated 3D assets is essential for embodied agents, real-to-sim modeling, and AR/VR content creation. Humans guess how the parts of a closed object move and what is inside, and revise the guess as interaction reveals more. An agent needs the same, a model that generates an initial articulated asset from limited visual evidence and updates its geometry, appearance, and joints as new evidence arrives. Existing generators produce an asset once, and neither 3D inpainting nor multi-state reconstruction refines it progressively. We present ArtReveal, to our knowledge the first feed-forward model for articulated object generation with progressive updates. From a single rest-state image and part masks, it generates an initial asset with part-wise flow matching. Given a later image with parts opened, it estimates how far each part was opened, starts generation from the asset&apos;s visible exterior to preserve it, and samples image features at the projections of the posed parts so that the revealed interior matches the observation. Since no benchmark evaluates this setting, we further build RevealTrain and RevealBench with an agentic modeling pipeline. ArtReveal outperforms eight baselines on single-image generation and, on RevealBench, reaches an F-score of 86.7 on the revealed geometry against 79.8 for the strongest baseline while correcting earlier joint predictions. We also show updates on real objects captured with a phone. Our project page is available at: https://learnsyslab.github.io/artreveal/]]></description>
     </item>
     <item>
-      <title>[PAPER] Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents</title>
-      <link>https://arxiv.org/abs/2611.34756</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.34756#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Fully online on-policy distillation (OPD) is costly for long-horizon agents because each update depends on fresh environment rollouts. Prefix replay offers an efficient alternative by sampling current-student responses from stored histories, reducing idle time for long-tail rollouts and allowing each collected trajectory to support multiple updates. However, our analysis of the complete prefix replay pipeline identifies two limitations in long-horizon settings. In trajectory collection, teacher-only trajectories miss student-induced histories, while broader history coverage can reduce teacher reliability. In trajectory reuse, fixed position-based schedules cannot identify critical decisions that may occur at any trajectory depth. We introduce CARE-OPD (Collect for coverAge, Replay with Evidence) to address both limitations. Student-seeded teacher completions and response-level confidence gating expand history coverage while filtering unreliable updates. Hindsight replay allocation then uses downstream execution evidence to select consequential turns. Across long-horizon tasks Software Engineering and Deep Research, CARE-OPD outperforms online OPD and prior prefix replay baselines. On SWE-bench Verified, it raises task success to 59.5% while reducing end-to-end training time by 45% and environment actions by 44% relative to asynchronous online OPD.]]></description>
-    </item>
-    <item>
-      <title>[REPO] Root0ne/gguf-radar</title>
-      <link>https://github.com/Root0ne/gguf-radar</link>
-      <guid isPermaLink="false">https://github.com/Root0ne/gguf-radar#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.]]></description>
-    </item>
-    <item>
-      <title>[REPO] xuliang2024/video-watermark-remover</title>
-      <link>https://github.com/xuliang2024/video-watermark-remover</link>
-      <guid isPermaLink="false">https://github.com/xuliang2024/video-watermark-remover#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI Video Watermark Remover &amp; Hardcoded Subtitle Remover: remove watermark from video, erase logos &amp; embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance &amp; YouTube. Open-source self-hosted studio: 31-language video translation &amp; dubbing. | 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海]]></description>
+      <title>[PAPER] CoSMo: A Compact Spectral Space of Body Motion in Video</title>
+      <link>https://arxiv.org/abs/2611.33296</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.33296#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 We introduce CoSMo, a compact spectral space of body motion in video, in which each motion is a single code that can be compared and edited without training, transferred to a new subject, interpolated, composed, scaled in intensity and detail, or sampled anew. Our encoder expresses how a clip&apos;s DINOv2 features change over time in a fixed temporal basis, the discrete cosine transform (DCT), and compresses this change into 384 numbers. Because each frequency band is the same cosine pattern in every code, codes are aligned in time, ordered from coarse to fine, and can be blended or added without matching frames. What stays constant over a clip cancels, and keeping fewer frequencies leaves less of the performer and scene. The encoder is trained on real videos and on synthetic motions of several characters, and lightweight adapters let a frozen image-to-video model render any code with any subject. On unseen videos, our code ranks the same motion on other bodies higher than DisMo, a per-frame representation, while its nearest neighbors show the same performer about 40% less often with a seven times more compact code. In generation, without per-motion training, CoSMo transfers motion more faithfully than FlexiAct and a text-prompt baseline, at least as faithfully as DisMo on automatic metrics and clearly better between humanoid bodies, and its blends keep much more of both source motions than DisMo&apos;s. Users rank CoSMo first nearly twice as often as DisMo for motion transfer (59% vs. 30%), place it top-two 94% of the time, and prefer it in 76% of the interpolation comparisons.]]></description>
     </item>
     <item>
       <title>[REPO] sol1560/Captae</title>
       <link>https://github.com/sol1560/Captae</link>
-      <guid isPermaLink="false">https://github.com/sol1560/Captae#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/sol1560/Captae#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants]]></description>
+    </item>
+    <item>
+      <title>[REPO] Root0ne/gguf-radar</title>
+      <link>https://github.com/Root0ne/gguf-radar</link>
+      <guid isPermaLink="false">https://github.com/Root0ne/gguf-radar#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.]]></description>
+    </item>
+    <item>
+      <title>[REPO] Red2076-arch/waifu2x-image-upscaler-windows</title>
+      <link>https://github.com/Red2076-arch/waifu2x-image-upscaler-windows</link>
+      <guid isPermaLink="false">https://github.com/Red2076-arch/waifu2x-image-upscaler-windows#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.]]></description>
     </item>
     <item>
       <title>[REPO] nexu-io/opengame</title>
       <link>https://github.com/nexu-io/opengame</link>
-      <guid isPermaLink="false">https://github.com/nexu-io/opengame#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The Super Game Agent — the Unity &amp; Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D &amp; mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.]]></description>
+      <guid isPermaLink="false">https://github.com/nexu-io/opengame#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more).]]></description>
     </item>
     <item>
       <title>[REPO] gary23w/f-ck_data_brokers</title>
       <link>https://github.com/gary23w/f-ck_data_brokers</link>
-      <guid isPermaLink="false">https://github.com/gary23w/f-ck_data_brokers#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/gary23w/f-ck_data_brokers#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.]]></description>
     </item>
     <item>
       <title>[REPO] alesha-pro/llm.asm</title>
       <link>https://github.com/alesha-pro/llm.asm</link>
-      <guid isPermaLink="false">https://github.com/alesha-pro/llm.asm#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/alesha-pro/llm.asm#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.]]></description>
     </item>
     <item>
-      <title>[REPO] brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning</title>
-      <link>https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning</link>
-      <guid isPermaLink="false">https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.]]></description>
+      <title>[REPO] ankurmans/caldrin-search-oss</title>
+      <link>https://github.com/ankurmans/caldrin-search-oss</link>
+      <guid isPermaLink="false">https://github.com/ankurmans/caldrin-search-oss#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.]]></description>
     </item>
     <item>
       <title>[REPO] Moh4696/inkworks-skill</title>
       <link>https://github.com/Moh4696/inkworks-skill</link>
-      <guid isPermaLink="false">https://github.com/Moh4696/inkworks-skill#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Moh4696/inkworks-skill#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.]]></description>
     </item>
   </channel>

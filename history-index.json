@@ -1,8 +1,272 @@
 {
-  "generated_at": "2026-11-30T00:01:11.269Z",
+  "generated_at": "2026-12-01T00:01:05.171Z",
   "days": 30,
-  "items_count": 356,
+  "items_count": 370,
   "items": [
+    {
+      "digest_date": "2026-12-01",
+      "key": "7823fede14c0f4a59700c4627de9b9a0081ed6f95758b33098eeef0b303aee44",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "CrowdGPT – A Collaboratively Trained AI",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "3a9665ad40c202a2d308d6bef0305194c5447b16b2df331a2a90038a352e011b",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Best Buy will officially sell physical media in stores again",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "a4d39acccb23486d2735acf4cabc217b24b46510c6dd8a097c0a48af69066b66",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "People must remain in control of the future",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "db3c60c3333958818f2342adc5b2fc8ab7de6488ce8441b37385a9413d9b946f",
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "A Visual Guide to Agent Harnesses",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "c0bada3b98935a14da0a0637b42272e45e28a38e75326a05f60fc6b83af439f3",
+      "title": "No WiFi on British Airways today: SSL certificate expired",
+      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "No WiFi on British Airways today: SSL certificate expired",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "6c173935b946b512c162f29b3e4b573d22952476b437937e39cb80fee5c7f09d",
+      "title": "Court: 4th Amendment Disallows Use Of AI-Generated 'Probable Cause'",
+      "url": "https://www.techdirt.com/2026/11/19/court-tells-cops-that-the-4th-amendment-doesnt-cover-ai-generated-probable-cause",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Court: 4th Amendment Disallows Use Of AI-Generated 'Probable Cause'",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "f255b78c66f1c4647739aae9d6571888ac4d35cd872f0b8caba622330eef3cf2",
+      "title": "LLM Assisted Reverse Engineering",
+      "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "LLM Assisted Reverse Engineering",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "5f561ee475edd4154a07e0b7f8d51b5583f24fb3798daf6df5a0c8ab4cfb48a3",
+      "title": "Verifying Visual Claims Step by Step for On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2611.35321",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student. When the teacher misidentifies an object attribute, misinterprets a spatial relation, or misreads a scene, the resulting erroneous claims can become supervision targets for the student's intermediate reasoning steps. Existing vision-based OPD methods reweight or redirect the distillation signal toward image content, leaving individual visual claims in the teacher's reasoning unverified. We propose Visual Verification for On-Policy Distillation (VV-OPD), which checks whether the image supports the visual claims made at each step of the teacher's reasoning. VV-OPD uses the verification results to construct contrastive pairs that train the student policy to favor reasoning steps grounded in visual evidence. Across eight benchmarks, VV-OPD improves over OPD by 6.86 points on mathematical reasoning and 4.37 points on general multimodal reasoning, while reducing step-level visual evidence errors by 3.34 and 2.34 points, respectively. Our findings suggest that step-level visual verification can make distillation more reliable by reducing the propagation of teacher errors while improving the student's final-answer accuracy.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "b20b03cdb937ed92255ff38c23a193ba6c1a1f22bd5a1677e3b45e9581acd473",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "url": "https://arxiv.org/abs/2611.37957",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "c3fb0d1801a99eda73d0c1de62845f068cf3b17c35887b3d977966fcfda227b5",
+      "title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
+      "url": "https://arxiv.org/abs/2611.26835",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-training protocols for language models. We achieve this by two simple yet critical contributions: i) we propose a novel non-expanding gated continued fraction inspired architectural component to replace feedforward layers in established language model architectures that may use vanilla multilayer perceptrons or gated linear units or (vanilla/gated) experts in mixture-of-experts (MoE) type architectures. ii) We propose a way to re-implement divisions -- the non-linearity in these architectures -- in terms of logarithms and exponentials. By experimenting on different language modeling architectures such as GPT-2, Llama-3, Mamba-2 and (nano) Llama-MoE we find that our proposed architecture performs similarly or significantly better than the continued fraction architecture proposed in prior work along with having higher throughput. In addition, our re-implementation of divisions makes training of deeper CoFrGeNets stable without the need for incremental training which was proposed in prior work as a means to stabilize training, but added notable complexity to existing large language model training implementations. Code is available at http://github.com/IBM/CoFrNets",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "9773577f1653ec90caac0238eddf7735d2f6076286b24fac653075a1470b350a",
+      "title": "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
+      "url": "https://arxiv.org/abs/2611.37461",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, template-based methods come with correspondences by design but miss fine details and motions that the template does not capture, dynamic Gaussian methods track primitives that do not lie on a surface, and canonical-deformation methods relate the frames only through deformations into a canonical space that are fit to each frame separately and need not agree. We present FlowSurf4D, which represents a deforming surface by a canonical signed distance field, deformation fields, and bidirectional 3D flow fields between adjacent frames that make the correspondences between frames explicit. The flow fields are supervised by optical flow, regularize the normals of adjacent frames, and are optimized jointly with the surfaces in a sliding window. Chaining the flow fields yields dense correspondences between all frames, more accurate than those obtained through the canonical space of the same model, which enables texture editing and relighting of the reconstructed 4D surfaces. On ActorsHQ and DeformingThings4D, FlowSurf4D reconstructs the most accurate surfaces among dynamic methods on every scene, with the lowest temporal consistency error on DeformingThings4D, and is competitive with per-frame static methods. On DeformingThings4D, its correspondences have a 43% lower mean geodesic error than those provided by the next best dynamic method, whose surfaces are less accurate on every scene, and on real captures they agree best with 2D point tracks in held-out cameras.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "d57a2f2df54e99a81a4aa18689d45761077f05e566c5db2afaacb1fe70449eef",
+      "title": "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
+      "url": "https://arxiv.org/abs/2611.33474",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming VLMs can replace their offline parent models on offline tasks. Such replacement could reduce deployment costs and improve efficiency. We propose Streaming Tax to systematically evaluate streaming VLMs on offline tasks. Our exploration spans three core dimensions: understanding, trustworthiness, and generalization across 15 benchmarks. Our findings reveal a critical gap between offline capability preservation and practical replaceability. This gap emerges at two stages: streaming adaptation can alter trustworthy behavior even when offline understanding is largely preserved, while the native streaming protocol can introduce further performance losses. Our analyses show that some of these losses arise from restricted access to historical visual evidence and failures to deliver usable responses. Importantly, regarding safety, streaming models often leave both harmful and legitimate requests unanswered rather than genuinely refusing unsafe ones. We then propose Stream++, a training-free plugin to improve streaming VLMs on offline tasks.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "2ffd747d4cc71821fc6ce12b192a3d1244708da8e550dedb00d31724e83e84db",
+      "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
+      "url": "https://arxiv.org/abs/2611.26722",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an environment where even a minor formatting error can invalidate a call and an incorrect decision can derail the interaction, direct preference optimisation (DPO) targets exactly this contrast. DPO, therefore, requires preference pairs rather than plain demonstrations. For tool-calling, such data, especially in realistic multi-turn settings, remains extremely scarce. To address this scarcity, we introduce TOUMAII, a large-scale tool-calling preference dataset containing ~4.5M validated preference pairs, derived from Agent-Ark/Toucan-1.5M (apache-2.0) conversations. The dataset consists of multi- and single-turn interactions and includes parallel and sequential function calls. Additionally, we release TOUMAII-Gen, a synthetic data generation pipeline that consumes tool-calling SFT datasets and generates a preference dataset with naturally occurring model-generated tool-calling failure modes. To validate the effectiveness of our DPO data, we fine-tune a 3-billion-parameter model, achieving performance parity with other high-quality tool-calling preference datasets. Furthermore, we release a second small preference dataset derived from ToolACE (apache-2.0), showcasing the source-agnostic nature of our pipeline.\n  We release the complete code and datasets: https://github.com/tum-ai/toumaii-gen and https://huggingface.co/collections/tum-ai/toumaii-generated-datasets",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "73a7b769b34fb9031feaa33e8e56db0edad73491d56e0d7fcd0550d887bed40c",
+      "title": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
+      "url": "https://arxiv.org/abs/2611.36394",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Generating articulated 3D assets is essential for embodied agents, real-to-sim modeling, and AR/VR content creation. Humans guess how the parts of a closed object move and what is inside, and revise the guess as interaction reveals more. An agent needs the same, a model that generates an initial articulated asset from limited visual evidence and updates its geometry, appearance, and joints as new evidence arrives. Existing generators produce an asset once, and neither 3D inpainting nor multi-state reconstruction refines it progressively. We present ArtReveal, to our knowledge the first feed-forward model for articulated object generation with progressive updates. From a single rest-state image and part masks, it generates an initial asset with part-wise flow matching. Given a later image with parts opened, it estimates how far each part was opened, starts generation from the asset's visible exterior to preserve it, and samples image features at the projections of the posed parts so that the revealed interior matches the observation. Since no benchmark evaluates this setting, we further build RevealTrain and RevealBench with an agentic modeling pipeline. ArtReveal outperforms eight baselines on single-image generation and, on RevealBench, reaches an F-score of 86.7 on the revealed geometry against 79.8 for the strongest baseline while correcting earlier joint predictions. We also show updates on real objects captured with a phone. Our project page is available at: https://learnsyslab.github.io/artreveal/",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "f113aafa96be1a7d6391eb9d60c600c09c20b4ca00b7e672dff0f4941269d687",
+      "title": "CoSMo: A Compact Spectral Space of Body Motion in Video",
+      "url": "https://arxiv.org/abs/2611.33296",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "We introduce CoSMo, a compact spectral space of body motion in video, in which each motion is a single code that can be compared and edited without training, transferred to a new subject, interpolated, composed, scaled in intensity and detail, or sampled anew. Our encoder expresses how a clip's DINOv2 features change over time in a fixed temporal basis, the discrete cosine transform (DCT), and compresses this change into 384 numbers. Because each frequency band is the same cosine pattern in every code, codes are aligned in time, ordered from coarse to fine, and can be blended or added without matching frames. What stays constant over a clip cancels, and keeping fewer frequencies leaves less of the performer and scene. The encoder is trained on real videos and on synthetic motions of several characters, and lightweight adapters let a frozen image-to-video model render any code with any subject. On unseen videos, our code ranks the same motion on other bodies higher than DisMo, a per-frame representation, while its nearest neighbors show the same performer about 40% less often with a seven times more compact code. In generation, without per-motion training, CoSMo transfers motion more faithfully than FlexiAct and a text-prompt baseline, at least as faithfully as DisMo on automatic metrics and clearly better between humanoid bodies, and its blends keep much more of both source motions than DisMo's. Users rank CoSMo first nearly twice as often as DisMo for motion transfer (59% vs. 30%), place it top-two 94% of the time, and prefer it in 76% of the interpolation comparisons.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "cd7c829442ae16332e907291696a8ab31656f738e644c2c517ffa3e502ae772e",
+      "title": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "48af04a0188d2e4ad4944554efab185e3e816d41a90840b1e7c1ffa9dc3951f9",
+      "title": "Root0ne/gguf-radar",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "9f8c1a12acbd04dacb9d0fd004d83aafe695817554b538da598c1f611c0de7de",
+      "title": "Red2076-arch/waifu2x-image-upscaler-windows",
+      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "5f7194fcaceeca8070e57ba1d492c7f60d61b8248ea0ef47e430c225641a1009",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "a600b22c06f703e43e40b043cea95c4ad989c3a22eaeb4319b417ea4f0efac5d",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "13d84a0fbee445581fac9a31a1011e712df125f49ea67c1892fe2805b6d63e68",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "c277ab2bca64cd502b26cf5c3a2827680a8740cc161eca8667a9973ddf590d77",
+      "title": "ankurmans/caldrin-search-oss",
+      "url": "https://github.com/ankurmans/caldrin-search-oss",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+      "score": 0.724
+    },
+    {
+      "digest_date": "2026-12-01",
+      "key": "80e65bc0b0b7d278f8bb43fbf892c658a32f06990928650ae7a3905be9604599",
+      "title": "Moh4696/inkworks-skill",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "score": 0.66
+    },
     {
       "digest_date": "2026-11-30",
       "key": "d08af9f81f26e42b3f3aac85262542d67d2199b9b62c5f19be963c85aa049eae",
@@ -220,7 +484,7 @@
       "category": "repo",
       "section": "repo",
       "tags": null,
-      "purpose": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "purpose": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "score": 0.86
     },
     {
@@ -462,7 +726,7 @@
       "category": "repo",
       "section": "repo",
       "tags": null,
-      "purpose": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "purpose": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "score": 0.86
     },
     {
@@ -715,7 +979,7 @@
       "category": "repo",
       "section": "repo",
       "tags": null,
-      "purpose": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "purpose": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "score": 0.94
     },
     {
@@ -3800,116 +4064,6 @@
     },
     {
       "digest_date": "2026-11-02",
-      "key": "eea6fa6e160f5eae94af990d3bdb29c098c1f610c62220d598ce37b87226ffcd",
-      "title": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-01",
-      "key": "9e9070e438511010b7d70dce88ab1bee362fc1d4ee4f91181c3329a315beabf3",
-      "title": "Serbia just elected the world's brainiest parliament",
-      "url": "https://www.science.org/content/article/serbia-just-elected-world-s-brainiest-parliament",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Serbia just elected the world's brainiest parliament",
-      "score": 0.93
-    },
-    {
-      "digest_date": "2026-11-01",
-      "key": "1c640f88e053cb517a45732d6f16f620b91ae8dcc8c28cbe79a3d64ecb89b0a9",
-      "title": "Do the math: How we took over ChatGPT accounts",
-      "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Do the math: How we took over ChatGPT accounts",
-      "score": 0.7676
-    },
-    {
-      "digest_date": "2026-11-01",
-      "key": "3c488a5d9e8fc9b748dff7aa188e11c59b7333143151dc184d1add66c5e1b5ad",
-      "title": "Anthropic blocks users for anything touching training larger models",
-      "url": "https://twitter.com/jiahaoshao1/status/2116475922190922088",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Anthropic blocks users for anything touching training larger models",
-      "score": 0.6508
-    },
-    {
-      "digest_date": "2026-11-01",
-      "key": "53736324889bfc4d3e637b703fb374e4bf1f32455fcaaf7aedddf8741e0b1262",
-      "title": "I post trained a model on Demoscenes",
-      "url": "https://datavorous.com/writing/demoscener",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "I post trained a model on Demoscenes",
-      "score": 0.5652
-    },
-    {
-      "digest_date": "2026-11-01",
-      "key": "2581fb7229ea59bb71d8f94e1fa36dafa6c2832ce5afbd949e2089c96c782f85",
-      "title": "5 years of OqtaDrive: Microdrive emulation to Sinclair Network over the internet",
-      "url": "https://oqtadrive.org/10.other/5-years",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "5 years of OqtaDrive: Microdrive emulation to Sinclair Network over the internet",
-      "score": 0.5404
-    },
-    {
-      "digest_date": "2026-11-01",
-      "key": "5bd78febd4a59e340761bca8cf3eecd73cb9cf13f978fb71af227a77d743e940",
-      "title": "deepseek-ai/dsh-superagent-prototype",
-      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "Towards a More Autonomous Agent System",
-      "score": 0.94
-    },
-    {
-      "digest_date": "2026-11-01",
-      "key": "1e03415a592fab8662c338916540faed798bbe0e23d8038a452815e582c3c1e1",
-      "title": "wangzan101/Mika",
-      "url": "https://github.com/wangzan101/Mika",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-01",
-      "key": "78e49b200426b4d3309aaf6081574ecec306bd6f29e02143e4c947988b2590af",
-      "title": "heydamir/unslop",
-      "url": "https://github.com/heydamir/unslop",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-01",
-      "key": "f0e2ceed18bb124f6247d1f4f5a2eb55164893d7ef323f690167f9968b76e167",
-      "title": "paipiange/nvzhuang",
-      "url": "https://github.com/paipiange/nvzhuang",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "1407 张 AI 女装参考图集与虚拟试穿网站，支持中英检索、OpenAI Images / Gemini / 豆包及自定义 Base URL、API Key、模型。https://github.com/paipiange/nvzhuang",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-01",
       "key": "eea6fa6e160f5eae94af990d3bdb29c098c1f610c62220d598ce37b87226ffcd",
       "title": "anhao/ai-pose-gallery-zh",
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
