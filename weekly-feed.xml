@@ -1,151 +1,151 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-01</title>
+    <title>AI Tech Radar - 2026-12-02</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[REPO] gary23w/f-ck_data_brokers</title>
+      <link>https://github.com/gary23w/f-ck_data_brokers</link>
+      <guid isPermaLink="false">https://github.com/gary23w/f-ck_data_brokers#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.]]></description>
+    </item>
     <item>
       <title>[REPO] alesha-pro/llm.asm</title>
       <link>https://github.com/alesha-pro/llm.asm</link>
-      <guid isPermaLink="false">https://github.com/alesha-pro/llm.asm#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/alesha-pro/llm.asm#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.]]></description>
     </item>
     <item>
       <title>[REPO] nexu-io/opengame</title>
       <link>https://github.com/nexu-io/opengame</link>
-      <guid isPermaLink="false">https://github.com/nexu-io/opengame#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/nexu-io/opengame#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more).]]></description>
-    </item>
-    <item>
-      <title>[REPO] gary23w/f-ck_data_brokers</title>
-      <link>https://github.com/gary23w/f-ck_data_brokers</link>
-      <guid isPermaLink="false">https://github.com/gary23w/f-ck_data_brokers#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.]]></description>
     </item>
     <item>
       <title>[REPO] Moh4696/inkworks-skill</title>
       <link>https://github.com/Moh4696/inkworks-skill</link>
-      <guid isPermaLink="false">https://github.com/Moh4696/inkworks-skill#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Moh4696/inkworks-skill#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.]]></description>
-    </item>
-    <item>
-      <title>[REPO] chanke17/KuroCat</title>
-      <link>https://github.com/chanke17/KuroCat</link>
-      <guid isPermaLink="false">https://github.com/chanke17/KuroCat#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 KuroCat — Free open-source native desktop cat pet &amp; OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）]]></description>
-    </item>
-    <item>
-      <title>[REPO] xikhar/papercraft</title>
-      <link>https://github.com/xikhar/papercraft</link>
-      <guid isPermaLink="false">https://github.com/xikhar/papercraft#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style]]></description>
-    </item>
-    <item>
-      <title>[REPO] erkamyaman/safe-anything</title>
-      <link>https://github.com/erkamyaman/safe-anything</link>
-      <guid isPermaLink="false">https://github.com/erkamyaman/safe-anything#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.]]></description>
     </item>
     <item>
       <title>[REPO] sol1560/Captae</title>
       <link>https://github.com/sol1560/Captae</link>
-      <guid isPermaLink="false">https://github.com/sol1560/Captae#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/sol1560/Captae#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants]]></description>
-    </item>
-    <item>
-      <title>[REPO] EL4CTEO/fast-anything</title>
-      <link>https://github.com/EL4CTEO/fast-anything</link>
-      <guid isPermaLink="false">https://github.com/EL4CTEO/fast-anything#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Don&apos;t rewrite it in Rust. Rewrite the 5% that&apos;s slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.]]></description>
     </item>
     <item>
       <title>[REPO] Root0ne/gguf-radar</title>
       <link>https://github.com/Root0ne/gguf-radar</link>
-      <guid isPermaLink="false">https://github.com/Root0ne/gguf-radar#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Root0ne/gguf-radar#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.]]></description>
+    </item>
+    <item>
+      <title>[REPO] chanke17/KuroCat</title>
+      <link>https://github.com/chanke17/KuroCat</link>
+      <guid isPermaLink="false">https://github.com/chanke17/KuroCat#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 KuroCat — Free open-source native desktop cat pet &amp; OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）]]></description>
     </item>
     <item>
       <title>[REPO] Red2076-arch/waifu2x-image-upscaler-windows</title>
       <link>https://github.com/Red2076-arch/waifu2x-image-upscaler-windows</link>
-      <guid isPermaLink="false">https://github.com/Red2076-arch/waifu2x-image-upscaler-windows#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Red2076-arch/waifu2x-image-upscaler-windows#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.]]></description>
     </item>
     <item>
-      <title>[REPO] qianyiai/kurocat</title>
-      <link>https://github.com/qianyiai/kurocat</link>
-      <guid isPermaLink="false">https://github.com/qianyiai/kurocat#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 KuroCat — Free open-source desktop typing cat pet &amp; OBS overlay (Bongo Cat alternative, Tauri v2 + Rust + MCP)｜轻量级透明置顶桌面打字小黑猫伴侣（6款猫咪+鲸鱼娘大肥鱼 / 输密码防偷窥 / OBS透明源 / AI捏猫 / Win·Mac·Linux·Android）]]></description>
+      <title>[REPO] xikhar/papercraft</title>
+      <link>https://github.com/xikhar/papercraft</link>
+      <guid isPermaLink="false">https://github.com/xikhar/papercraft#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style]]></description>
+    </item>
+    <item>
+      <title>[REPO] EL4CTEO/fast-anything</title>
+      <link>https://github.com/EL4CTEO/fast-anything</link>
+      <guid isPermaLink="false">https://github.com/EL4CTEO/fast-anything#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Don&apos;t rewrite it in Rust. Rewrite the 5% that&apos;s slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.]]></description>
+    </item>
+    <item>
+      <title>[PAPER] The Llama 3 Herd of Models</title>
+      <link>https://arxiv.org/abs/2407.21783</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2407.21783#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Modern artificial intelligence (AI) systems are powered by foundation models. This paper presents a new set of foundation models, called Llama 3. It is a herd of language models that natively support multilinguality, coding, reasoning, and tool usage. Our largest model is a dense Transformer with 405B parameters and a context window of up to 128K tokens. This paper presents an extensive empirical evaluation of Llama 3. We find that Llama 3 delivers comparable quality to leading language models s]]></description>
+    </item>
+    <item>
+      <title>[PAPER] Qwen3 Technical Report</title>
+      <link>http://arxiv.org/abs/2505.09388</link>
+      <guid isPermaLink="false">http://arxiv.org/abs/2505.09388#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and Mixture-of-Expert (MoE) architectures, with parameter scales ranging from 0.6 to 235 billion. A key innovation in Qwen3 is the integration of thinking mode (for complex, multi-step reasoning) and non-thinking mode (for rapid, context-drive]]></description>
+    </item>
+    <item>
+      <title>[PAPER] DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning</title>
+      <link>https://doi.org/10.1038/s41586-025-09422-z</link>
+      <guid isPermaLink="false">https://doi.org/10.1038/s41586-025-09422-z#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 General reasoning represents a long-standing and formidable challenge in artificial intelligence (AI). Recent breakthroughs, exemplified by large language models (LLMs)1,2 and chain-of-thought (CoT) prompting3, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent on extensive human-annotated demonstrations and the capabilities of models are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs ca]]></description>
+    </item>
+    <item>
+      <title>[PAPER] DINOv2: Learning Robust Visual Features without Supervision</title>
+      <link>https://openreview.net/pdf?id=a68SUt6zFt</link>
+      <guid isPermaLink="false">https://openreview.net/pdf?id=a68SUt6zFt#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The recent breakthroughs in natural language processing for model pretraining on large quantities of data have opened the way for similar foundation models in computer vision. These models could greatly simplify the use of images in any system by producing all-purpose visual features, i.e., features that work across image distributions and tasks without finetuning. This work shows that existing pretraining methods, especially self-supervised methods, can produce such features if trained on enoug]]></description>
+    </item>
+    <item>
+      <title>[PAPER] DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models</title>
+      <link>http://arxiv.org/abs/2402.03300</link>
+      <guid isPermaLink="false">http://arxiv.org/abs/2402.03300#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Mathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an impressive score of 51.7% on the competition-level MATH benchmark without relying on external toolkits and voting techniques, approaching the perfor]]></description>
+    </item>
+    <item>
+      <title>[PAPER] Accurate structure prediction of biomolecular interactions with AlphaFold 3</title>
+      <link>https://doi.org/10.1038/s41586-024-07487-w</link>
+      <guid isPermaLink="false">https://doi.org/10.1038/s41586-024-07487-w#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The introduction of AlphaFold 21 has spurred a revolution in modelling the structure of proteins and their interactions, enabling a huge range of applications in protein modelling and design2-6. Here we describe our AlphaFold 3 model with a substantially updated diffusion-based architecture that is capable of predicting the joint structure of complexes including proteins, nucleic acids, small molecules, ions and modified residues. The new AlphaFold model demonstrates substantially improved accur]]></description>
+    </item>
+    <item>
+      <title>[REPO] erkamyaman/safe-anything</title>
+      <link>https://github.com/erkamyaman/safe-anything</link>
+      <guid isPermaLink="false">https://github.com/erkamyaman/safe-anything#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.]]></description>
     </item>
     <item>
       <title>[REPO] EL4CTEO/shrink-anything</title>
       <link>https://github.com/EL4CTEO/shrink-anything</link>
-      <guid isPermaLink="false">https://github.com/EL4CTEO/shrink-anything#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/EL4CTEO/shrink-anything#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.]]></description>
     </item>
     <item>
       <title>[REPO] xuliang2024/video-watermark-remover</title>
       <link>https://github.com/xuliang2024/video-watermark-remover</link>
-      <guid isPermaLink="false">https://github.com/xuliang2024/video-watermark-remover#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/xuliang2024/video-watermark-remover#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 AI Video Watermark Remover &amp; Hardcoded Subtitle Remover: remove watermark from video, erase logos &amp; embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance &amp; YouTube. Open-source self-hosted studio: 31-language video translation &amp; dubbing. | 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海]]></description>
     </item>
     <item>
-      <title>[REPO] sous-labs/songe</title>
-      <link>https://github.com/sous-labs/songe</link>
-      <guid isPermaLink="false">https://github.com/sous-labs/songe#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 A training engine for your local model, using your idle compute]]></description>
-    </item>
-    <item>
-      <title>[REPO] danielwh2/sprite-stacking</title>
-      <link>https://github.com/danielwh2/sprite-stacking</link>
-      <guid isPermaLink="false">https://github.com/danielwh2/sprite-stacking#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts</title>
-      <link>https://arxiv.org/abs/2611.28732</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.28732#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 In-context learning (ICL) enables foundation models to perform unseen tasks from context without parameter updates. In robotic manipulation, a human video provides the context that specifies how a task should be performed. However, scaling human-video ICL on world-action models (WAMs) faces two challenges: task-level human-robot pairs are not temporally aligned with robot actions, and standard action losses allow policies to rely on initial-scene or task-identity shortcuts rather than tracking the context. We present Entangle, an in-context world-action model that maps a single human video and current robot observations to future visual states and executable actions. To scale temporally aligned training data, we convert recorded robot videos into matched human contexts via video-to-video generation, supplemented by real paired recordings. For model training, we combine variable-length video windows with an intra-task contrastive objective that distinguishes the paired action trajectory from other executions of the same task, preventing task-identity shortcuts. Without task-specific fine-tuning, Entangle improves steadily as aligned training data scales, reaching an average score of 83.5/100 across six unseen tasks on an Astribot S1 robot, and achieves a 69.5% average success rate on seven unseen RoboTwin tasks, outperforming Zero-WAM by 22.6 percentage points. Under Context-OOD, although trained only on scene-aligned pairs, Entangle transfers context-specified behaviors across rearranged layouts and substituted tools. Project page at https://entangle-robotics.github.io/]]></description>
-    </item>
-    <item>
-      <title>[REPO] brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning</title>
-      <link>https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning</link>
-      <guid isPermaLink="false">https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.]]></description>
-    </item>
-    <item>
-      <title>[REPO] marilyncardoso/suno-ai</title>
-      <link>https://github.com/marilyncardoso/suno-ai</link>
-      <guid isPermaLink="false">https://github.com/marilyncardoso/suno-ai#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Suno Ai for Windows 10/11. Generates original songs from text prompts by writing lyrics and vocals, then exports finished tracks for videos, podcasts or personal listening.]]></description>
-    </item>
-    <item>
-      <title>[REPO] ankurmans/caldrin-search-oss</title>
-      <link>https://github.com/ankurmans/caldrin-search-oss</link>
-      <guid isPermaLink="false">https://github.com/ankurmans/caldrin-search-oss#2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.]]></description>
+      <title>[PAPER] A Survey of Large Language Models</title>
+      <link>https://doi.org/10.1007/s11704-026-60308-3</link>
+      <guid isPermaLink="false">https://doi.org/10.1007/s11704-026-60308-3#2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The rapid evolution of large language models (LLMs) has driven a transformative shift in artificial intelligence (AI), reshaping both research paradigms and practical applications. Distinguished from their predecessors by unprecedented scale and advanced capabilities, LLMs necessitate new frameworks for understanding their development, behavior, and societal impact. This survey systematically reviews recent advancements in LLM techniques across four key dimensions: (1) pre-training methodologies]]></description>
     </item>
   </channel>
 </rss>
