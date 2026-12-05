@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T00:01:03.158Z",
+  "generated_at": "2026-12-05T00:01:19.581Z",
   "history_days": 14,
   "latest_run": {
-    "id": 57,
+    "id": 58,
     "trigger": "schedule",
     "status": "running",
-    "started_at": "2026-12-04T00:00:58Z",
+    "started_at": "2026-12-05T00:01:13Z",
     "finished_at": null,
     "items_fetched": 0,
     "items_new": 0,
@@ -15,16 +15,49 @@
   },
   "runs": [
     {
-      "id": 57,
+      "id": 58,
       "trigger": "schedule",
       "status": "running",
-      "started_at": "2026-12-04T00:00:58Z",
+      "started_at": "2026-12-05T00:01:13Z",
       "finished_at": null,
       "items_fetched": 0,
       "items_new": 0,
       "llm_requests": 0,
       "error": null,
       "sources": []
+    },
+    {
+      "id": 57,
+      "trigger": "schedule",
+      "status": "success",
+      "started_at": "2026-12-04T00:00:58Z",
+      "finished_at": "2026-12-04T00:01:03Z",
+      "items_fetched": 108,
+      "items_new": 65,
+      "llm_requests": 1,
+      "error": null,
+      "sources": [
+        {
+          "key": "github_search",
+          "fetched": 30
+        },
+        {
+          "key": "hackernews",
+          "fetched": 8
+        },
+        {
+          "key": "hf_papers",
+          "fetched": 50
+        },
+        {
+          "key": "semantic_scholar",
+          "fetched": 0
+        },
+        {
+          "key": "openalex",
+          "fetched": 20
+        }
+      ]
     },
     {
       "id": 56,
@@ -320,22 +353,37 @@
       "llm_requests": 1,
       "error": null,
       "sources": []
-    },
-    {
-      "id": 44,
-      "trigger": "schedule",
-      "status": "success",
-      "started_at": "2026-11-21T00:00:59Z",
-      "finished_at": "2026-11-21T00:01:04Z",
-      "items_fetched": 87,
-      "items_new": 12,
-      "llm_requests": 1,
-      "error": null,
-      "sources": []
     }
   ],
   "llm_usage": [
     {
+      "usage_date": "2026-12-05",
+      "provider": "ollama",
+      "model": "llama3.2",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
+      "usage_date": "2026-12-05",
+      "provider": "groq",
+      "model": "",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
+      "usage_date": "2026-12-05",
+      "provider": "gemini",
+      "model": "",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
       "usage_date": "2026-12-04",
       "provider": "ollama",
       "model": "llama3.2",
@@ -1201,33 +1249,6 @@
     },
     {
       "usage_date": "2026-11-02",
-      "provider": "ollama",
-      "model": "llama3.2",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-02",
-      "provider": "groq",
-      "model": "",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-02",
-      "provider": "gemini",
-      "model": "",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-01",
       "provider": "ollama",
       "model": "llama3.2",
       "requests": 1,

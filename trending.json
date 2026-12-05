@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T00:01:03.157Z",
+  "generated_at": "2026-12-05T00:01:19.580Z",
   "window_days": 7,
-  "from_date": "2026-11-27",
-  "digest_date": "2026-12-04",
+  "from_date": "2026-11-28",
+  "digest_date": "2026-12-05",
   "items_count": 10,
   "items": [
     {
@@ -10,7 +10,7 @@
       "title": "Qwen3 Technical Report",
       "url": "http://arxiv.org/abs/2505.09388",
       "category": "paper",
-      "delta": 1624,
+      "delta": 1774,
       "stars": 0
     },
     {
@@ -18,15 +18,7 @@
       "title": "DINOv2: Learning Robust Visual Features without Supervision",
       "url": "https://openreview.net/pdf?id=a68SUt6zFt",
       "category": "paper",
-      "delta": 1546,
-      "stars": 0
-    },
-    {
-      "item_id": 866,
-      "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
-      "url": "https://doi.org/10.1038/s41586-025-09422-z",
-      "category": "paper",
-      "delta": 1384,
+      "delta": 1698,
       "stars": 0
     },
     {
@@ -34,7 +26,15 @@
       "title": "The Llama 3 Herd of Models",
       "url": "https://arxiv.org/abs/2407.21783",
       "category": "paper",
-      "delta": 1372,
+      "delta": 1482,
+      "stars": 0
+    },
+    {
+      "item_id": 866,
+      "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+      "url": "https://doi.org/10.1038/s41586-025-09422-z",
+      "category": "paper",
+      "delta": 1434,
       "stars": 0
     },
     {
@@ -42,23 +42,7 @@
       "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
       "url": "http://arxiv.org/abs/2402.03300",
       "category": "paper",
-      "delta": 1292,
-      "stars": 0
-    },
-    {
-      "item_id": 873,
-      "title": "A Survey of Large Language Models",
-      "url": "https://doi.org/10.1007/s11704-026-60308-3",
-      "category": "paper",
-      "delta": 926,
-      "stars": 0
-    },
-    {
-      "item_id": 871,
-      "title": "Qwen2.5-VL Technical Report",
-      "url": "http://arxiv.org/abs/2502.13923",
-      "category": "paper",
-      "delta": 846,
+      "delta": 1376,
       "stars": 0
     },
     {
@@ -66,7 +50,23 @@
       "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
       "url": "https://doi.org/10.1136/bmj-2023-078378",
       "category": "paper",
-      "delta": 840,
+      "delta": 1000,
+      "stars": 0
+    },
+    {
+      "item_id": 873,
+      "title": "A Survey of Large Language Models",
+      "url": "https://doi.org/10.1007/s11704-026-60308-3",
+      "category": "paper",
+      "delta": 960,
+      "stars": 0
+    },
+    {
+      "item_id": 871,
+      "title": "Qwen2.5-VL Technical Report",
+      "url": "http://arxiv.org/abs/2502.13923",
+      "category": "paper",
+      "delta": 928,
       "stars": 0
     },
     {
@@ -74,7 +74,7 @@
       "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
       "url": "https://doi.org/10.1038/s41586-024-07487-w",
       "category": "paper",
-      "delta": 662,
+      "delta": 810,
       "stars": 0
     },
     {
@@ -82,7 +82,7 @@
       "title": "Qwen2.5 Technical Report",
       "url": "http://arxiv.org/abs/2412.15115",
       "category": "paper",
-      "delta": 596,
+      "delta": 654,
       "stars": 0
     }
   ]
