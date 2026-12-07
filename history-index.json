@@ -1,8 +1,272 @@
 {
-  "generated_at": "2026-12-06T00:01:02.149Z",
+  "generated_at": "2026-12-07T00:01:09.227Z",
   "days": 30,
-  "items_count": 440,
+  "items_count": 454,
   "items": [
+    {
+      "digest_date": "2026-12-07",
+      "key": "a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "LLM UI smells and how to avoid them",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "a589910bee441a57e4c70985dd08b0c9db6a726cdafbf48d127fb4a6ea4e4cdf",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Learnings from running an LLM honeypot network",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "5ace49a0caa4a2e67d383c25af9d0883adf1acf10564a6602198c8794b58fa0e",
+      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "0bd986effd759336240e9fd27cabddd3ec658e1b716840b864a2ebcaee632c88",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "9d0b38f8973162846bfd2e5742ff4a367eb7b44f24718f85be19d81733d0c550",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "The bitter lesson for agent memory",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "b450e551abb749314e4970d05ca7960149c2786e153025555994857bb25f56fa",
+      "title": "Show HN: Plastic disk force chain simulator",
+      "url": "https://forcechains.jkool.dev/",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.<p>You can add disks or increase pressure and see how the force redistibutes itself through the pile.",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "7e9681611ae93467f99d1d3a6ec877841deddd5e69036ef45708b1e357af7e8a",
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "4346a676d698d15a2edc9f10dac65bda9fb9b5ada2116ea13444a57c37c23cf5",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Mid-conversation system instructions in the Gemini API",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "7c883cdce3c9d83cab4c6be90123878f69d900e7a3102da1a9deac3e6c7fc273",
+      "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+      "url": "https://doi.org/10.1136/bmj-2023-078378",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "The TRIPOD (Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis) statement was published in 2015 to provide the minimum reporting recommendations for studies developing or evaluating the performance of a prediction model. Methodological advances in the field of prediction have since included the widespread use of artificial intelligence (AI) powered by machine learning methods to develop prediction models. An update to the TRIPOD statement is thus need",
+      "score": 0.84
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "4f7603ed6bb9ce9a33f635b8884dd80f012a4f9a647f296689fb7b3d492edc68",
+      "title": "DINOv2: Learning Robust Visual Features without Supervision",
+      "url": "https://openreview.net/pdf?id=a68SUt6zFt",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "The recent breakthroughs in natural language processing for model pretraining on large quantities of data have opened the way for similar foundation models in computer vision. These models could greatly simplify the use of images in any system by producing all-purpose visual features, i.e., features that work across image distributions and tasks without finetuning. This work shows that existing pretraining methods, especially self-supervised methods, can produce such features if trained on enoug",
+      "score": 0.816
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "93eb180b032e6408c3a5567cd6271485ace4f876fafa4efe37d965989e2c7e55",
+      "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+      "url": "https://doi.org/10.1038/s41586-024-07487-w",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "The introduction of AlphaFold 21 has spurred a revolution in modelling the structure of proteins and their interactions, enabling a huge range of applications in protein modelling and design2-6. Here we describe our AlphaFold 3 model with a substantially updated diffusion-based architecture that is capable of predicting the joint structure of complexes including proteins, nucleic acids, small molecules, ions and modified residues. The new AlphaFold model demonstrates substantially improved accur",
+      "score": 0.736
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "32c5d75e38e71ccc6a587da4bb31d3e4bc2b4f08fdf729cac83fad1fe8f82af0",
+      "title": "YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information",
+      "url": "https://doi.org/10.1007/978-3-031-72751-1_1",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "",
+      "score": 0.712
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "3ac3a36d6555ed6f8fc95ff5b67914825ee000886a0ec19dc3da6edfbe42abc0",
+      "title": "Qwen3 Technical Report",
+      "url": "http://arxiv.org/abs/2505.09388",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and Mixture-of-Expert (MoE) architectures, with parameter scales ranging from 0.6 to 235 billion. A key innovation in Qwen3 is the integration of thinking mode (for complex, multi-step reasoning) and non-thinking mode (for rapid, context-drive",
+      "score": 0.696
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "ea6afdae27cfb441680aa53f74a8ef9fcf484a82589f48878d8044c3385686f3",
+      "title": "The Llama 3 Herd of Models",
+      "url": "https://arxiv.org/abs/2407.21783",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Modern artificial intelligence (AI) systems are powered by foundation models. This paper presents a new set of foundation models, called Llama 3. It is a herd of language models that natively support multilinguality, coding, reasoning, and tool usage. Our largest model is a dense Transformer with 405B parameters and a context window of up to 128K tokens. This paper presents an extensive empirical evaluation of Llama 3. We find that Llama 3 delivers comparable quality to leading language models s",
+      "score": 0.64
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "3553e17b1830422225165918e736457124da6d68dab157da233cd158c80b7063",
+      "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+      "url": "http://arxiv.org/abs/2402.03300",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Mathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an impressive score of 51.7% on the competition-level MATH benchmark without relying on external toolkits and voting techniques, approaching the perfor",
+      "score": 0.632
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "915550d40a250083a96c993137985e4ea6255f5773ad13233973c1528b8b08a2",
+      "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+      "url": "https://doi.org/10.1038/s41586-025-09422-z",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "General reasoning represents a long-standing and formidable challenge in artificial intelligence (AI). Recent breakthroughs, exemplified by large language models (LLMs)1,2 and chain-of-thought (CoT) prompting3, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent on extensive human-annotated demonstrations and the capabilities of models are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs ca",
+      "score": 0.584
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "e58926fd0f2b743cbe33480258739e766e7ca76e34019e46507180ea0d1a8ef9",
+      "title": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "57573943b88d7f459fac9167ec5920fcb3e2491f9ea7bd9b31754baee67ec7a8",
+      "title": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "9c15c44739073614acb30bb6237c4641a23572c1f569213c09652bededfe47f6",
+      "title": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "6a97ade4ea7716199912c0ad1bb2bc6207dd98790af0042be2738fe222213665",
+      "title": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "An Agent Skill for making pixel art games and animations",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "e47cdef8cdf9b251e50717d2edfafe23c09e7bce5f3075724801de146934df3f",
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "31a5d4a34c0336ace536f7d313f82368abbf09f1079bd94e59c06fa3648ed2dc",
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "MCP Filesystem Tools",
+      "score": 0.78
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "b73326eca1a409a7b001b80ed2919ec22711a182207f73c730bd83614be7d22c",
+      "title": "theNetworkChuck/the-burrow",
+      "url": "https://github.com/theNetworkChuck/the-burrow",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+      "score": 0.628
+    },
+    {
+      "digest_date": "2026-12-07",
+      "key": "3d411f905bb47bf2f9eb81b8cead2051dd49bbca68bee73ab00aee8de6f1e038",
+      "title": "l0K1ngg/how-to-train-your-gpt-zh",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "score": 0.616
+    },
     {
       "digest_date": "2026-12-06",
       "key": "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905",
@@ -248,12 +512,12 @@
     {
       "digest_date": "2026-12-06",
       "key": "31a5d4a34c0336ace536f7d313f82368abbf09f1079bd94e59c06fa3648ed2dc",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
       "category": "repo",
       "section": "repo",
       "tags": null,
-      "purpose": "OpenAI mcpfs: MCP Filesystem Tools",
+      "purpose": "MCP Filesystem Tools",
       "score": 0.94
     },
     {
@@ -4732,116 +4996,6 @@
       "tags": null,
       "purpose": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
       "score": 0.8488
-    },
-    {
-      "digest_date": "2026-11-07",
-      "key": "485654c1f98a7cdcb6064f6e64d0e23046003494af425773d67115f9624ac235",
-      "title": "Gemini Omni 1.2 Flash",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Gemini Omni 1.2 Flash",
-      "score": 0.7612
-    },
-    {
-      "digest_date": "2026-11-07",
-      "key": "1cff92b3d4b08e145f06db7e862958295ef5e1e687fde0e5c1932bf37487bfbf",
-      "title": "US FAA says it will phase out floppy disks from air traffic control by 2028",
-      "url": "https://www.reuters.com/world/us/us-faa-says-it-will-phase-out-floppy-disks-air-traffic-control-by-2028-2026-11-05",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "US FAA says it will phase out floppy disks from air traffic control by 2028",
-      "score": 0.7356
-    },
-    {
-      "digest_date": "2026-11-07",
-      "key": "e0c8b4541e0b5e8be31a9bff4568011d13ec940dcb82958e18289ef296b725f4",
-      "title": "AI is dramatically accelerating AI research",
-      "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "AI is dramatically accelerating AI research",
-      "score": 0.6604
-    },
-    {
-      "digest_date": "2026-11-07",
-      "key": "bc00e1abe23c7a7329aa814fe5150dfaef6f5ba5421ddaf868c92523c290ff65",
-      "title": "Memorilla: Latent Semantic Memory for LLMs",
-      "url": "https://arxiv.org/abs/2610.21375",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Memorilla: Latent Semantic Memory for LLMs",
-      "score": 0.59
-    },
-    {
-      "digest_date": "2026-11-07",
-      "key": "c1c67cc6800fc35aff8a2324581fbcf3377a02dd5ce856dbb513de80a80ab407",
-      "title": "Restaurant Delivery Payment-Skimming Campaign",
-      "url": "https://www.infohawk.com/news/2026-11-05-scamwich-restaurant-skimming",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Restaurant Delivery Payment-Skimming Campaign",
-      "score": 0.5876
-    },
-    {
-      "digest_date": "2026-11-07",
-      "key": "d51d4d67577c8a7aebb9e2cbfa90a7557eb49262416e72d194eac138e9bc2b36",
-      "title": "KKKKhazix/agent-autoloop",
-      "url": "https://github.com/KKKKhazix/agent-autoloop",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-07",
-      "key": "3e4fba2ab329d27770d4c8bc3939e258c02a5a56f3aafe926f112ac9a59bc8e4",
-      "title": "worldonlyu/Google_AI_Pro_2Year_ZeroCost_Auto",
-      "url": "https://github.com/worldonlyu/Google_AI_Pro_2Year_ZeroCost_Auto",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "Google_AI_Pro_2Year_ZeroCost_Auto",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-07",
-      "key": "2e3153378c0d5f3e9dfe017ce91ebca988c5cf2a552a2548d7f55c09606bf957",
-      "title": "wquguru/cicada",
-      "url": "https://github.com/wquguru/cicada",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-07",
-      "key": "c3810de547986e1dff80b25eba326bb02843f63d4325f566e09acbc3ba394735",
-      "title": "caru-ini/stack-diagram",
-      "url": "https://github.com/caru-ini/stack-diagram",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-07",
-      "key": "43b226d3f8c0e87c3fdf7fa8316496f119acaaf775fc37647e450f03a34c5e8d",
-      "title": "Sandflow-ai/sand3d",
-      "url": "https://github.com/Sandflow-ai/sand3d",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "3D modeling in Python, built for LLMs.",
-      "score": 0.8532
     }
   ]
 }

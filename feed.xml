@@ -1,179 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-06</title>
+    <title>AI Tech Radar - 2026-12-07</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[NEWS] Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
-      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-      <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;openai.com&amp;#x2F;index&amp;#x2F;joint-statement-recent-advances-cryptography&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;openai.com&amp;#x2F;index&amp;#x2F;joint-statement-recent-advances-cry...&lt;/a&gt;]]></description>
+      <title>[NEWS] LLM UI smells and how to avoid them</title>
+      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+      <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 LLM UI smells and how to avoid them]]></description>
     </item>
     <item>
-      <title>[NEWS] Mistral Vibe: The coding agent for chonky codebases</title>
-      <link>https://mistral.ai/products/vibe</link>
-      <guid isPermaLink="false">https://mistral.ai/products/vibe#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Mistral Vibe: The coding agent for chonky codebases]]></description>
+      <title>[NEWS] Learnings from running an LLM honeypot network</title>
+      <link>https://vectoral.com/blog/llm-honeypot-network</link>
+      <guid isPermaLink="false">https://vectoral.com/blog/llm-honeypot-network#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Learnings from running an LLM honeypot network]]></description>
     </item>
     <item>
-      <title>[NEWS] Brazil Sends Google the Bill for YouTube&apos;s Fake AI Doctors</title>
-      <link>https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors</link>
-      <guid isPermaLink="false">https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Brazil Sends Google the Bill for YouTube&apos;s Fake AI Doctors]]></description>
+      <title>[NEWS] Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU</title>
+      <link>http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html</link>
+      <guid isPermaLink="false">http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU]]></description>
     </item>
     <item>
-      <title>[NEWS] All-Attention Transformer</title>
-      <link>https://arxiv.org/abs/1907.01470</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/1907.01470#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 All-Attention Transformer]]></description>
+      <title>[NEWS] Claude now burns your own tokens preparing bug reports for Anthropic</title>
+      <link>https://twitter.com/game00dev/status/2129709935953076495</link>
+      <guid isPermaLink="false">https://twitter.com/game00dev/status/2129709935953076495#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Claude now burns your own tokens preparing bug reports for Anthropic]]></description>
     </item>
     <item>
-      <title>[NEWS] AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
-      <link>https://journals.sagepub.com/doi/10.1177/10949968261487442</link>
-      <guid isPermaLink="false">https://journals.sagepub.com/doi/10.1177/10949968261487442#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment]]></description>
+      <title>[NEWS] The bitter lesson for agent memory</title>
+      <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+      <guid isPermaLink="false">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The bitter lesson for agent memory]]></description>
     </item>
     <item>
-      <title>[NEWS] Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters</title>
-      <link>https://d20bench.com/</link>
-      <guid isPermaLink="false">https://d20bench.com/#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters]]></description>
+      <title>[NEWS] Show HN: Plastic disk force chain simulator</title>
+      <link>https://forcechains.jkool.dev/</link>
+      <guid isPermaLink="false">https://forcechains.jkool.dev/#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.&lt;p&gt;You can add disks or increase pressure and see how the force redistibutes itself through the pile.]]></description>
     </item>
     <item>
-      <title>[NEWS] 13 Years&apos; Data Fuels NASA&apos;s Prithvi AI Model</title>
-      <link>https://quantumzeitgeist.com/nasa-prithvi-ai-years-data</link>
-      <guid isPermaLink="false">https://quantumzeitgeist.com/nasa-prithvi-ai-years-data#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 13 Years&apos; Data Fuels NASA&apos;s Prithvi AI Model]]></description>
+      <title>[NEWS] Trump Waived the Pollution Rules at a Texas Plant. It&apos;s Spewing Carcinogens</title>
+      <link>https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html</link>
+      <guid isPermaLink="false">https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Trump Waived the Pollution Rules at a Texas Plant. It&apos;s Spewing Carcinogens]]></description>
     </item>
     <item>
-      <title>[NEWS] Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
-      <link>https://an.dywa.ng/ecc.html</link>
-      <guid isPermaLink="false">https://an.dywa.ng/ecc.html#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Did AI rediscover a cryptographic attack NSA had known since 2015?]]></description>
-    </item>
-    <item>
-      <title>[PAPER] The Llama 3 Herd of Models</title>
-      <link>https://arxiv.org/abs/2407.21783</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2407.21783#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Modern artificial intelligence (AI) systems are powered by foundation models. This paper presents a new set of foundation models, called Llama 3. It is a herd of language models that natively support multilinguality, coding, reasoning, and tool usage. Our largest model is a dense Transformer with 405B parameters and a context window of up to 128K tokens. This paper presents an extensive empirical evaluation of Llama 3. We find that Llama 3 delivers comparable quality to leading language models s]]></description>
-    </item>
-    <item>
-      <title>[PAPER] Qwen3 Technical Report</title>
-      <link>http://arxiv.org/abs/2505.09388</link>
-      <guid isPermaLink="false">http://arxiv.org/abs/2505.09388#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and Mixture-of-Expert (MoE) architectures, with parameter scales ranging from 0.6 to 235 billion. A key innovation in Qwen3 is the integration of thinking mode (for complex, multi-step reasoning) and non-thinking mode (for rapid, context-drive]]></description>
-    </item>
-    <item>
-      <title>[PAPER] Accurate structure prediction of biomolecular interactions with AlphaFold 3</title>
-      <link>https://doi.org/10.1038/s41586-024-07487-w</link>
-      <guid isPermaLink="false">https://doi.org/10.1038/s41586-024-07487-w#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The introduction of AlphaFold 21 has spurred a revolution in modelling the structure of proteins and their interactions, enabling a huge range of applications in protein modelling and design2-6. Here we describe our AlphaFold 3 model with a substantially updated diffusion-based architecture that is capable of predicting the joint structure of complexes including proteins, nucleic acids, small molecules, ions and modified residues. The new AlphaFold model demonstrates substantially improved accur]]></description>
-    </item>
-    <item>
-      <title>[PAPER] DINOv2: Learning Robust Visual Features without Supervision</title>
-      <link>https://openreview.net/pdf?id=a68SUt6zFt</link>
-      <guid isPermaLink="false">https://openreview.net/pdf?id=a68SUt6zFt#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The recent breakthroughs in natural language processing for model pretraining on large quantities of data have opened the way for similar foundation models in computer vision. These models could greatly simplify the use of images in any system by producing all-purpose visual features, i.e., features that work across image distributions and tasks without finetuning. This work shows that existing pretraining methods, especially self-supervised methods, can produce such features if trained on enoug]]></description>
+      <title>[NEWS] Mid-conversation system instructions in the Gemini API</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Mid-conversation system instructions in the Gemini API]]></description>
     </item>
     <item>
       <title>[PAPER] TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods</title>
       <link>https://doi.org/10.1136/bmj-2023-078378</link>
-      <guid isPermaLink="false">https://doi.org/10.1136/bmj-2023-078378#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1136/bmj-2023-078378#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 The TRIPOD (Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis) statement was published in 2015 to provide the minimum reporting recommendations for studies developing or evaluating the performance of a prediction model. Methodological advances in the field of prediction have since included the widespread use of artificial intelligence (AI) powered by machine learning methods to develop prediction models. An update to the TRIPOD statement is thus need]]></description>
     </item>
     <item>
-      <title>[PAPER] DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning</title>
-      <link>https://doi.org/10.1038/s41586-025-09422-z</link>
-      <guid isPermaLink="false">https://doi.org/10.1038/s41586-025-09422-z#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 General reasoning represents a long-standing and formidable challenge in artificial intelligence (AI). Recent breakthroughs, exemplified by large language models (LLMs)1,2 and chain-of-thought (CoT) prompting3, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent on extensive human-annotated demonstrations and the capabilities of models are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs ca]]></description>
+      <title>[PAPER] DINOv2: Learning Robust Visual Features without Supervision</title>
+      <link>https://openreview.net/pdf?id=a68SUt6zFt</link>
+      <guid isPermaLink="false">https://openreview.net/pdf?id=a68SUt6zFt#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The recent breakthroughs in natural language processing for model pretraining on large quantities of data have opened the way for similar foundation models in computer vision. These models could greatly simplify the use of images in any system by producing all-purpose visual features, i.e., features that work across image distributions and tasks without finetuning. This work shows that existing pretraining methods, especially self-supervised methods, can produce such features if trained on enoug]]></description>
+    </item>
+    <item>
+      <title>[PAPER] Accurate structure prediction of biomolecular interactions with AlphaFold 3</title>
+      <link>https://doi.org/10.1038/s41586-024-07487-w</link>
+      <guid isPermaLink="false">https://doi.org/10.1038/s41586-024-07487-w#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The introduction of AlphaFold 21 has spurred a revolution in modelling the structure of proteins and their interactions, enabling a huge range of applications in protein modelling and design2-6. Here we describe our AlphaFold 3 model with a substantially updated diffusion-based architecture that is capable of predicting the joint structure of complexes including proteins, nucleic acids, small molecules, ions and modified residues. The new AlphaFold model demonstrates substantially improved accur]]></description>
+    </item>
+    <item>
+      <title>[PAPER] YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information</title>
+      <link>https://doi.org/10.1007/978-3-031-72751-1_1</link>
+      <guid isPermaLink="false">https://doi.org/10.1007/978-3-031-72751-1_1#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[]]></description>
+    </item>
+    <item>
+      <title>[PAPER] Qwen3 Technical Report</title>
+      <link>http://arxiv.org/abs/2505.09388</link>
+      <guid isPermaLink="false">http://arxiv.org/abs/2505.09388#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and Mixture-of-Expert (MoE) architectures, with parameter scales ranging from 0.6 to 235 billion. A key innovation in Qwen3 is the integration of thinking mode (for complex, multi-step reasoning) and non-thinking mode (for rapid, context-drive]]></description>
+    </item>
+    <item>
+      <title>[PAPER] The Llama 3 Herd of Models</title>
+      <link>https://arxiv.org/abs/2407.21783</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2407.21783#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Modern artificial intelligence (AI) systems are powered by foundation models. This paper presents a new set of foundation models, called Llama 3. It is a herd of language models that natively support multilinguality, coding, reasoning, and tool usage. Our largest model is a dense Transformer with 405B parameters and a context window of up to 128K tokens. This paper presents an extensive empirical evaluation of Llama 3. We find that Llama 3 delivers comparable quality to leading language models s]]></description>
     </item>
     <item>
       <title>[PAPER] DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models</title>
       <link>http://arxiv.org/abs/2402.03300</link>
-      <guid isPermaLink="false">http://arxiv.org/abs/2402.03300#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">http://arxiv.org/abs/2402.03300#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Mathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an impressive score of 51.7% on the competition-level MATH benchmark without relying on external toolkits and voting techniques, approaching the perfor]]></description>
     </item>
     <item>
-      <title>[PAPER] DeepSeek-V3 Technical Report</title>
-      <link>http://arxiv.org/abs/2412.19437</link>
-      <guid isPermaLink="false">http://arxiv.org/abs/2412.19437#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance. We pre-tr]]></description>
+      <title>[PAPER] DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning</title>
+      <link>https://doi.org/10.1038/s41586-025-09422-z</link>
+      <guid isPermaLink="false">https://doi.org/10.1038/s41586-025-09422-z#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 General reasoning represents a long-standing and formidable challenge in artificial intelligence (AI). Recent breakthroughs, exemplified by large language models (LLMs)1,2 and chain-of-thought (CoT) prompting3, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent on extensive human-annotated demonstrations and the capabilities of models are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs ca]]></description>
     </item>
     <item>
       <title>[REPO] seeARMS/keystone</title>
       <link>https://github.com/seeARMS/keystone</link>
-      <guid isPermaLink="false">https://github.com/seeARMS/keystone#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/seeARMS/keystone#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.]]></description>
     </item>
     <item>
       <title>[REPO] DimitriFourny/vibeOS</title>
       <link>https://github.com/DimitriFourny/vibeOS</link>
-      <guid isPermaLink="false">https://github.com/DimitriFourny/vibeOS#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/DimitriFourny/vibeOS#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.]]></description>
     </item>
     <item>
       <title>[REPO] okimesem1983/blender-ai-mcp-addon</title>
       <link>https://github.com/okimesem1983/blender-ai-mcp-addon</link>
-      <guid isPermaLink="false">https://github.com/okimesem1983/blender-ai-mcp-addon#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/okimesem1983/blender-ai-mcp-addon#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.]]></description>
-    </item>
-    <item>
-      <title>[REPO] rinbayconra1977/mit-institute-free-ai-api</title>
-      <link>https://github.com/rinbayconra1977/mit-institute-free-ai-api</link>
-      <guid isPermaLink="false">https://github.com/rinbayconra1977/mit-institute-free-ai-api#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.]]></description>
     </item>
     <item>
       <title>[REPO] xikhar/pixelcore</title>
       <link>https://github.com/xikhar/pixelcore</link>
-      <guid isPermaLink="false">https://github.com/xikhar/pixelcore#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/xikhar/pixelcore#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 An Agent Skill for making pixel art games and animations]]></description>
     </item>
     <item>
-      <title>[REPO] Donglai-Wang/scholar-board</title>
-      <link>https://github.com/Donglai-Wang/scholar-board</link>
-      <guid isPermaLink="false">https://github.com/Donglai-Wang/scholar-board#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows &amp; macOS)]]></description>
+      <title>[REPO] wrong-nebula/forma</title>
+      <link>https://github.com/wrong-nebula/forma</link>
+      <guid isPermaLink="false">https://github.com/wrong-nebula/forma#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server]]></description>
     </item>
     <item>
-      <title>[REPO] OpenAI mcpfs: MCP Filesystem Tools</title>
+      <title>[REPO] openai/mcpfs</title>
       <link>https://github.com/openai/mcpfs</link>
-      <guid isPermaLink="false">https://github.com/openai/mcpfs#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 OpenAI mcpfs: MCP Filesystem Tools]]></description>
+      <guid isPermaLink="false">https://github.com/openai/mcpfs#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 MCP Filesystem Tools]]></description>
     </item>
     <item>
-      <title>[REPO] xuliang2024/wechat-notify-agent</title>
-      <link>https://github.com/xuliang2024/wechat-notify-agent</link>
-      <guid isPermaLink="false">https://github.com/xuliang2024/wechat-notify-agent#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification &amp; push gateway]]></description>
+      <title>[REPO] theNetworkChuck/the-burrow</title>
+      <link>https://github.com/theNetworkChuck/the-burrow</link>
+      <guid isPermaLink="false">https://github.com/theNetworkChuck/the-burrow#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.]]></description>
+    </item>
+    <item>
+      <title>[REPO] l0K1ngg/how-to-train-your-gpt-zh</title>
+      <link>https://github.com/l0K1ngg/how-to-train-your-gpt-zh</link>
+      <guid isPermaLink="false">https://github.com/l0K1ngg/how-to-train-your-gpt-zh#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释]]></description>
     </item>
   </channel>
 </rss>
