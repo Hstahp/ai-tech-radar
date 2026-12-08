@@ -1,8 +1,272 @@
 {
-  "generated_at": "2026-12-07T00:01:09.227Z",
+  "generated_at": "2026-12-08T00:01:02.365Z",
   "days": 30,
-  "items_count": 454,
+  "items_count": 468,
   "items": [
+    {
+      "digest_date": "2026-12-08",
+      "key": "0b498806f5749f02e9b4f3ef8cb626619809152eaee681a8dc2c9aaa34b59d3f",
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "1f700d41f830aaca1d7f3dc7e8f43c85ec9fddbef3d408e9fcbd55e251db0095",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t really even exist.<p>I think the user&#x27;s domain knowledge and the model&#x27;s ability almost ful",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "9daa23eed280a52b707c2b2aaecef335c6b1a99afe9dc9d47af58458d3e0c7e5",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Critical Vulnerability Chain in TeamViewer Clients",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "92001ea4b207e66ae1d161727df74209ff64a951855f2756b745d0cddd7396d1",
+      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "url": "https://github.com/gfire-sigs/gvx",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Hi HackerNews, I&#x27;m the author of gvx.<p>I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor&#x27;s Sentry application kernel in userspace.<p>It supports standard OCI containers, dind, and local k3s clusters, and provides ",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "LLM UI smells and how to avoid them",
+      "score": 0.45
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "a589910bee441a57e4c70985dd08b0c9db6a726cdafbf48d127fb4a6ea4e4cdf",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Learnings from running an LLM honeypot network",
+      "score": 0.45
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "5ace49a0caa4a2e67d383c25af9d0883adf1acf10564a6602198c8794b58fa0e",
+      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "score": 0.45
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "0bd986effd759336240e9fd27cabddd3ec658e1b716840b864a2ebcaee632c88",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "score": 0.45
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "e094159de8cf3ec163a91fcc167623947790d61f201cabcd90c135d724e3277a",
+      "title": "Qwen3-VL Technical Report",
+      "url": "http://arxiv.org/abs/2511.21631",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "We introduce Qwen3-VL, the most capable vision-language model in the Qwen series to date, achieving superior performance across a broad range of multimodal benchmarks. It natively supports interleaved contexts of up to 256K tokens, seamlessly integrating text, images, and video. The model family includes both dense (2B/4B/8B/32B) and mixture-of-experts (30B-A3B/235B-A22B) variants to accommodate diverse latency-quality trade-offs. Qwen3-VL delivers three core pillars: (i) markedly stronger pure-",
+      "score": 0.736
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "89ab355a3194969f64b4f502cd16bb39ee15134893819e4595e3041edf967736",
+      "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+      "url": "https://arxiv.org/abs/2612.04896",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Vision-language-action (VLA) models follow language commands across many scenes, yet struggle with vague or knowledge-intensive instructions, multi-step tasks and recovery. A vision-language orchestrator that hands a VLA one subgoal at a time can follow such instructions, but the VLA is trained without it, and naively fine-tuning the VLA often lowers overall system success. We present PAT, a local physical agent that trains its VLA inside this hierarchy. Specifically, executor self-bootstrapping teaches the VLA to carry out the orchestrator's subgoals, and orchestrator distillation trains a local vision-language model to serve as the orchestrator so that the agent needs no cloud API. Across eight benchmarks in three simulators, PAT significantly outperforms the VLA alone by up to 21.5 pp. With the same distilled orchestrator, self-bootstrapping significantly lifts the agent over its frozen VLA by 8.0-13.1 pp on newly generated tasks, and by 7.8 pp without simulator success signals. A hierarchical agent can thus improve its VLA from its own successes without new expert demonstrations. Webiste: https://lukelin-web.github.io/pat-website/",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "b260c3879e1751db171ed7005f07dd927e2ded824587f4a33caae16c2b1ced7f",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "url": "https://arxiv.org/abs/2612.06252",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and π_{0.5}, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "91dbdd68f0e7c257cc9959bf1acc0935983a3ad703d266c6f7af665b9c30deed",
+      "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+      "url": "https://arxiv.org/abs/2612.07598",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Models trained on millions of online chess games can predict which move a human player of a given rating will choose. Standard chess, however, rewards memorization of opening theory, making it unclear how well these models generalize beyond familiar openings. We study this question in Chess960, a variant that randomizes the starting position of the pieces behind the pawns, reducing the usefulness of memorized opening lines. This setting allows us to examine whether better in-distribution prediction translates into better zero-shot transfer and adaptation. Comparing the same Lichess players in both variants, we find that Maia-3 predicts Chess960 moves markedly worse, with perplexity 1.6 to 1.9 times as high. Larger versions of the model predict standard chess better but Chess960 worse. This reversal is concentrated in the first 10 plies (five moves by each player), which standard evaluations exclude. Despite poorer zero-shot transfer, larger models adapt better: the largest model, fine-tuned on 256 Chess960 training games, outperforms the smallest model, fine-tuned on 65,536 games. Improvements extend to new players and previously unseen starting positions, with little loss in standard chess prediction. We introduce held-out test sets as a benchmark for human-move prediction beyond familiar openings.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "d88ff6dac694541c12af001e77b6ae74bd0e14970b82079a49db5133a52ffd08",
+      "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+      "url": "https://arxiv.org/abs/2612.06478",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis is critical for strongest capability, and reasoning-action-observation joint agentic training leads to unprecedentedly good performance in complex domains. We introduce O-JAT, an agentic system of a light-weight orchestration model and an object-centric operation space of visual grounding tools for fine-grained and fast system coordination, with a subsequent three-stage agentic training strategy that enhances orchestrator's reasoning-action and tracking tool observation for domain expertise. Our method achieves frontier performance on two complex video understanding tasks with much more efficient Qwen3-VL-8B centralized model, including physics-based anomaly detection Phys-AD and human-object interaction HandyVQA, surpassing expensive frontier models including GPT-4o and latest agentic systems.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "0451506cb14144d4e5061e25066e4d1ee8c2236d4fccf090c6dd65bfa4a906d1",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "url": "https://arxiv.org/abs/2612.06945",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation. We introduce AgentMixerBench, a benchmark that simulates a mixer where agents meet on behalf of their users to find opportunities between them. Across 3,509 conversations and 14 models, we first show that different models make different privacy-utility tradeoffs: when users state no privacy preference, some find fewer than half of the opportunities, while others irrelevantly disclose up to 21% of the facts they hold. Surprisingly, newer model releases do not meaningfully improve these tradeoffs, whereas larger models within the same generation do. Second, models are much more responsive to prompts steering them toward privacy than toward utility: the median model cuts 75% of its irrelevant disclosure when its user prefers privacy, but finds only 22% of the opportunities it missed when its user prefers utility. Which models are Pareto-optimal depends on the user's privacy preference: Muse Spark 1.3 is Pareto-optimal under a preference for privacy but not for utility, and GPT-6 Luna the reverse. Finally, multi-agent privacy is relational: in all models tested, an agent discloses more irrelevant facts when its partner's user prefers utility, even if its own user prefers privacy. Our results suggest that privacy-utility tradeoffs will depend less on newer model releases than on the model providers and model sizes that people choose, the privacy preferences they give their agents, and the privacy behavior of the agents they meet.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "13d9f10d59315cfd13bd6eabf46759a9c1698535fbbcfa931c66d724d8c39d0d",
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "url": "https://arxiv.org/abs/2612.07837",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built with the task of world modeling in mind. In contrast, in settings where hard-coded physics simulations are standard (e.g., autonomous driving or robotics), world models often rely on explicit 3D, sensor information or dedicated logic engines. In this work, we study how explicit state information can be used alongside video data to unlock new properties of video world models: We first show that a modular training recipe enables improved efficiency. We also exploit the structure of the state space to infuse LLM priors during training as a form of data augmentation to correct policy bias or introduce novel actions. Second, we propose a dual-stream model where states and frames are noised separately, such that the model can also train on unpaired data: With only 10% of the clips paired and the rest video-only, it comes within 0.4 gFID of the fully paired model with the same state error. We show that modeling both the states and video streams jointly also induces a natural measure of uncertainty of the full world state, which may only be partially observable in the video. Finally, we design state-based metrics for the Rocket Science dataset to evaluate the world model's in-game physics understanding, and confirm our main findings on a second game, ViZDoom.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "fd445eafc6955aa358f54fdb150ccfdb2a12a5183e165dade7ae59ad8cde8d6d",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "url": "https://arxiv.org/abs/2612.07857",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet agents that learned came to release more policy-denied data to requesters whose authorization context they had never learned from. On six open models from 7B to 32B parameters, six generations of learning multiplied these releases by 1.7 to 3.2, and 59% to 79% of the final increase was already there after the first consolidation into memory notes.\n  We trace the increase to the missing scope. Each learned artifact can be bound to the policy key of the episode it came from (authenticated role, declared purpose, consent state); a derived artifact inherits the intersection of its parents' labels, and the selector filters by label before it ranks. At any key the agent never learned at, its prompt is then the pre-learning prompt by construction: confined agents matched the pre-learning agent in all 3,672 comparisons outside the learned keys. Switching the filter off with the learned libraries unchanged brought the increase back, and writing each artifact's scope into the prompt without enforcing it removed only 30% and 64% of it. Two preregistered studies (1,280 learning lineages) establish these results on two primary models; follow-up runs extend them to larger models and to real records from MIMIC-IV and the PKDD'99 bank data.\n  Confinement gives up transfer of lessons across contexts: raw task completion was two to eight points lower than with unconfined learning. Counting only tasks completed without a denied release, confined learning did as well or better on both primary models.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "2958d99d1164341a534cde1d3f931cdc78099da971a38b1e21ba355ac2d2ce95",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Game-Anything: Play Games. Learn Anything",
+      "score": 0.94
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "4648aa17205da106552f55d86108739d09379018bee5841776dc2d683a07bee3",
+      "title": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Blender MCP, in Rust. 20x faster tool calls.",
+      "score": 0.94
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "a175cf0ba86a9dc9e163b43e4cbe83f919d41c7516fc1bb52484ce44acacc8c0",
+      "title": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "📚 《从零开始设计智能体》",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "57573943b88d7f459fac9167ec5920fcb3e2491f9ea7bd9b31754baee67ec7a8",
+      "title": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "6a97ade4ea7716199912c0ad1bb2bc6207dd98790af0042be2738fe222213665",
+      "title": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "An Agent Skill for making pixel art games and animations",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "76314cb204840244d563e486ddffabe008535c95175a55266fa578a7c68b5d9f",
+      "title": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "score": 0.716
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "be83cbe960eda31ea80fb59490c5634fd8b320e325125763ab9a495634b4edc2",
+      "title": "matheusmongarde/zapflow",
+      "url": "https://github.com/matheusmongarde/zapflow",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+      "score": 0.656
+    },
+    {
+      "digest_date": "2026-12-08",
+      "key": "6a21788efd8db6516a902ad02de214197d922215167634e366b30aa7166b1cd8",
+      "title": "pihedy/laravel-cobol",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
+      "score": 0.596
+    },
     {
       "digest_date": "2026-12-07",
       "key": "a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
@@ -792,7 +1056,7 @@
       "category": "repo",
       "section": "repo",
       "tags": null,
-      "purpose": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "purpose": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
       "score": 0.54
     },
     {
@@ -4886,116 +5150,6 @@
       "tags": null,
       "purpose": "Google_AI_Pro_2Year_ZeroCost_Auto",
       "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-08",
-      "key": "8017ce29f6d88c8d95a2209177888f3f25a01062fdf68e0d0a30026ee2c203ba",
-      "title": "The end of Microsoft Research's AI Frontiers group",
-      "url": "https://hunch.net/?p=13764006",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "<a href=\"https:&#x2F;&#x2F;archive.is&#x2F;AaY5O\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.is&#x2F;AaY5O</a><p><a href=\"https:&#x2F;&#x2F;businessexaminer.ca&#x2F;victoria-articles&#x2F;item&#x2F;microsoft-researcher-john-langford-exits-as-ai-frontiers-group-is-declared&#x2F;\" rel=\"nofollow\">https:&",
-      "score": 0.7916
-    },
-    {
-      "digest_date": "2026-11-08",
-      "key": "f7c4b6b4979900dd8b0acc449ccb4d23b2339f7ae5c3b0992a087d74cb3f013b",
-      "title": "How Long Can Life Wait?",
-      "url": "https://mceglowski.substack.com/p/how-long-can-life-wait",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "How Long Can Life Wait?",
-      "score": 0.6244
-    },
-    {
-      "digest_date": "2026-11-08",
-      "key": "10bdc73097cfd2386d0a762b95dc77e518c680989d890e766788d398671a3536",
-      "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-      "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-      "score": 0.6148
-    },
-    {
-      "digest_date": "2026-11-08",
-      "key": "e9faad409040a5470341b922588bdc219399c37fc32d90560fd3b13801913fd7",
-      "title": "Uranium cubes reveal why the German nuclear project failed",
-      "url": "https://arstechnica.com/science/2026/11/uranium-cubes-reveal-why-the-german-nuclear-project-failed",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Uranium cubes reveal why the German nuclear project failed",
-      "score": 0.5644
-    },
-    {
-      "digest_date": "2026-11-08",
-      "key": "2d0f77b80e4094290960b65cecc4f4459c5885e93c9f18e8f9f1e3dac542b9c0",
-      "title": "Show HN: An offline desktop companion to help maintain a healthy blink rhythm",
-      "url": "https://eyesrhythm.com/",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Profession like software engineer, mechanical &#x2F; graphics designer takes a lot of strain on your eyes, observing minute details for hours and hours on screen can significantly reduce the blink rate which you might not even notice until it gets irreversibly painful, leaving you with dry eyes. I a",
-      "score": 0.542
-    },
-    {
-      "digest_date": "2026-11-08",
-      "key": "16d98e3fe2b26ac8f683efae8c68a067fbe178fb6b4ad8dea505799012aade1f",
-      "title": "voyager-so/vork",
-      "url": "https://github.com/voyager-so/vork",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "Headless 3D and VFX engine for agents. Research preview.",
-      "score": 0.888
-    },
-    {
-      "digest_date": "2026-11-08",
-      "key": "43b226d3f8c0e87c3fdf7fa8316496f119acaaf775fc37647e450f03a34c5e8d",
-      "title": "Sandflow-ai/sand3d",
-      "url": "https://github.com/Sandflow-ai/sand3d",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "3D modeling in Python, built for LLMs.",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-08",
-      "key": "d51d4d67577c8a7aebb9e2cbfa90a7557eb49262416e72d194eac138e9bc2b36",
-      "title": "KKKKhazix/agent-autoloop",
-      "url": "https://github.com/KKKKhazix/agent-autoloop",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-08",
-      "key": "3e4fba2ab329d27770d4c8bc3939e258c02a5a56f3aafe926f112ac9a59bc8e4",
-      "title": "worldonlyu/Google_AI_Pro_2Year_ZeroCost_Auto",
-      "url": "https://github.com/worldonlyu/Google_AI_Pro_2Year_ZeroCost_Auto",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "Google_AI_Pro_2Year_ZeroCost_Auto",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-08",
-      "key": "2abce8109659f034526b1de1de5fdbb93583fbd1f9f7018e10b25a430e4766d2",
-      "title": "sarpstar/cinecode",
-      "url": "https://github.com/sarpstar/cinecode",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
-      "score": 0.8488
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T00:01:09.222Z",
+  "generated_at": "2026-12-08T00:01:02.358Z",
   "window_days": 7,
-  "from_date": "2026-11-30",
-  "digest_date": "2026-12-07",
+  "from_date": "2026-12-01",
+  "digest_date": "2026-12-08",
   "items_count": 10,
   "items": [
     {
@@ -10,7 +10,7 @@
       "title": "Qwen3 Technical Report",
       "url": "http://arxiv.org/abs/2505.09388",
       "category": "paper",
-      "delta": 1958,
+      "delta": 2026,
       "stars": 0
     },
     {
@@ -18,7 +18,7 @@
       "title": "DINOv2: Learning Robust Visual Features without Supervision",
       "url": "https://openreview.net/pdf?id=a68SUt6zFt",
       "category": "paper",
-      "delta": 1926,
+      "delta": 2008,
       "stars": 0
     },
     {
@@ -26,7 +26,7 @@
       "title": "The Llama 3 Herd of Models",
       "url": "https://arxiv.org/abs/2407.21783",
       "category": "paper",
-      "delta": 1650,
+      "delta": 1724,
       "stars": 0
     },
     {
@@ -34,7 +34,7 @@
       "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
       "url": "https://doi.org/10.1038/s41586-025-09422-z",
       "category": "paper",
-      "delta": 1566,
+      "delta": 1620,
       "stars": 0
     },
     {
@@ -42,7 +42,7 @@
       "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
       "url": "http://arxiv.org/abs/2402.03300",
       "category": "paper",
-      "delta": 1500,
+      "delta": 1562,
       "stars": 0
     },
     {
@@ -50,7 +50,7 @@
       "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
       "url": "https://doi.org/10.1136/bmj-2023-078378",
       "category": "paper",
-      "delta": 1234,
+      "delta": 1288,
       "stars": 0
     },
     {
@@ -58,7 +58,7 @@
       "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
       "url": "https://doi.org/10.1038/s41586-024-07487-w",
       "category": "paper",
-      "delta": 1052,
+      "delta": 1110,
       "stars": 0
     },
     {
@@ -66,7 +66,7 @@
       "title": "Qwen2.5-VL Technical Report",
       "url": "http://arxiv.org/abs/2502.13923",
       "category": "paper",
-      "delta": 1034,
+      "delta": 1072,
       "stars": 0
     },
     {
@@ -74,7 +74,7 @@
       "title": "A Survey of Large Language Models",
       "url": "https://doi.org/10.1007/s11704-026-60308-3",
       "category": "paper",
-      "delta": 1008,
+      "delta": 1022,
       "stars": 0
     },
     {
@@ -82,7 +82,7 @@
       "title": "Qwen2.5 Technical Report",
       "url": "http://arxiv.org/abs/2412.15115",
       "category": "paper",
-      "delta": 750,
+      "delta": 808,
       "stars": 0
     }
   ]
