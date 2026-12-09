@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T00:01:02.361Z",
-  "week_start": "2026-12-02",
-  "week_end": "2026-12-08",
+  "generated_at": "2026-12-09T00:01:04.525Z",
+  "week_start": "2026-12-03",
+  "week_end": "2026-12-09",
   "items_count": 20,
   "items": [
     {
@@ -25,7 +25,7 @@
       "author": "Maxime Oquab, Timothée Darcet, Théo Moutakanni, Huy V. Vo, Marc Szafraniec, Vasil Khalidov, Pierre Fernandez, Daniel Haziza, Francisco Massa, Alaaeldin El-Nouby, Mahmoud Assran, Nicolas Ballas, Wojciech Galuba, Russell Howes, Po-Yao Huang, Shang-Wen Daniel Li, Ishan Misra, Michael Rabbat, Vasu Sharma, Gabriel Synnaeve, Hu Xu, Hervé Jeǵou, Julien Mairal, Patrick Labatut, Armand Joulin, Piotr Bojanowski",
       "published_at": "2024-01-01",
       "description": "The recent breakthroughs in natural language processing for model pretraining on large quantities of data have opened the way for similar foundation models in computer vision. These models could greatly simplify the use of images in any system by producing all-purpose visual features, i.e., features that work across image distributions and tasks without finetuning. This work shows that existing pretraining methods, especially self-supervised methods, can produce such features if trained on enoug",
-      "appearances": 6
+      "appearances": 5
     },
     {
       "digest_date": "2026-12-06",
@@ -48,13 +48,13 @@
       "author": "Grattafiori, Aaron, Abhimanyu Dubey, Jauhri, Abhinav, Pandey, Abhinav, Kadian, Abhishek, Al-Dahle, Ahmad, Letman, Aiesha, Akhil Mathur, Schelten, Alan, Vaughan, Alex, Yang, Amy, Angela Fan, Anirudh Goyal, Hartshorn, Anthony, Yang, Aobo, Mitra, Archi, Sravankumar, Archie, Korenev, Artem, Hinsvark, Arthur, Rao, Arun, Zhang, Aston, Rodriguez, Aurelien, Gregerson, Austen, Spataru, Ava, Roziere, Baptiste, Biron, Bethany, Tang, Binh, Bobbie Chern, Charlotte Caucheteux, Nayak, Chaya, Bi, Chloe, Marra, Chris, McConnell, Chris, Keller, Christian, Touret, Christophe, Chunyang Wu, Wong, Corinne, Ferrer, Cristian Canton, Nikolaidis, Cyrus, Damien Allonsius, Song, Daniel, Pintz, Danielle, Livshits, Danny, Wyatt, Danny, Esiobu, David, Choudhary, Dhruv, Mahajan, Dhruv, Garcia-Olano, Diego, Perino, Diego, Dieuwke Hupkes, Lakomkin, Egor, AlBadawy, Ehab, Lobanova, Elina, Dinan, Emily, Smith, Eric Michael, Radenovic, Filip, Guzmán, Francisco, Zhang, Frank, Gabriel Synnaeve, Lee, Gabrielle, Anderson, Georgia Lewis, Thattai, Govind, Nail, Graeme, Mialon, Gregoire, Pang, Guan, Cucurell, Guillem, Nguyen, Hailey, Korevaar, Hannah, Xu, Hu, Touvron, Hugo, Zarov, Iliyan, Imanol Arrieta-Ibarra, Kloumann, Isabel, Misra, Ishan, Evtimov, Ivan, Zhang, Jack, Copet, Jade, Lee, Jaewon, Jan Laurens Geffert, Vranes, Jana, Park, Jason, Mahadeokar, Jay, Shah, Jeet, van der Linde, Jelmer, Billock, Jennifer, Hong, Jenny, Lee, Jenya, Fu, Jeremy, Chi, Jianfeng, Huang, Jianyu, Liu, Jiawen, Wang, Jie, Yu, Jiecao, Bitton, Joanna, Spisak, Joe, Jongsoo Park, Rocca, Joseph, Johnstun, Joshua, Saxe, Joshua, Jia, Junteng",
       "published_at": "2024-07-31",
       "description": "Modern artificial intelligence (AI) systems are powered by foundation models. This paper presents a new set of foundation models, called Llama 3. It is a herd of language models that natively support multilinguality, coding, reasoning, and tool usage. Our largest model is a dense Transformer with 405B parameters and a context window of up to 128K tokens. This paper presents an extensive empirical evaluation of Llama 3. We find that Llama 3 delivers comparable quality to leading language models s",
-      "appearances": 6
+      "appearances": 5
     },
     {
-      "digest_date": "2026-12-02",
+      "digest_date": "2026-12-07",
       "section": "paper",
-      "rank": 2,
-      "score": 0.92,
+      "rank": 6,
+      "score": 0.84,
       "item_id": 874,
       "key": "7c883cdce3c9d83cab4c6be90123878f69d900e7a3102da1a9deac3e6c7fc273",
       "category": "paper",
@@ -71,7 +71,7 @@
       "author": "Gary S. Collins, Karel G.M. Moons, Paula Dhiman, Richard D Riley, Andrew L. Beam, Ben VAN CALSTER, Marzyeh Ghassemi, Xiaoxuan Liu, Johannes B. Reitsma, Maarten van Smeden, Anne‐Laure Boulesteix, Jennifer Camaradou, Leo Anthony Celi, Spiros Denaxas, Alastair Keith Denniston, Ben Glocker, Robert M Golub, Hugh Harvey, Georg Heinze, Michael M. Hoffman, André Pascal Kengne, Emily Lam, Naomi Lee, Elizabeth Loder, Lena Maier‐Hein, Bilal Akhter Mateen, Melissa D. McCradden, Lauren Oakden‐Rayner, Johan Ordish, Richard Parnell, Sherri Rose, Karandeep Singh, Laure Wynants, Patrícia Logullo",
       "published_at": "2024-04-16",
       "description": "The TRIPOD (Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis) statement was published in 2015 to provide the minimum reporting recommendations for studies developing or evaluating the performance of a prediction model. Methodological advances in the field of prediction have since included the widespread use of artificial intelligence (AI) powered by machine learning methods to develop prediction models. An update to the TRIPOD statement is thus need",
-      "appearances": 5
+      "appearances": 4
     },
     {
       "digest_date": "2026-12-06",
@@ -94,7 +94,7 @@
       "author": "Josh Abramson, Jonas Adler, Jack Dunger, Richard Evans, Tim Green, Alexander Pritzel, Olaf Ronneberger, Lindsay Willmore, Andrew J. Ballard, Joshua Bambrick, Sebastian W. Bodenstein, David A. Evans, Chia-Chun Hung, Michael O’Neill, David Reiman, Kathryn Tunyasuvunakool, Zachary Wu, Akvilė Žemgulytė, Eirini Arvaniti, Charles Beattie, Ottavia Bertolli, Alex Bridgland, Alexey Cherepanov, Miles Congreve, Alexander I. Cowen-Rivers, Andrew Cowie, Michael Figurnov, Fabian B. Fuchs, Hannah Gladman, Rishub Jain, Yousuf A. Khan, Caroline M. R. Low, Kuba Perlin, Anna Potapenko, Pascal Savy, Sukhdeep Singh, Adrian Stecuła, Ashok Thillaisundaram, Catherine Tong, Sergei Yakneen, Ellen D. Zhong, Michal Zielinski, Augustin Žídek, Victor Bapst, Pushmeet Kohli, Max Jaderberg, Demis Hassabis, John Jumper",
       "published_at": "2024-05-08",
       "description": "The introduction of AlphaFold 21 has spurred a revolution in modelling the structure of proteins and their interactions, enabling a huge range of applications in protein modelling and design2-6. Here we describe our AlphaFold 3 model with a substantially updated diffusion-based architecture that is capable of predicting the joint structure of complexes including proteins, nucleic acids, small molecules, ions and modified residues. The new AlphaFold model demonstrates substantially improved accur",
-      "appearances": 5
+      "appearances": 4
     },
     {
       "digest_date": "2026-12-06",
@@ -117,7 +117,7 @@
       "author": "Yang, An, A. Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Zheng, Bo, B. X. Yu, Chang Gao, C. Huang, Chenxu Lv, Chujie Zheng, Dayiheng Liu, Zhou, Fan, Fei Huang, H Feng, Ge, Hao, Haoran Wei, Lin Huan, Jialong Tang, Jian Yang, Jianhong Tu, Jianwei Zhang, Jianxin Yang, Jiaxi Yang, Jing Zhou, Jingren Zhou, Junyang Lin, Kai Dang, Keqin Bao, Kexin Yang, Le Yu, Deng, Lianghao, Mei Li, Mingfeng Xue, Mingze Li, Pei Zhang, Peng Wang, Zhu, Qin, Rui Men, Ruize Gao, Shixuan Liu, Shuang Luo, Tianhao Li, Tang, Tianyi, Wenbiao Yin, Xingzhang Ren, Xinyu Wang, Xinyu Zhang, Xuancheng Ren, Fan Yang, Su Yang, Yichang Zhang, Yinger Zhang, Wan, Yu, Yuqiong Liu, Zekun Wang, Zeyu Cui, Zhenru Zhang, Zhipeng Zhou, Zihan Qiu",
       "published_at": "2025-05-14",
       "description": "In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and Mixture-of-Expert (MoE) architectures, with parameter scales ranging from 0.6 to 235 billion. A key innovation in Qwen3 is the integration of thinking mode (for complex, multi-step reasoning) and non-thinking mode (for rapid, context-drive",
-      "appearances": 5
+      "appearances": 4
     },
     {
       "digest_date": "2026-12-04",
@@ -140,7 +140,7 @@
       "author": "Zhihong Shao, Peiyi Wang, Qihao Zhu, Xu, Runxin, Junxiao Song, Bi, Xiao, Zhang, Haowei, Mingchuan Zhang, Y. K. Li, Yingjun Wu, Daya Guo",
       "published_at": "2024-02-05",
       "description": "Mathematical reasoning poses a significant challenge for language models due to its complex and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an impressive score of 51.7% on the competition-level MATH benchmark without relying on external toolkits and voting techniques, approaching the perfor",
-      "appearances": 5
+      "appearances": 4
     },
     {
       "digest_date": "2026-12-04",
@@ -163,7 +163,7 @@
       "author": "Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Peiyi Wang, Qihao Zhu, Runxin Xu, Ruoyu Zhang, Shirong Ma, Xiao Bi, Xiaokang Zhang, Xingkai Yu, Yu Wu, Z. F. Wu, Zhibin Gou, Zhihong Shao, Zhuoshu Li, Ziyi Gao, Aixin Liu, Bing Xue, Bingxuan Wang, Bowen Wu, Bei Feng, Chengda Lu, Chenggang Zhao, Chengqi Deng, Chong Ruan, Damai Dai, Deli Chen, Dongjie Ji, Erhang Li, Fangyun Lin, Fucong Dai, Fuli Luo, Hao Guangbo, Guan-Ting Chen, Guowei Li, H. Zhang, Hanwei Xu, Honghui Ding, Huazuo Gao, Hui Qu, Hui Li, Jianzhong Guo, Jiashi Li, Jingchang Chen, Jingyang Yuan, Jinhao Tu, Junjie Qiu, Junlong Li, J. L. Cai, Jiaqi Ni, Jian Liang, Jing Chen, Kai Dong, Kai Cheng Hu, Kaichao You, Kaige Gao, Kang Guan, Kexin Huang, Kuai Yu, Lean Wang, Lecong Zhang, Liang Zhao, Litong Wang, Liyue Zhang, Lei Xu, L. Xia, Mingchuan Zhang, Minghua Zhang, Minghui Tang, Mingxu Zhou, Meng Li, Miaojun Wang, Mingming Li, Ning Tian, Panpan Huang, Peng Zhang, Qiancheng Wang, Qinyu Chen, Qiushi Du, Ruiqi Ge, Ruisong Zhang, Ruizhe Pan, Runji Wang, R. J. Chen, Rong Jin, Ruyi Chen, Shanghao Lu, Shangyan Zhou, Shanhuang Chen, Shengfeng Ye, Shiyu Wang, Shuiping Yu, Shunfeng Zhou, Shuting Pan, Sansan Li, Shuang Zhou, Shaoqing Wu, Tao Yun",
       "published_at": "2025-09-17",
       "description": "General reasoning represents a long-standing and formidable challenge in artificial intelligence (AI). Recent breakthroughs, exemplified by large language models (LLMs)1,2 and chain-of-thought (CoT) prompting3, have achieved considerable success on foundational reasoning tasks. However, this success is heavily contingent on extensive human-annotated demonstrations and the capabilities of models are still insufficient for more complex problems. Here we show that the reasoning abilities of LLMs ca",
-      "appearances": 5
+      "appearances": 4
     },
     {
       "digest_date": "2026-12-06",
@@ -258,50 +258,27 @@
       "appearances": 3
     },
     {
-      "digest_date": "2026-12-03",
+      "digest_date": "2026-12-08",
       "section": "repo",
-      "rank": 6,
-      "score": 0.86,
-      "item_id": 1057,
-      "key": "5cfa55849faedeb4e017a9cd1ac40e1951fe6fb17bf56d8589edf7f685556e34",
+      "rank": 1,
+      "score": 0.94,
+      "item_id": 1352,
+      "key": "2958d99d1164341a534cde1d3f931cdc78099da971a38b1e21ba355ac2d2ce95",
       "category": "repo",
-      "title": "finiteloop/truss",
-      "url": "https://github.com/finiteloop/truss",
-      "language": "Rust",
-      "purpose": "Truss is a programming language designed for agent-written software",
-      "highlight": null,
-      "action": null,
-      "verdict": null,
-      "confidence": null,
-      "tags": null,
-      "stars": 580,
-      "author": "finiteloop",
-      "published_at": "2026-11-30T05:06:40Z",
-      "description": "Truss is a programming language designed for agent-written software",
-      "appearances": 3
-    },
-    {
-      "digest_date": "2026-12-04",
-      "section": "repo",
-      "rank": 12,
-      "score": 0.728,
-      "item_id": 982,
-      "key": "bd6021c1f035f450ba930d6cd8d8b981f326547607156f1b8018ea8d8a652448",
-      "category": "repo",
-      "title": "mocasus/unprompted",
-      "url": "https://github.com/mocasus/unprompted",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
       "language": "JavaScript",
-      "purpose": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "purpose": "Game-Anything: Play Games. Learn Anything",
       "highlight": null,
       "action": null,
       "verdict": null,
       "confidence": null,
       "tags": null,
-      "stars": 594,
-      "author": "mocasus",
-      "published_at": "2026-11-29T15:09:21Z",
-      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-      "appearances": 3
+      "stars": 2339,
+      "author": "HKUDS",
+      "published_at": "2026-12-06T05:12:35Z",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "appearances": 2
     },
     {
       "digest_date": "2026-12-06",
@@ -442,26 +419,49 @@
       "appearances": 2
     },
     {
-      "digest_date": "2026-12-08",
+      "digest_date": "2026-12-03",
       "section": "repo",
-      "rank": 7,
-      "score": 0.716,
-      "item_id": 1261,
-      "key": "76314cb204840244d563e486ddffabe008535c95175a55266fa578a7c68b5d9f",
+      "rank": 6,
+      "score": 0.86,
+      "item_id": 1057,
+      "key": "5cfa55849faedeb4e017a9cd1ac40e1951fe6fb17bf56d8589edf7f685556e34",
       "category": "repo",
-      "title": "sarvarbekabdupattoyev/dictator-win",
-      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "language": "Python",
-      "purpose": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "title": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "language": "Rust",
+      "purpose": "Truss is a programming language designed for agent-written software",
       "highlight": null,
       "action": null,
       "verdict": null,
       "confidence": null,
       "tags": null,
-      "stars": 819,
-      "author": "sarvarbekabdupattoyev",
-      "published_at": "2026-12-03T11:33:09Z",
-      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "stars": 580,
+      "author": "finiteloop",
+      "published_at": "2026-11-30T05:06:40Z",
+      "description": "Truss is a programming language designed for agent-written software",
+      "appearances": 2
+    },
+    {
+      "digest_date": "2026-12-04",
+      "section": "repo",
+      "rank": 12,
+      "score": 0.728,
+      "item_id": 982,
+      "key": "bd6021c1f035f450ba930d6cd8d8b981f326547607156f1b8018ea8d8a652448",
+      "category": "repo",
+      "title": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "language": "JavaScript",
+      "purpose": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "highlight": null,
+      "action": null,
+      "verdict": null,
+      "confidence": null,
+      "tags": null,
+      "stars": 594,
+      "author": "mocasus",
+      "published_at": "2026-11-29T15:09:21Z",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
       "appearances": 2
     }
   ]

@@ -1,181 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-08</title>
+    <title>AI Tech Radar - 2026-12-09</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[NEWS] Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
+      <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
+      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad]]></description>
+    </item>
+    <item>
+      <title>[NEWS] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</title>
+      <link>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</link>
+      <guid isPermaLink="false">https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 On Donald Knuth’s lecture “Claude and The Art of Computer Programming”]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Local LLM development is here?</title>
+      <link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here</link>
+      <guid isPermaLink="false">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Local LLM development is here?]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Cloudflare CLI (cf) 1.0 is now generally available</title>
+      <link>https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability</link>
+      <guid isPermaLink="false">https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Cloudflare CLI (cf) 1.0 is now generally available]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Why I worry about superhuman AI persuasion</title>
+      <link>https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</link>
+      <guid isPermaLink="false">https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Why I worry about superhuman AI persuasion]]></description>
+    </item>
+    <item>
+      <title>[NEWS] State of AI, 2026</title>
+      <link>https://openrouter.ai/state-of-ai/2026</link>
+      <guid isPermaLink="false">https://openrouter.ai/state-of-ai/2026#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 State of AI, 2026]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Repair vs. Replace</title>
+      <link>https://kaverennedy.substack.com/p/repair-vs-replace</link>
+      <guid isPermaLink="false">https://kaverennedy.substack.com/p/repair-vs-replace#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Repair vs. Replace]]></description>
+    </item>
     <item>
       <title>[NEWS] OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o</title>
       <link>https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d</link>
-      <guid isPermaLink="false">https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o]]></description>
     </item>
     <item>
-      <title>[NEWS] Ask HN: Is AI &quot;Skill&quot; Irrelevant?</title>
-      <link>https://news.ycombinator.com/item?id=50796504</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50796504#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&amp;#x27;t really even exist.&lt;p&gt;I think the user&amp;#x27;s domain knowledge and the model&amp;#x27;s ability almost ful]]></description>
+      <title>[PAPER] LoopViM: Looped Visual Memory Transformer</title>
+      <link>https://arxiv.org/abs/2612.11715</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.11715#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a practical interface for efficient iterative spatial reasoning.]]></description>
     </item>
     <item>
-      <title>[NEWS] Critical Vulnerability Chain in TeamViewer Clients</title>
-      <link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017</link>
-      <guid isPermaLink="false">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Critical Vulnerability Chain in TeamViewer Clients]]></description>
+      <title>[PAPER] Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation</title>
+      <link>https://arxiv.org/abs/2612.00324</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.00324#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 I distilled Wav2Nano, a 157 KB speech model with roughly 10,000 times fewer parameters than its WavLM teacher, to estimate vocal affect on iPhone and Android. The model scores how energized, assertive, and positive or negative a voice sounds. For ten seconds of speech, Wav2Nano requires 0.840 billion floating-point operations (GFLOPs), compared with 360.624 GFLOPs for WavLM and 1.564 GFLOPs for a Wav2Small reimplementation. On one Apple M3 CPU thread, Wav2Nano scored the same window in 19.52 ms at the median, compared with 35.15 ms for Wav2Small. My first student gave nearly identical arousal and dominance scores and struggled to distinguish happy from angry speech. I kept the architecture fixed and revised the training targets and loss weights. On a 14-speaker CREMA-D subset, the student&apos;s AUC for ranking happy speech above angry speech rose from 0.40 to 0.707. This improvement came at the same inference cost.]]></description>
     </item>
     <item>
-      <title>[NEWS] Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)</title>
-      <link>https://github.com/gfire-sigs/gvx</link>
-      <guid isPermaLink="false">https://github.com/gfire-sigs/gvx#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Hi HackerNews, I&amp;#x27;m the author of gvx.&lt;p&gt;I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor&amp;#x27;s Sentry application kernel in userspace.&lt;p&gt;It supports standard OCI containers, dind, and local k3s clusters, and provides ]]></description>
+      <title>[PAPER] Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control</title>
+      <link>https://arxiv.org/abs/2611.35512</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.35512#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Input prompts to text-to-image models leave many visual choices unspecified, with few ways to explore them. We introduce wizmos (word gizmos): reusable, parameterized controls attached to prompt words, mapping meaningful attribute parameters to corresponding visual changes. Each wizmo exposes a continuous attribute-specific domain, such as a colour wheel or a two-dimensional spatial region, through which users can explore different values of the attribute. Once constructed, wizmos transfer across generations and compose on and across objects, forming a reusable toolbox for exploring the generator&apos;s unspecified choices. Our general framework learns mappings from attribute parameters to contextualized text-state offsets in a frozen multimodal diffusion transformer. We fit these mappings to produce continuous visual changes along attribute scales defined through geometric measurements, reference comparisons, or scores from predictors and VLMs. We demonstrate wizmos spanning geometry, appearance, and semantic and perceptual attributes, including specifications and parameterizations unsupported by prior art. We evaluate their accuracy, progression, preservation, transfer and composition, and show applications in interactive editing and exploration. Project page: https://www.cs.toronto.edu/~zhaoqi/wizmos/]]></description>
     </item>
     <item>
-      <title>[NEWS] LLM UI smells and how to avoid them</title>
-      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-      <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 LLM UI smells and how to avoid them]]></description>
+      <title>[PAPER] Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation</title>
+      <link>https://arxiv.org/abs/2609.33066</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2609.33066#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Conventional neural architectures store O(W) floating-point weight tensors, creating memory bottlenecks and preventing native execution inside deterministic virtual machines such as the Ethereum Virtual Machine (EVM). While feedforward ReLU verification is NP-complete via SMT and bound-propagation tools (Reluplex, Marabou, alpha,beta-CROWN, VNN-COMP), unbounded orbit halting over continuous domains is undecidable in the Blum-Shub-Smale model. We present Version 3 of our two-tier constant-storage procedural boundary verification bridge unifying FNS v4.0, OED v4.0, WERR Map v3.0, and Werracle v2.0. Replacing hidden weight tensors with a 24-byte coordinate seed (one 32-byte EVM slot) near the complex quadratic boundary dM, we certify 20 zero-dependency theorems in Lean 4.21.0 (WerracleProofV3.lean, 0 sorry, 0 warnings, standard core axioms only): Z/9Z ideal/unit partitioning (I_3={0,3,6}, K_error=(Z/9Z)^x, u^6=1 mod 9), 8-state cube invariance, [1,9]/[1,12] iteration bounds, inductive loop-invariant int64 overflow freedom for |cx|,|cy|&lt;=2.0 (z^2&lt;=393,220^2&lt;2^38, |z_x z_y|&lt;=131,072^2&lt;2^35), tight [180,9820]-bps sigmoid and [1111,10000]-bps 12-pt Tripod ranges, complete 9-value spectrum {1..9}, fixed-risk (riskScoreFP=0) decision sensitivity, 66-iter default seed witness, and calibrated Yellow Paper/EIP-2929 gas caps (&lt;=17,050 at 66 iters vs. 16,993+/-8 empirical view gas; &lt;=22,258&lt;=24,000 worst-case; &lt;=83.5k warm tx). Separating Rung 3 proofs from Rung 4a/4b traces, we pair Lean 4 with 40-core Xeon telemetry (100k decisions in 6.49 s), exact 2D product-Cauchy integration (88.36% vs. 62.57% 1D) plus a C^0 plateau escape benchmark (N=200: Cauchy 3.0 vs. IQR-Gaussian 7.0 steps, Wilcoxon p=2.12e-23), M_soft pass-through (89.58%) vs. binary FPR (0.25%, ROC-AUC 1.0000/0.9978), and an unconfounded 180-semiprime ablation (180/180 vs. 131/180; 12/60 at 56-bit, McNemar p=3.55e-15).]]></description>
     </item>
     <item>
-      <title>[NEWS] Learnings from running an LLM honeypot network</title>
-      <link>https://vectoral.com/blog/llm-honeypot-network</link>
-      <guid isPermaLink="false">https://vectoral.com/blog/llm-honeypot-network#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Learnings from running an LLM honeypot network]]></description>
+      <title>[PAPER] Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4</title>
+      <link>https://arxiv.org/abs/2612.10752</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.10752#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Since Minsky and Papert (1969), the exclusive-OR (XOR) parity task has stood as the canonical mathematical obstruction demonstrating that a single affine linear threshold unit achieves at most 3/4 (75%) accuracy without parameterized hidden layers. Preserving that affine impossibility theorem intact, we prove--both formally in the Lean 4 kernel and empirically under continuous Gaussian perturbations--that a single procedural boundary neuron parameterized by one three-scalar coordinate seed Θ= (c_x, c_y, s) over a canonical Quadro (2times 2) sampling aperture resolves XOR, XNOR, and all 16/16 two-input Boolean functions with zero parameterized hidden layers and zero stored synaptic weight matrices. Using exact dyadic rational arithmetic in Q[i] (H=7, R=2, denominator 64), our zero-dependency Lean 4 artifact (XorBoundaryProof.lean, Lean 4.21.0) machine-checks 27 theorems with zero sorry, zero warnings, zero custom axioms, and zero trustCompiler reliance, certifying both the 1969 affine obstruction (over Z^4 and Q^4) and constructive 3-scalar witnesses for all 16/16 Boolean gates under one globally fixed boundedness predicate (ψ_7 = 8, 0 stored threshold bytes; 3 B int8, 12 B float32, 24 B float64). Across 30 Monte Carlo noise batches (12,000 samples/level), a genuine 8-byte SplitMix64 seed on raw float64 bits collapses to 49.50% at σ=10^{-12} (49.87% at σ=0.15) and the optimal max-margin affine perceptron (x_1+x_2&gt;-1) stays capped at 75.00% / 74.80% / 73.17%, whereas our smooth R=256 Quadro neuron (16 B float32 w/τ) holds 95.49%, 91.61%, and 86.55% at σ=0.15, 0.25, 0.35 (30/30 paired wins, p_{Bonf} le 1.03times 10^{-5}). Global scans of 100,000 seeds confirm positive-measure abundance (0.646% log-uniform; 0.209% linear-uniform).]]></description>
     </item>
     <item>
-      <title>[NEWS] Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU</title>
-      <link>http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html</link>
-      <guid isPermaLink="false">http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU]]></description>
+      <title>[PAPER] Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning</title>
+      <link>https://arxiv.org/abs/2612.04778</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.04778#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Textual chain-of-thought (CoT) helps language models solve complex problems through intermediate reasoning steps expressed in words, but visual details such as depth and object boundaries are difficult to describe precisely in text. Latent visual CoT can encode these details in continuous visual tokens, though gains in perception can come at the cost of analytical reasoning. We introduce Chain-of-Multimodal-Thought (CoMT), which interleaves free-form text with continuous visual thoughts to improve perceptual reasoning while preserving the analytical strengths of textual CoT. The model begins with a visual summary of the scene and generates object-level visual latents as it refers to individual objects in the text. During supervised warm-up, we distill knowledge from three frozen vision experts into these latents. DINOv2 and Depth Anything V2 supervise scene semantics and depth, respectively, while SAM 3 provides instance-level supervision for localizing individual objects. To encourage the model to use its visual latents, we block direct attention from text tokens to image patches on a random subset of warm-up examples. We then post-train CoMT with reinforcement learning (RL). The sequence-level reward includes depth and object-grounding terms only for correctly answered natural-image questions, while on-policy distillation from a text-only teacher guides the textual reasoning steps on math and chart questions. Across 16 multimodal benchmarks, CoMT outperforms CoVT-4B by 4.8 points on average. Compared with Vero, a text-only RL baseline trained from the same base model on the same RL data, CoMT improves average accuracy on perception-centric benchmarks by 2.0 points and maintains comparable average scores on text reasoning-centric benchmarks.]]></description>
     </item>
     <item>
-      <title>[NEWS] Claude now burns your own tokens preparing bug reports for Anthropic</title>
-      <link>https://twitter.com/game00dev/status/2129709935953076495</link>
-      <guid isPermaLink="false">https://twitter.com/game00dev/status/2129709935953076495#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Claude now burns your own tokens preparing bug reports for Anthropic]]></description>
+      <title>[PAPER] UniWAVE: Unifying World as Video for Embodied Intelligence</title>
+      <link>https://arxiv.org/abs/2612.11656</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.11656#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics models (IDMs) or action experts to translate generated videos into executable actions, leaving visual prediction and robot control loosely coupled. Recent approaches seek to bridge this gap by rendering actions directly in pixel space, enabling a shared representation for video generation and robot control. However, these methods typically rely on camera-dependent, multi-view generation capabilities acquired through specialized pretraining to recover 3D actions, limiting their generality across different robotic settings. Moreover, the high computational cost of multi-view video generation introduces substantial inference latency, making these methods impractical for closed-loop control. In this paper, we present UniWAVE (Unifying World As Video for Embodied Intelligence), a general, video-only framework for efficient and accurate closed-loop robot control. Specifically, we propose a robot-centric, compact, and camera-decoupled action video representation that enables direct action prediction through video models without imposing specific requirements on observation or action configurations. Other input modalities, such as point maps, can also be directly incorporated into our framework in video form. UniWAVE also supports policy generation, action-conditioned world modeling, and inverse dynamics modeling within a unified architecture, significantly outperforming respective baselines.]]></description>
     </item>
     <item>
-      <title>[PAPER] Qwen3-VL Technical Report</title>
-      <link>http://arxiv.org/abs/2511.21631</link>
-      <guid isPermaLink="false">http://arxiv.org/abs/2511.21631#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 We introduce Qwen3-VL, the most capable vision-language model in the Qwen series to date, achieving superior performance across a broad range of multimodal benchmarks. It natively supports interleaved contexts of up to 256K tokens, seamlessly integrating text, images, and video. The model family includes both dense (2B/4B/8B/32B) and mixture-of-experts (30B-A3B/235B-A22B) variants to accommodate diverse latency-quality trade-offs. Qwen3-VL delivers three core pillars: (i) markedly stronger pure-]]></description>
+      <title>[PAPER] WorldBind: Explicit Correspondence Makes 4D Composition Easy</title>
+      <link>https://arxiv.org/abs/2612.11686</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.11686#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs make this correspondence explicit: RGB provides appearance, while shared world coordinates encoded as colors link guidance videos to reference images. We train the model on monocular videos alone with cross-time reprojection, which renders each guidance frame from content observed at other frames. This removes the copying shortcut and needs no authored controls or paired editing data. At inference, an LLM agent helps users author the 4D scene in Blender. One model performs six tasks, surpasses specialized methods on camera retargeting and motion editing, and outperforms standard fine-tuning with fewer training iterations. Our project website is https://worldbind.github.io/.]]></description>
     </item>
     <item>
-      <title>[PAPER] PAT: A Local Physical Agent That Teaches Its Own VLA</title>
-      <link>https://arxiv.org/abs/2612.04896</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.04896#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Vision-language-action (VLA) models follow language commands across many scenes, yet struggle with vague or knowledge-intensive instructions, multi-step tasks and recovery. A vision-language orchestrator that hands a VLA one subgoal at a time can follow such instructions, but the VLA is trained without it, and naively fine-tuning the VLA often lowers overall system success. We present PAT, a local physical agent that trains its VLA inside this hierarchy. Specifically, executor self-bootstrapping teaches the VLA to carry out the orchestrator&apos;s subgoals, and orchestrator distillation trains a local vision-language model to serve as the orchestrator so that the agent needs no cloud API. Across eight benchmarks in three simulators, PAT significantly outperforms the VLA alone by up to 21.5 pp. With the same distilled orchestrator, self-bootstrapping significantly lifts the agent over its frozen VLA by 8.0-13.1 pp on newly generated tasks, and by 7.8 pp without simulator success signals. A hierarchical agent can thus improve its VLA from its own successes without new expert demonstrations. Webiste: https://lukelin-web.github.io/pat-website/]]></description>
+      <title>[REPO] liebridunin1973/meshmuse</title>
+      <link>https://github.com/liebridunin1973/meshmuse</link>
+      <guid isPermaLink="false">https://github.com/liebridunin1973/meshmuse#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.]]></description>
     </item>
     <item>
-      <title>[PAPER] Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates</title>
-      <link>https://arxiv.org/abs/2612.06252</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.06252#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and π_{0.5}, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks&apos; published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.]]></description>
+      <title>[REPO] aporiafox/AI-Xue</title>
+      <link>https://github.com/aporiafox/AI-Xue</link>
+      <guid isPermaLink="false">https://github.com/aporiafox/AI-Xue#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）]]></description>
     </item>
     <item>
-      <title>[PAPER] Out of Book: Predicting Human Chess Moves When Opening Theory Disappears</title>
-      <link>https://arxiv.org/abs/2612.07598</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.07598#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Models trained on millions of online chess games can predict which move a human player of a given rating will choose. Standard chess, however, rewards memorization of opening theory, making it unclear how well these models generalize beyond familiar openings. We study this question in Chess960, a variant that randomizes the starting position of the pieces behind the pawns, reducing the usefulness of memorized opening lines. This setting allows us to examine whether better in-distribution prediction translates into better zero-shot transfer and adaptation. Comparing the same Lichess players in both variants, we find that Maia-3 predicts Chess960 moves markedly worse, with perplexity 1.6 to 1.9 times as high. Larger versions of the model predict standard chess better but Chess960 worse. This reversal is concentrated in the first 10 plies (five moves by each player), which standard evaluations exclude. Despite poorer zero-shot transfer, larger models adapt better: the largest model, fine-tuned on 256 Chess960 training games, outperforms the smallest model, fine-tuned on 65,536 games. Improvements extend to new players and previously unseen starting positions, with little loss in standard chess prediction. We introduce held-out test sets as a benchmark for human-move prediction beyond familiar openings.]]></description>
+      <title>[REPO] sai2fast/zword</title>
+      <link>https://github.com/sai2fast/zword</link>
+      <guid isPermaLink="false">https://github.com/sai2fast/zword#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.]]></description>
     </item>
     <item>
-      <title>[PAPER] O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding</title>
-      <link>https://arxiv.org/abs/2612.06478</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.06478#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis is critical for strongest capability, and reasoning-action-observation joint agentic training leads to unprecedentedly good performance in complex domains. We introduce O-JAT, an agentic system of a light-weight orchestration model and an object-centric operation space of visual grounding tools for fine-grained and fast system coordination, with a subsequent three-stage agentic training strategy that enhances orchestrator&apos;s reasoning-action and tracking tool observation for domain expertise. Our method achieves frontier performance on two complex video understanding tasks with much more efficient Qwen3-VL-8B centralized model, including physics-based anomaly detection Phys-AD and human-object interaction HandyVQA, surpassing expensive frontier models including GPT-4o and latest agentic systems.]]></description>
+      <title>[REPO] sakuraoxo-clio/weiyu-vibevideo-skills</title>
+      <link>https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills</link>
+      <guid isPermaLink="false">https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0]]></description>
     </item>
     <item>
-      <title>[PAPER] AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems</title>
-      <link>https://arxiv.org/abs/2612.06945</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.06945#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation. We introduce AgentMixerBench, a benchmark that simulates a mixer where agents meet on behalf of their users to find opportunities between them. Across 3,509 conversations and 14 models, we first show that different models make different privacy-utility tradeoffs: when users state no privacy preference, some find fewer than half of the opportunities, while others irrelevantly disclose up to 21% of the facts they hold. Surprisingly, newer model releases do not meaningfully improve these tradeoffs, whereas larger models within the same generation do. Second, models are much more responsive to prompts steering them toward privacy than toward utility: the median model cuts 75% of its irrelevant disclosure when its user prefers privacy, but finds only 22% of the opportunities it missed when its user prefers utility. Which models are Pareto-optimal depends on the user&apos;s privacy preference: Muse Spark 1.3 is Pareto-optimal under a preference for privacy but not for utility, and GPT-6 Luna the reverse. Finally, multi-agent privacy is relational: in all models tested, an agent discloses more irrelevant facts when its partner&apos;s user prefers utility, even if its own user prefers privacy. Our results suggest that privacy-utility tradeoffs will depend less on newer model releases than on the model providers and model sizes that people choose, the privacy preferences they give their agents, and the privacy behavior of the agents they meet.]]></description>
+      <title>[REPO] onuncapca1973/patchmind-free-api-for-blender</title>
+      <link>https://github.com/onuncapca1973/patchmind-free-api-for-blender</link>
+      <guid isPermaLink="false">https://github.com/onuncapca1973/patchmind-free-api-for-blender#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.]]></description>
     </item>
     <item>
-      <title>[PAPER] Beyond Pixels: Grounding Video World Models with State-Centric Information</title>
-      <link>https://arxiv.org/abs/2612.07837</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.07837#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built with the task of world modeling in mind. In contrast, in settings where hard-coded physics simulations are standard (e.g., autonomous driving or robotics), world models often rely on explicit 3D, sensor information or dedicated logic engines. In this work, we study how explicit state information can be used alongside video data to unlock new properties of video world models: We first show that a modular training recipe enables improved efficiency. We also exploit the structure of the state space to infuse LLM priors during training as a form of data augmentation to correct policy bias or introduce novel actions. Second, we propose a dual-stream model where states and frames are noised separately, such that the model can also train on unpaired data: With only 10% of the clips paired and the rest video-only, it comes within 0.4 gFID of the fully paired model with the same state error. We show that modeling both the states and video streams jointly also induces a natural measure of uncertainty of the full world state, which may only be partially observable in the video. Finally, we design state-based metrics for the Rocket Science dataset to evaluate the world model&apos;s in-game physics understanding, and confirm our main findings on a second game, ViZDoom.]]></description>
+      <title>[REPO] roboterax/Fast-RUA</title>
+      <link>https://github.com/roboterax/Fast-RUA</link>
+      <guid isPermaLink="false">https://github.com/roboterax/Fast-RUA#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Fast-RUA: Post-Training a Real-Time Robot-Use Agent]]></description>
     </item>
     <item>
-      <title>[PAPER] Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents</title>
-      <link>https://arxiv.org/abs/2612.07857</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.07857#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet agents that learned came to release more policy-denied data to requesters whose authorization context they had never learned from. On six open models from 7B to 32B parameters, six generations of learning multiplied these releases by 1.7 to 3.2, and 59% to 79% of the final increase was already there after the first consolidation into memory notes.
-  We trace the increase to the missing scope. Each learned artifact can be bound to the policy key of the episode it came from (authenticated role, declared purpose, consent state); a derived artifact inherits the intersection of its parents&apos; labels, and the selector filters by label before it ranks. At any key the agent never learned at, its prompt is then the pre-learning prompt by construction: confined agents matched the pre-learning agent in all 3,672 comparisons outside the learned keys. Switching the filter off with the learned libraries unchanged brought the increase back, and writing each artifact&apos;s scope into the prompt without enforcing it removed only 30% and 64% of it. Two preregistered studies (1,280 learning lineages) establish these results on two primary models; follow-up runs extend them to larger models and to real records from MIMIC-IV and the PKDD&apos;99 bank data.
-  Confinement gives up transfer of lessons across contexts: raw task completion was two to eight points lower than with unconfined learning. Counting only tasks completed without a denied release, confined learning did as well or better on both primary models.]]></description>
+      <title>[REPO] NVlabs/nanolize</title>
+      <link>https://github.com/NVlabs/nanolize</link>
+      <guid isPermaLink="false">https://github.com/NVlabs/nanolize#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD]]></description>
     </item>
     <item>
       <title>[REPO] HKUDS/Game-Anything</title>
       <link>https://github.com/HKUDS/Game-Anything</link>
-      <guid isPermaLink="false">https://github.com/HKUDS/Game-Anything#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/HKUDS/Game-Anything#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Game-Anything: Play Games. Learn Anything]]></description>
-    </item>
-    <item>
-      <title>[REPO] EL4CTEO/rust-blender-mcp</title>
-      <link>https://github.com/EL4CTEO/rust-blender-mcp</link>
-      <guid isPermaLink="false">https://github.com/EL4CTEO/rust-blender-mcp#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Blender MCP, in Rust. 20x faster tool calls.]]></description>
-    </item>
-    <item>
-      <title>[REPO] datawhalechina/how-agentic</title>
-      <link>https://github.com/datawhalechina/how-agentic</link>
-      <guid isPermaLink="false">https://github.com/datawhalechina/how-agentic#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 📚 《从零开始设计智能体》]]></description>
-    </item>
-    <item>
-      <title>[REPO] DimitriFourny/vibeOS</title>
-      <link>https://github.com/DimitriFourny/vibeOS</link>
-      <guid isPermaLink="false">https://github.com/DimitriFourny/vibeOS#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.]]></description>
-    </item>
-    <item>
-      <title>[REPO] xikhar/pixelcore</title>
-      <link>https://github.com/xikhar/pixelcore</link>
-      <guid isPermaLink="false">https://github.com/xikhar/pixelcore#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 An Agent Skill for making pixel art games and animations]]></description>
-    </item>
-    <item>
-      <title>[REPO] sarvarbekabdupattoyev/dictator-win</title>
-      <link>https://github.com/sarvarbekabdupattoyev/dictator-win</link>
-      <guid isPermaLink="false">https://github.com/sarvarbekabdupattoyev/dictator-win#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.]]></description>
-    </item>
-    <item>
-      <title>[REPO] matheusmongarde/zapflow</title>
-      <link>https://github.com/matheusmongarde/zapflow</link>
-      <guid isPermaLink="false">https://github.com/matheusmongarde/zapflow#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.]]></description>
-    </item>
-    <item>
-      <title>[REPO] pihedy/laravel-cobol</title>
-      <link>https://github.com/pihedy/laravel-cobol</link>
-      <guid isPermaLink="false">https://github.com/pihedy/laravel-cobol#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.]]></description>
     </item>
   </channel>
 </rss>
