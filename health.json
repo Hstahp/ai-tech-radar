@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T00:01:04.522Z",
+  "generated_at": "2026-12-10T00:01:05.314Z",
   "history_days": 14,
   "latest_run": {
-    "id": 62,
+    "id": 63,
     "trigger": "schedule",
     "status": "running",
-    "started_at": "2026-12-09T00:01:00Z",
+    "started_at": "2026-12-10T00:01:00Z",
     "finished_at": null,
     "items_fetched": 0,
     "items_new": 0,
@@ -15,16 +15,50 @@
   },
   "runs": [
     {
-      "id": 62,
+      "id": 63,
       "trigger": "schedule",
       "status": "running",
-      "started_at": "2026-12-09T00:01:00Z",
+      "started_at": "2026-12-10T00:01:00Z",
       "finished_at": null,
       "items_fetched": 0,
       "items_new": 0,
       "llm_requests": 0,
       "error": null,
       "sources": []
+    },
+    {
+      "id": 62,
+      "trigger": "schedule",
+      "status": "success",
+      "started_at": "2026-12-09T00:01:00Z",
+      "finished_at": "2026-12-09T00:01:05Z",
+      "items_fetched": 87,
+      "items_new": 64,
+      "llm_requests": 1,
+      "error": null,
+      "sources": [
+        {
+          "key": "github_search",
+          "fetched": 30
+        },
+        {
+          "key": "hackernews",
+          "fetched": 7
+        },
+        {
+          "key": "hf_papers",
+          "fetched": 50
+        },
+        {
+          "key": "semantic_scholar",
+          "fetched": 0
+        },
+        {
+          "key": "openalex",
+          "fetched": 0,
+          "error": "[openalex] HTTP 429: {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 37s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":37}"
+        }
+      ]
     },
     {
       "id": 61,
@@ -425,22 +459,37 @@
           "fetched": 20
         }
       ]
-    },
-    {
-      "id": 49,
-      "trigger": "schedule",
-      "status": "success",
-      "started_at": "2026-11-26T00:00:57Z",
-      "finished_at": "2026-11-26T00:01:00Z",
-      "items_fetched": 84,
-      "items_new": 9,
-      "llm_requests": 1,
-      "error": null,
-      "sources": []
     }
   ],
   "llm_usage": [
     {
+      "usage_date": "2026-12-10",
+      "provider": "ollama",
+      "model": "llama3.2",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
+      "usage_date": "2026-12-10",
+      "provider": "groq",
+      "model": "",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
+      "usage_date": "2026-12-10",
+      "provider": "gemini",
+      "model": "",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
       "usage_date": "2026-12-09",
       "provider": "ollama",
       "model": "llama3.2",
@@ -1306,33 +1355,6 @@
     },
     {
       "usage_date": "2026-11-07",
-      "provider": "ollama",
-      "model": "llama3.2",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-07",
-      "provider": "groq",
-      "model": "",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-07",
-      "provider": "gemini",
-      "model": "",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-06",
       "provider": "ollama",
       "model": "llama3.2",
       "requests": 1,

@@ -1,8 +1,272 @@
 {
-  "generated_at": "2026-12-09T00:01:04.530Z",
+  "generated_at": "2026-12-10T00:01:05.320Z",
   "days": 30,
-  "items_count": 482,
+  "items_count": 496,
   "items": [
+    {
+      "digest_date": "2026-12-10",
+      "key": "e42280f801bd704cf056cd78d0acf143c14b792eee24e5223ceae0747ad485a1",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "After Oakland installed classroom air purifiers, kids missed less school",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "d07834eb3d561c9210d3e3314faa5df7893738c66f1541e095ef4fcc465a8bfc",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "How much water and electricity does AI use?",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "b5c656f20056f3c178e8e856b0e92a3291eeb53d85d1e7269b883233e592d4d0",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Theta – A foundation model trained on neural network weights directly",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "670ef1c5ca3b7914876e803a8f5fe0377b9fba5c785d281aa0801efe16da7ce5",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "b74ac2c0e14106feea77bb2348fe512ef9749fe6e61ea9062d4b984273c05c08",
+      "title": "Zerostack Client SDK – the Unix-like library for building agents",
+      "url": "https://crates.io/crates/zerostack-client-sdk",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Zerostack Client SDK – the Unix-like library for building agents",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "e472e806ce2378d49626034f519d5e7a6429e47d61c0cfbf939eae910a07ea13",
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Google AI Ultra plan in eligible coding agents",
+      "score": 0.53
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "c065b1239f22ca6f3462faa1fc452fb281bfdb9bc7d516589de849184e039cac",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "score": 0.45
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "ec6fc739f664a3d2823d131153e32a8adfed32ab7dd28795ae5ffd0b91d6ef58",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "category": "news",
+      "section": "news",
+      "tags": null,
+      "purpose": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "score": 0.45
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "42e1ad9df6598ecd4e28dc352f049ec29e7c3c2599c8db38e5e1c1f224f83d7d",
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "url": "https://arxiv.org/abs/2612.12957",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26times on the RTX PRO 6000 and NVIDIA's NVFP4 by 1.23times on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, without having to rely on generic solutions or costly manual co-design. More broadly, our results highlight the potential of autonomous agents to optimize critical infrastructure components, such as LLM serving quantization, showcasing the full RSI (Recursive Self-Intelligence) potential of these agents.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "38edf80994ea47a66ffc41a669db0f78103d5dec5ac2c35e678023eba1dceed0",
+      "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
+      "url": "https://arxiv.org/abs/2612.12068",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which are often unknown or outdated. Learned odometry usually assumes a calibrated pinhole camera, and classical systems need initial values for both. We present One-VIO, a learned visual-inertial odometry that starts without intrinsics or extrinsics and estimates them online, for any lens. It tracks the unrectified images through one camera model valid beyond 180 degrees. A lens prior learned from over ten thousand real lens calibrations reduces the ambiguity between focal length and distortion. Since the camera and the IMU rotate by the same angle, the gyroscope constrains the focal length before the camera-IMU rotation is known. An inertial back-end then estimates the rotation, lever arm, and time offset from identity. With the official calibration, One-VIO is as accurate as the best visual-inertial systems on most of the seven datasets and fails on fewer sequences than any of them. Without calibration, it tracks more than twice as many held-out sequences as the best of them and ranks among the most accurate even against systems given the official calibration. Code, lens prior, training renders, and benchmark will be released at https://rvp-group.github.io/one-vio/.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "a3081446ebbb743a3911d3398de8485699537734122205a07529f932764b0d9e",
+      "title": "A Simple World Action Model",
+      "url": "https://arxiv.org/abs/2612.07966",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and fast WAM recipe that regresses actions directly from frozen visual features using only an L_1 loss. It generates action chunks in one forward pass without future imagination and keeps the vision backbones fixed during training. We implement FAR with seven pretrained visual encoders and evaluate it on LIBERO, RoboTwin 2.0, and real-world conveyor grasping tasks. Our best configurations achieve 98.50% success on LIBERO and 93.00% on RoboTwin 2.0, comparable to leading WAMs. On real-world conveyor grasping tasks, FAR achieves 60% success at 6.0 cm/s, compared with 0% for FastWAM and π_{0.5}. Thanks to FAR's algorithmic simplicity and hardware acceleration, our fastest configurations achieve median H100 latencies of 5.70 ms on LIBERO and 5.72 ms on RoboTwin 2.0 (I/O excluded). To our knowledge, in this setting, FAR is one of the simplest and fastest (when hardware accelerated) WAM recipes to date, with highly competitive performance. Project page: https://haodong2000.github.io/FAR/",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "906411c5647a51e293db46ce1d537d9be84a7e7b2ee15ecd8bff9e6526094940",
+      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+      "url": "https://arxiv.org/abs/2612.11879",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly when many checkpoints are considered. We study task vector reuse as a lower cost alternative, transferring the task vector from an anchor checkpoint to other checkpoints along the same pre-training trajectory. Across four trajectories of different pre-training settings, we find that task vector transfer can equip pre-training checkpoints with post-training capabilities. However, the score gap from SFT-then-Eval tends to grow as the target moves farther from the anchor, while checkpoint ranking consistency generally improves with later anchors. Our analysis of model weight patterns finds that the task vector is nearly orthogonal to the pre-training weight change, its norm varies little across checkpoints, and task vectors from later checkpoints cluster more closely in parameter space. Under the assumption that parameter space proximity reflects benchmark performance similarity, these patterns are consistent with the observed results. We further explore two strategies with distinct objectives. PCA-guided task vector correction improves prediction accuracy when reusing task vectors and yields results closest to SFT-then-Eval among five correction baselines. Continued SFT from a target checkpoint initialized with a transferred task vector reduces training compute, approaching SFT-then-Eval results with only 22\\% of the full SFT compute on average. It also improves checkpoint ranking consistency from 0.39 to 0.43 compared with direct task vector transfer.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "bb4a9d57b22b14677febe1fbd6eab49f9a88f15bc65037a88e65ded4c116a324",
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "url": "https://arxiv.org/abs/2612.11416",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate's representation. We train 2B and 27B models using recursive self-improvement (RSI), with recurring evaluation errors guiding successive training runs. In a controlled three-seed text study, MoR improves in-domain accuracy by 1.0 percentage point overall and by 4.1 points on questions with ten or more candidates. Over successive RSI rounds, the 2B model improves from 35.3 to 64.5 on the public Decision Index text track. We also introduce the Multimodal Agent Decision Index (MADI), a held-out benchmark of 4,400 image and video decisions spanning six grounded capabilities. VLX-Decide-27B leads all 29 baselines across all six capabilities, achieving a MADI score of 85.9. VLX-Decide-2B scores 80.4, exceeding the strongest baseline, a 27B model, by 9.2 points.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "a212671f81bc5283c7b67386b61837ec4a700429a50e1076b252a2246956a5c5",
+      "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+      "url": "https://arxiv.org/abs/2612.13358",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model. In video editing, however, such full bidirectional attention poses two challenges: target video frames depend on future video frames, preventing streaming, and attention cost grows quadratically with video length, slowing down editing. To address these challenges, we propose F^2Edit, a framework toward real-time streaming video editing. Unlike prior methods that typically add source features to target features at corresponding spatial positions, F^2Edit at its core leverages a sparse attention mechanism, where each target frame attends only to its corresponding source frame and a bounded window of target key-value tokens. This design achieves the best of three worlds: (1) it removes dependencies on future tokens, enabling streaming without a separate teacher-forcing or self-forcing stage; (2) it makes attention complexity linear in video length, bringing editing toward real time; and (3) attending to the entire corresponding source frame supports a wider range of edits, including changes to spatial layout. Moreover, to further speed up editing, we introduce an edit-region head that identifies the regions to edit after the first denoising step, so that subsequent steps process only the tokens in those regions, and refine the editor by preference optimization on its own samples. Experiments demonstrate that F^2Edit achieves editing quality comparable to that of offline editing and, in streaming mode, runs end to end at 2.4 FPS on two A100 GPUs and 24 FPS on eight B200 GPUs.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "27e9ddac93f3287a0fb27c59eef6b6c8cbad0d76a1037b3cc35efbbcbacb639d",
+      "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+      "url": "https://arxiv.org/abs/2612.13564",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Earth observation archives hold decades of imagery, yet finding where and when a described change occurred remains an open problem. We formulate open-vocabulary change localization: given a change query in natural language, find where it happened in an archive of image sequences, when, and both. We contribute two datasets annotated from scratch: FCEarth, 1,529 satellite sequences from around the world, and FCPrague, 1,178 new aerial sequences that cover Prague over twenty years. We also introduce ChangeScan, a training-free method that works with any vision-language model (VLM): it scores every span of a sequence to find where, and every step to find when. We compare it with 18 baselines from six families, repurposed for the new task. ChangeScan is the best method overall on both datasets, answers a query in under a second, and improves as VLMs improve. However, finding a change in space and time is still an open challenge.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "31ce154c793d831c0cc1b79c4ce476d6e97471e7d606170135f000c9bd568e57",
+      "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.11873",
+      "category": "paper",
+      "section": "paper",
+      "tags": null,
+      "purpose": "Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed to address convergence, stability, and sample efficiency. Expectation-Maximization (EM) brings a probabilistic perspective on policy optimization, viewing it as maximum-likelihood estimation in a latent-variable model, spanning continuous control and robotics, offline RL, preference-based alignment of large language models, self-training with verifiable rewards, learning in world models, diffusion and flow-matching models. In this view, optimality is introduced as observed evidence, and policy optimization is accomplished by inferring which actions are most likely conditioned on achieving future returns. We survey and unify EM-based methods for policy optimization in deep RL through a framework that we term materialize-then-project. In the canonical E-step, a non-parametric target policy is materialized by reweighting an anchor policy by exponentiated advantages, and in the M-step, a parametric policy is projected onto that target through weighted maximum-likelihood estimation. We organize the surveyed literature according to modifications that methods make to the canonical EM loop's E-step or M-step. In addition, we consolidate the practical implementation techniques, including temperature adaptation, advantage estimation and filtering, and trust-region constraints. Finally, we empirically examine a subset of these techniques and provide diagnostics, code-level optimizations, and reproducible implementations.",
+      "score": 0.52
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "d2f7f6c3bb4f30a7c7e8670d15ff926db6744e7f31f74a57bad6922d19a5dab8",
+      "title": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "score": 0.94
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "bbda52c9dee745a996d5bfaaa2f88f413e22485bbe8ffa8b2ce71fe89fa499c4",
+      "title": "DominikScholz/walzer",
+      "url": "https://github.com/DominikScholz/walzer",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "score": 0.94
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "7c5ebfb95ca27fab6dcec7fb0b955145eb684fb7421c54d1842c16a2756a76ce",
+      "title": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "score": 0.94
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "07ad02f323b7b0e0e3813d07d890772d53b2177424f6b57b25f0227695011b85",
+      "title": "liebridunin1973/meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "ae2b904cb84a14c9567142772f17f0b91ce43c43f72062b5d94a23921c5e4b33",
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "a82b824d57a565c281341dcc4fa1759b0e63d699ac5bfb28620a1b2884a3af75",
+      "title": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "2958d99d1164341a534cde1d3f931cdc78099da971a38b1e21ba355ac2d2ce95",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "Game-Anything: Play Games. Learn Anything",
+      "score": 0.86
+    },
+    {
+      "digest_date": "2026-12-10",
+      "key": "6a97ade4ea7716199912c0ad1bb2bc6207dd98790af0042be2738fe222213665",
+      "title": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "category": "repo",
+      "section": "repo",
+      "tags": null,
+      "purpose": "An Agent Skill for making pixel art games and animations",
+      "score": 0.86
+    },
     {
       "digest_date": "2026-12-09",
       "key": "c065b1239f22ca6f3462faa1fc452fb281bfdb9bc7d516589de849184e039cac",
@@ -198,7 +462,7 @@
       "category": "repo",
       "section": "repo",
       "tags": null,
-      "purpose": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+      "purpose": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
       "score": 0.94
     },
     {
@@ -5194,116 +5458,6 @@
       "tags": null,
       "purpose": "Let AI agents operate a real iPhone. Local MCP server and agent, no jailbreak, no extra hardware.",
       "score": 0.8264
-    },
-    {
-      "digest_date": "2026-11-10",
-      "key": "ab9a571901c9fe81ed20b1e3f7dee7e375ba75a61e9a78c28766064bb0b68867",
-      "title": "Fold Epic Paper Airplanes",
-      "url": "https://www.foldableflight.com/",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Fold Epic Paper Airplanes",
-      "score": 0.93
-    },
-    {
-      "digest_date": "2026-11-10",
-      "key": "a989f1582084d0cf153c32d2fa32483a4ec12dee696b65f0f20a1d5ab4b8abfd",
-      "title": "Claude Fable 5.2 and Mythos 5.2",
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Claude Fable 5.2 and Mythos 5.2",
-      "score": 0.93
-    },
-    {
-      "digest_date": "2026-11-10",
-      "key": "a8ac24a5fed69e7112677854a708e4e870ed2857956710e28a2b427feb009dec",
-      "title": "Payments Canada announces launch of Canada's Real-Time Rail (RTR) payment system",
-      "url": "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Payments Canada announces launch of Canada's Real-Time Rail (RTR) payment system",
-      "score": 0.8852
-    },
-    {
-      "digest_date": "2026-11-10",
-      "key": "a847d1340755ee53c98dcc252499cd0603506bd00b99f9169eee55a050ca3039",
-      "title": "Google Gemini routes personal Drive files and emails to human annotators",
-      "url": "https://github.com/thisisme6598/gemini_files",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Google Gemini routes personal Drive files and emails to human annotators",
-      "score": 0.7756
-    },
-    {
-      "digest_date": "2026-11-10",
-      "key": "a425346c085c7dcb995ae799439ff3424ba9f2473d330046843e9191dedb61d4",
-      "title": "Magenta solar panels may be agrivoltaics' cleverest trick yet",
-      "url": "https://www.anthropocenemagazine.org/2026/10/magenta-solar-panels-may-be-agrivoltaics-cleverest-trick-yet",
-      "category": "news",
-      "section": "news",
-      "tags": null,
-      "purpose": "Magenta solar panels may be agrivoltaics' cleverest trick yet",
-      "score": 0.7388
-    },
-    {
-      "digest_date": "2026-11-10",
-      "key": "d071452cc136d7f864cdd866ccfa1d23518a8d67f98a2ced2232199f6f09199c",
-      "title": "DIYgod/pinky",
-      "url": "https://github.com/DIYgod/pinky",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "Let AI agents use your phone, with you in the loop.",
-      "score": 0.94
-    },
-    {
-      "digest_date": "2026-11-10",
-      "key": "16d98e3fe2b26ac8f683efae8c68a067fbe178fb6b4ad8dea505799012aade1f",
-      "title": "voyager-so/vork",
-      "url": "https://github.com/voyager-so/vork",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "Headless 3D and VFX engine for agents. Research preview.",
-      "score": 0.86
-    },
-    {
-      "digest_date": "2026-11-10",
-      "key": "d5f8ab1a0d4a222d015dfbfb3138fd8d53082b8415b8246eaa4208d5fb488055",
-      "title": "JosssphZhou/poki",
-      "url": "https://github.com/JosssphZhou/poki",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "Let AI agents operate a real iPhone. Local MCP server and agent, no jailbreak, no extra hardware.",
-      "score": 0.8428
-    },
-    {
-      "digest_date": "2026-11-10",
-      "key": "800e689628d3cd318b95b38b134f4810f1a94390c1f9689d58468b3444869505",
-      "title": "majorminorlabs/hermes-voice",
-      "url": "https://github.com/majorminorlabs/hermes-voice",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "Talk to a Hermes Agent profile through Home Assistant Assist",
-      "score": 0.7884
-    },
-    {
-      "digest_date": "2026-11-10",
-      "key": "12e97efa45f58928f1d1be82ca1464bb898fd61aafcdda16ec0e92b6032ace39",
-      "title": "lxe/phoneuse",
-      "url": "https://github.com/lxe/phoneuse",
-      "category": "repo",
-      "section": "repo",
-      "tags": null,
-      "purpose": "See and operate an unmodified iPhone from a Linux PC: AirPlay mirror in, Bluetooth HID mouse/keyboard out, plus a CLI and skill for agents.",
-      "score": 0.7544
     }
   ]
 }

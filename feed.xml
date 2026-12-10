@@ -1,179 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-09</title>
+    <title>AI Tech Radar - 2026-12-10</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[NEWS] After Oakland installed classroom air purifiers, kids missed less school</title>
+      <link>https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school</link>
+      <guid isPermaLink="false">https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 After Oakland installed classroom air purifiers, kids missed less school]]></description>
+    </item>
+    <item>
+      <title>[NEWS] How much water and electricity does AI use?</title>
+      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
+      <guid isPermaLink="false">https://openai.com/index/how-much-water-and-electricity-does-ai-use#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 How much water and electricity does AI use?]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Theta – A foundation model trained on neural network weights directly</title>
+      <link>https://weightspacelabs.ai/theta</link>
+      <guid isPermaLink="false">https://weightspacelabs.ai/theta#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Theta – A foundation model trained on neural network weights directly]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
+      <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
+      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Zerostack Client SDK – the Unix-like library for building agents</title>
+      <link>https://crates.io/crates/zerostack-client-sdk</link>
+      <guid isPermaLink="false">https://crates.io/crates/zerostack-client-sdk#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Zerostack Client SDK – the Unix-like library for building agents]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Google AI Ultra plan in eligible coding agents</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Google AI Ultra plan in eligible coding agents]]></description>
+    </item>
     <item>
       <title>[NEWS] Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
       <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
-      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad]]></description>
     </item>
     <item>
       <title>[NEWS] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</title>
       <link>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</link>
-      <guid isPermaLink="false">https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 On Donald Knuth’s lecture “Claude and The Art of Computer Programming”]]></description>
     </item>
     <item>
-      <title>[NEWS] Local LLM development is here?</title>
-      <link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here</link>
-      <guid isPermaLink="false">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Local LLM development is here?]]></description>
+      <title>[PAPER] Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving</title>
+      <link>https://arxiv.org/abs/2612.12957</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.12957#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26times on the RTX PRO 6000 and NVIDIA&apos;s NVFP4 by 1.23times on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, without having to rely on generic solutions or costly manual co-design. More broadly, our results highlight the potential of autonomous agents to optimize critical infrastructure components, such as LLM serving quantization, showcasing the full RSI (Recursive Self-Intelligence) potential of these agents.]]></description>
     </item>
     <item>
-      <title>[NEWS] Cloudflare CLI (cf) 1.0 is now generally available</title>
-      <link>https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability</link>
-      <guid isPermaLink="false">https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Cloudflare CLI (cf) 1.0 is now generally available]]></description>
+      <title>[PAPER] One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens</title>
+      <link>https://arxiv.org/abs/2612.12068</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.12068#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which are often unknown or outdated. Learned odometry usually assumes a calibrated pinhole camera, and classical systems need initial values for both. We present One-VIO, a learned visual-inertial odometry that starts without intrinsics or extrinsics and estimates them online, for any lens. It tracks the unrectified images through one camera model valid beyond 180 degrees. A lens prior learned from over ten thousand real lens calibrations reduces the ambiguity between focal length and distortion. Since the camera and the IMU rotate by the same angle, the gyroscope constrains the focal length before the camera-IMU rotation is known. An inertial back-end then estimates the rotation, lever arm, and time offset from identity. With the official calibration, One-VIO is as accurate as the best visual-inertial systems on most of the seven datasets and fails on fewer sequences than any of them. Without calibration, it tracks more than twice as many held-out sequences as the best of them and ranks among the most accurate even against systems given the official calibration. Code, lens prior, training renders, and benchmark will be released at https://rvp-group.github.io/one-vio/.]]></description>
     </item>
     <item>
-      <title>[NEWS] Why I worry about superhuman AI persuasion</title>
-      <link>https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</link>
-      <guid isPermaLink="false">https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Why I worry about superhuman AI persuasion]]></description>
+      <title>[PAPER] A Simple World Action Model</title>
+      <link>https://arxiv.org/abs/2612.07966</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.07966#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and fast WAM recipe that regresses actions directly from frozen visual features using only an L_1 loss. It generates action chunks in one forward pass without future imagination and keeps the vision backbones fixed during training. We implement FAR with seven pretrained visual encoders and evaluate it on LIBERO, RoboTwin 2.0, and real-world conveyor grasping tasks. Our best configurations achieve 98.50% success on LIBERO and 93.00% on RoboTwin 2.0, comparable to leading WAMs. On real-world conveyor grasping tasks, FAR achieves 60% success at 6.0 cm/s, compared with 0% for FastWAM and π_{0.5}. Thanks to FAR&apos;s algorithmic simplicity and hardware acceleration, our fastest configurations achieve median H100 latencies of 5.70 ms on LIBERO and 5.72 ms on RoboTwin 2.0 (I/O excluded). To our knowledge, in this setting, FAR is one of the simplest and fastest (when hardware accelerated) WAM recipes to date, with highly competitive performance. Project page: https://haodong2000.github.io/FAR/]]></description>
     </item>
     <item>
-      <title>[NEWS] State of AI, 2026</title>
-      <link>https://openrouter.ai/state-of-ai/2026</link>
-      <guid isPermaLink="false">https://openrouter.ai/state-of-ai/2026#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 State of AI, 2026]]></description>
+      <title>[PAPER] Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation</title>
+      <link>https://arxiv.org/abs/2612.11879</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.11879#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly when many checkpoints are considered. We study task vector reuse as a lower cost alternative, transferring the task vector from an anchor checkpoint to other checkpoints along the same pre-training trajectory. Across four trajectories of different pre-training settings, we find that task vector transfer can equip pre-training checkpoints with post-training capabilities. However, the score gap from SFT-then-Eval tends to grow as the target moves farther from the anchor, while checkpoint ranking consistency generally improves with later anchors. Our analysis of model weight patterns finds that the task vector is nearly orthogonal to the pre-training weight change, its norm varies little across checkpoints, and task vectors from later checkpoints cluster more closely in parameter space. Under the assumption that parameter space proximity reflects benchmark performance similarity, these patterns are consistent with the observed results. We further explore two strategies with distinct objectives. PCA-guided task vector correction improves prediction accuracy when reusing task vectors and yields results closest to SFT-then-Eval among five correction baselines. Continued SFT from a target checkpoint initialized with a transferred task vector reduces training compute, approaching SFT-then-Eval results with only 22\% of the full SFT compute on average. It also improves checkpoint ranking consistency from 0.39 to 0.43 compared with direct task vector transfer.]]></description>
     </item>
     <item>
-      <title>[NEWS] Repair vs. Replace</title>
-      <link>https://kaverennedy.substack.com/p/repair-vs-replace</link>
-      <guid isPermaLink="false">https://kaverennedy.substack.com/p/repair-vs-replace#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Repair vs. Replace]]></description>
+      <title>[PAPER] VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments</title>
+      <link>https://arxiv.org/abs/2612.11416</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.11416#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate&apos;s representation. We train 2B and 27B models using recursive self-improvement (RSI), with recurring evaluation errors guiding successive training runs. In a controlled three-seed text study, MoR improves in-domain accuracy by 1.0 percentage point overall and by 4.1 points on questions with ten or more candidates. Over successive RSI rounds, the 2B model improves from 35.3 to 64.5 on the public Decision Index text track. We also introduce the Multimodal Agent Decision Index (MADI), a held-out benchmark of 4,400 image and video decisions spanning six grounded capabilities. VLX-Decide-27B leads all 29 baselines across all six capabilities, achieving a MADI score of 85.9. VLX-Decide-2B scores 80.4, exceeding the strongest baseline, a 27B model, by 9.2 points.]]></description>
     </item>
     <item>
-      <title>[NEWS] OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o</title>
-      <link>https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d</link>
-      <guid isPermaLink="false">https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o]]></description>
+      <title>[PAPER] Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3</title>
+      <link>https://arxiv.org/abs/2612.13358</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.13358#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model. In video editing, however, such full bidirectional attention poses two challenges: target video frames depend on future video frames, preventing streaming, and attention cost grows quadratically with video length, slowing down editing. To address these challenges, we propose F^2Edit, a framework toward real-time streaming video editing. Unlike prior methods that typically add source features to target features at corresponding spatial positions, F^2Edit at its core leverages a sparse attention mechanism, where each target frame attends only to its corresponding source frame and a bounded window of target key-value tokens. This design achieves the best of three worlds: (1) it removes dependencies on future tokens, enabling streaming without a separate teacher-forcing or self-forcing stage; (2) it makes attention complexity linear in video length, bringing editing toward real time; and (3) attending to the entire corresponding source frame supports a wider range of edits, including changes to spatial layout. Moreover, to further speed up editing, we introduce an edit-region head that identifies the regions to edit after the first denoising step, so that subsequent steps process only the tokens in those regions, and refine the editor by preference optimization on its own samples. Experiments demonstrate that F^2Edit achieves editing quality comparable to that of offline editing and, in streaming mode, runs end to end at 2.4 FPS on two A100 GPUs and 24 FPS on eight B200 GPUs.]]></description>
     </item>
     <item>
-      <title>[PAPER] LoopViM: Looped Visual Memory Transformer</title>
-      <link>https://arxiv.org/abs/2612.11715</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.11715#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a practical interface for efficient iterative spatial reasoning.]]></description>
+      <title>[PAPER] Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation</title>
+      <link>https://arxiv.org/abs/2612.13564</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.13564#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Earth observation archives hold decades of imagery, yet finding where and when a described change occurred remains an open problem. We formulate open-vocabulary change localization: given a change query in natural language, find where it happened in an archive of image sequences, when, and both. We contribute two datasets annotated from scratch: FCEarth, 1,529 satellite sequences from around the world, and FCPrague, 1,178 new aerial sequences that cover Prague over twenty years. We also introduce ChangeScan, a training-free method that works with any vision-language model (VLM): it scores every span of a sequence to find where, and every step to find when. We compare it with 18 baselines from six families, repurposed for the new task. ChangeScan is the best method overall on both datasets, answers a query in under a second, and improves as VLMs improve. However, finding a change in space and time is still an open challenge.]]></description>
     </item>
     <item>
-      <title>[PAPER] Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation</title>
-      <link>https://arxiv.org/abs/2612.00324</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.00324#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 I distilled Wav2Nano, a 157 KB speech model with roughly 10,000 times fewer parameters than its WavLM teacher, to estimate vocal affect on iPhone and Android. The model scores how energized, assertive, and positive or negative a voice sounds. For ten seconds of speech, Wav2Nano requires 0.840 billion floating-point operations (GFLOPs), compared with 360.624 GFLOPs for WavLM and 1.564 GFLOPs for a Wav2Small reimplementation. On one Apple M3 CPU thread, Wav2Nano scored the same window in 19.52 ms at the median, compared with 35.15 ms for Wav2Small. My first student gave nearly identical arousal and dominance scores and struggled to distinguish happy from angry speech. I kept the architecture fixed and revised the training targets and loss weights. On a 14-speaker CREMA-D subset, the student&apos;s AUC for ranking happy speech above angry speech rose from 0.40 to 0.707. This improvement came at the same inference cost.]]></description>
+      <title>[PAPER] A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning</title>
+      <link>https://arxiv.org/abs/2612.11873</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.11873#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed to address convergence, stability, and sample efficiency. Expectation-Maximization (EM) brings a probabilistic perspective on policy optimization, viewing it as maximum-likelihood estimation in a latent-variable model, spanning continuous control and robotics, offline RL, preference-based alignment of large language models, self-training with verifiable rewards, learning in world models, diffusion and flow-matching models. In this view, optimality is introduced as observed evidence, and policy optimization is accomplished by inferring which actions are most likely conditioned on achieving future returns. We survey and unify EM-based methods for policy optimization in deep RL through a framework that we term materialize-then-project. In the canonical E-step, a non-parametric target policy is materialized by reweighting an anchor policy by exponentiated advantages, and in the M-step, a parametric policy is projected onto that target through weighted maximum-likelihood estimation. We organize the surveyed literature according to modifications that methods make to the canonical EM loop&apos;s E-step or M-step. In addition, we consolidate the practical implementation techniques, including temperature adaptation, advantage estimation and filtering, and trust-region constraints. Finally, we empirically examine a subset of these techniques and provide diagnostics, code-level optimizations, and reproducible implementations.]]></description>
     </item>
     <item>
-      <title>[PAPER] Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control</title>
-      <link>https://arxiv.org/abs/2611.35512</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.35512#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Input prompts to text-to-image models leave many visual choices unspecified, with few ways to explore them. We introduce wizmos (word gizmos): reusable, parameterized controls attached to prompt words, mapping meaningful attribute parameters to corresponding visual changes. Each wizmo exposes a continuous attribute-specific domain, such as a colour wheel or a two-dimensional spatial region, through which users can explore different values of the attribute. Once constructed, wizmos transfer across generations and compose on and across objects, forming a reusable toolbox for exploring the generator&apos;s unspecified choices. Our general framework learns mappings from attribute parameters to contextualized text-state offsets in a frozen multimodal diffusion transformer. We fit these mappings to produce continuous visual changes along attribute scales defined through geometric measurements, reference comparisons, or scores from predictors and VLMs. We demonstrate wizmos spanning geometry, appearance, and semantic and perceptual attributes, including specifications and parameterizations unsupported by prior art. We evaluate their accuracy, progression, preservation, transfer and composition, and show applications in interactive editing and exploration. Project page: https://www.cs.toronto.edu/~zhaoqi/wizmos/]]></description>
+      <title>[REPO] QwinkleTee/fastsh</title>
+      <link>https://github.com/QwinkleTee/fastsh</link>
+      <guid isPermaLink="false">https://github.com/QwinkleTee/fastsh#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe]]></description>
     </item>
     <item>
-      <title>[PAPER] Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation</title>
-      <link>https://arxiv.org/abs/2609.33066</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2609.33066#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Conventional neural architectures store O(W) floating-point weight tensors, creating memory bottlenecks and preventing native execution inside deterministic virtual machines such as the Ethereum Virtual Machine (EVM). While feedforward ReLU verification is NP-complete via SMT and bound-propagation tools (Reluplex, Marabou, alpha,beta-CROWN, VNN-COMP), unbounded orbit halting over continuous domains is undecidable in the Blum-Shub-Smale model. We present Version 3 of our two-tier constant-storage procedural boundary verification bridge unifying FNS v4.0, OED v4.0, WERR Map v3.0, and Werracle v2.0. Replacing hidden weight tensors with a 24-byte coordinate seed (one 32-byte EVM slot) near the complex quadratic boundary dM, we certify 20 zero-dependency theorems in Lean 4.21.0 (WerracleProofV3.lean, 0 sorry, 0 warnings, standard core axioms only): Z/9Z ideal/unit partitioning (I_3={0,3,6}, K_error=(Z/9Z)^x, u^6=1 mod 9), 8-state cube invariance, [1,9]/[1,12] iteration bounds, inductive loop-invariant int64 overflow freedom for |cx|,|cy|&lt;=2.0 (z^2&lt;=393,220^2&lt;2^38, |z_x z_y|&lt;=131,072^2&lt;2^35), tight [180,9820]-bps sigmoid and [1111,10000]-bps 12-pt Tripod ranges, complete 9-value spectrum {1..9}, fixed-risk (riskScoreFP=0) decision sensitivity, 66-iter default seed witness, and calibrated Yellow Paper/EIP-2929 gas caps (&lt;=17,050 at 66 iters vs. 16,993+/-8 empirical view gas; &lt;=22,258&lt;=24,000 worst-case; &lt;=83.5k warm tx). Separating Rung 3 proofs from Rung 4a/4b traces, we pair Lean 4 with 40-core Xeon telemetry (100k decisions in 6.49 s), exact 2D product-Cauchy integration (88.36% vs. 62.57% 1D) plus a C^0 plateau escape benchmark (N=200: Cauchy 3.0 vs. IQR-Gaussian 7.0 steps, Wilcoxon p=2.12e-23), M_soft pass-through (89.58%) vs. binary FPR (0.25%, ROC-AUC 1.0000/0.9978), and an unconfounded 180-semiprime ablation (180/180 vs. 131/180; 12/60 at 56-bit, McNemar p=3.55e-15).]]></description>
+      <title>[REPO] DominikScholz/walzer</title>
+      <link>https://github.com/DominikScholz/walzer</link>
+      <guid isPermaLink="false">https://github.com/DominikScholz/walzer#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.]]></description>
     </item>
     <item>
-      <title>[PAPER] Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4</title>
-      <link>https://arxiv.org/abs/2612.10752</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.10752#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Since Minsky and Papert (1969), the exclusive-OR (XOR) parity task has stood as the canonical mathematical obstruction demonstrating that a single affine linear threshold unit achieves at most 3/4 (75%) accuracy without parameterized hidden layers. Preserving that affine impossibility theorem intact, we prove--both formally in the Lean 4 kernel and empirically under continuous Gaussian perturbations--that a single procedural boundary neuron parameterized by one three-scalar coordinate seed Θ= (c_x, c_y, s) over a canonical Quadro (2times 2) sampling aperture resolves XOR, XNOR, and all 16/16 two-input Boolean functions with zero parameterized hidden layers and zero stored synaptic weight matrices. Using exact dyadic rational arithmetic in Q[i] (H=7, R=2, denominator 64), our zero-dependency Lean 4 artifact (XorBoundaryProof.lean, Lean 4.21.0) machine-checks 27 theorems with zero sorry, zero warnings, zero custom axioms, and zero trustCompiler reliance, certifying both the 1969 affine obstruction (over Z^4 and Q^4) and constructive 3-scalar witnesses for all 16/16 Boolean gates under one globally fixed boundedness predicate (ψ_7 = 8, 0 stored threshold bytes; 3 B int8, 12 B float32, 24 B float64). Across 30 Monte Carlo noise batches (12,000 samples/level), a genuine 8-byte SplitMix64 seed on raw float64 bits collapses to 49.50% at σ=10^{-12} (49.87% at σ=0.15) and the optimal max-margin affine perceptron (x_1+x_2&gt;-1) stays capped at 75.00% / 74.80% / 73.17%, whereas our smooth R=256 Quadro neuron (16 B float32 w/τ) holds 95.49%, 91.61%, and 86.55% at σ=0.15, 0.25, 0.35 (30/30 paired wins, p_{Bonf} le 1.03times 10^{-5}). Global scans of 100,000 seeds confirm positive-measure abundance (0.646% log-uniform; 0.209% linear-uniform).]]></description>
-    </item>
-    <item>
-      <title>[PAPER] Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning</title>
-      <link>https://arxiv.org/abs/2612.04778</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.04778#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Textual chain-of-thought (CoT) helps language models solve complex problems through intermediate reasoning steps expressed in words, but visual details such as depth and object boundaries are difficult to describe precisely in text. Latent visual CoT can encode these details in continuous visual tokens, though gains in perception can come at the cost of analytical reasoning. We introduce Chain-of-Multimodal-Thought (CoMT), which interleaves free-form text with continuous visual thoughts to improve perceptual reasoning while preserving the analytical strengths of textual CoT. The model begins with a visual summary of the scene and generates object-level visual latents as it refers to individual objects in the text. During supervised warm-up, we distill knowledge from three frozen vision experts into these latents. DINOv2 and Depth Anything V2 supervise scene semantics and depth, respectively, while SAM 3 provides instance-level supervision for localizing individual objects. To encourage the model to use its visual latents, we block direct attention from text tokens to image patches on a random subset of warm-up examples. We then post-train CoMT with reinforcement learning (RL). The sequence-level reward includes depth and object-grounding terms only for correctly answered natural-image questions, while on-policy distillation from a text-only teacher guides the textual reasoning steps on math and chart questions. Across 16 multimodal benchmarks, CoMT outperforms CoVT-4B by 4.8 points on average. Compared with Vero, a text-only RL baseline trained from the same base model on the same RL data, CoMT improves average accuracy on perception-centric benchmarks by 2.0 points and maintains comparable average scores on text reasoning-centric benchmarks.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] UniWAVE: Unifying World as Video for Embodied Intelligence</title>
-      <link>https://arxiv.org/abs/2612.11656</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.11656#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics models (IDMs) or action experts to translate generated videos into executable actions, leaving visual prediction and robot control loosely coupled. Recent approaches seek to bridge this gap by rendering actions directly in pixel space, enabling a shared representation for video generation and robot control. However, these methods typically rely on camera-dependent, multi-view generation capabilities acquired through specialized pretraining to recover 3D actions, limiting their generality across different robotic settings. Moreover, the high computational cost of multi-view video generation introduces substantial inference latency, making these methods impractical for closed-loop control. In this paper, we present UniWAVE (Unifying World As Video for Embodied Intelligence), a general, video-only framework for efficient and accurate closed-loop robot control. Specifically, we propose a robot-centric, compact, and camera-decoupled action video representation that enables direct action prediction through video models without imposing specific requirements on observation or action configurations. Other input modalities, such as point maps, can also be directly incorporated into our framework in video form. UniWAVE also supports policy generation, action-conditioned world modeling, and inverse dynamics modeling within a unified architecture, significantly outperforming respective baselines.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] WorldBind: Explicit Correspondence Makes 4D Composition Easy</title>
-      <link>https://arxiv.org/abs/2612.11686</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.11686#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs make this correspondence explicit: RGB provides appearance, while shared world coordinates encoded as colors link guidance videos to reference images. We train the model on monocular videos alone with cross-time reprojection, which renders each guidance frame from content observed at other frames. This removes the copying shortcut and needs no authored controls or paired editing data. At inference, an LLM agent helps users author the 4D scene in Blender. One model performs six tasks, surpasses specialized methods on camera retargeting and motion editing, and outperforms standard fine-tuning with fewer training iterations. Our project website is https://worldbind.github.io/.]]></description>
+      <title>[REPO] erkamyaman/sleepytoken</title>
+      <link>https://github.com/erkamyaman/sleepytoken</link>
+      <guid isPermaLink="false">https://github.com/erkamyaman/sleepytoken#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.]]></description>
     </item>
     <item>
       <title>[REPO] liebridunin1973/meshmuse</title>
       <link>https://github.com/liebridunin1973/meshmuse</link>
-      <guid isPermaLink="false">https://github.com/liebridunin1973/meshmuse#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/liebridunin1973/meshmuse#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.]]></description>
-    </item>
-    <item>
-      <title>[REPO] aporiafox/AI-Xue</title>
-      <link>https://github.com/aporiafox/AI-Xue</link>
-      <guid isPermaLink="false">https://github.com/aporiafox/AI-Xue#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）]]></description>
     </item>
     <item>
       <title>[REPO] sai2fast/zword</title>
       <link>https://github.com/sai2fast/zword</link>
-      <guid isPermaLink="false">https://github.com/sai2fast/zword#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/sai2fast/zword#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.]]></description>
-    </item>
-    <item>
-      <title>[REPO] sakuraoxo-clio/weiyu-vibevideo-skills</title>
-      <link>https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills</link>
-      <guid isPermaLink="false">https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0]]></description>
-    </item>
-    <item>
-      <title>[REPO] onuncapca1973/patchmind-free-api-for-blender</title>
-      <link>https://github.com/onuncapca1973/patchmind-free-api-for-blender</link>
-      <guid isPermaLink="false">https://github.com/onuncapca1973/patchmind-free-api-for-blender#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.]]></description>
-    </item>
-    <item>
-      <title>[REPO] roboterax/Fast-RUA</title>
-      <link>https://github.com/roboterax/Fast-RUA</link>
-      <guid isPermaLink="false">https://github.com/roboterax/Fast-RUA#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Fast-RUA: Post-Training a Real-Time Robot-Use Agent]]></description>
     </item>
     <item>
       <title>[REPO] NVlabs/nanolize</title>
       <link>https://github.com/NVlabs/nanolize</link>
-      <guid isPermaLink="false">https://github.com/NVlabs/nanolize#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/NVlabs/nanolize#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD]]></description>
     </item>
     <item>
       <title>[REPO] HKUDS/Game-Anything</title>
       <link>https://github.com/HKUDS/Game-Anything</link>
-      <guid isPermaLink="false">https://github.com/HKUDS/Game-Anything#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/HKUDS/Game-Anything#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Game-Anything: Play Games. Learn Anything]]></description>
+    </item>
+    <item>
+      <title>[REPO] xikhar/pixelcore</title>
+      <link>https://github.com/xikhar/pixelcore</link>
+      <guid isPermaLink="false">https://github.com/xikhar/pixelcore#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 An Agent Skill for making pixel art games and animations]]></description>
     </item>
   </channel>
 </rss>
