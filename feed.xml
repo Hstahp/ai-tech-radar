@@ -1,179 +1,182 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-10</title>
+    <title>AI Tech Radar - 2026-12-11</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[NEWS] Gemini Transcribe 1</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Gemini Transcribe 1]]></description>
+    </item>
     <item>
       <title>[NEWS] After Oakland installed classroom air purifiers, kids missed less school</title>
       <link>https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school</link>
-      <guid isPermaLink="false">https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 After Oakland installed classroom air purifiers, kids missed less school]]></description>
     </item>
     <item>
       <title>[NEWS] How much water and electricity does AI use?</title>
       <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
-      <guid isPermaLink="false">https://openai.com/index/how-much-water-and-electricity-does-ai-use#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://openai.com/index/how-much-water-and-electricity-does-ai-use#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 How much water and electricity does AI use?]]></description>
     </item>
     <item>
       <title>[NEWS] Theta – A foundation model trained on neural network weights directly</title>
       <link>https://weightspacelabs.ai/theta</link>
-      <guid isPermaLink="false">https://weightspacelabs.ai/theta#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://weightspacelabs.ai/theta#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Theta – A foundation model trained on neural network weights directly]]></description>
     </item>
     <item>
       <title>[NEWS] Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
       <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
-      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges]]></description>
     </item>
     <item>
       <title>[NEWS] Zerostack Client SDK – the Unix-like library for building agents</title>
       <link>https://crates.io/crates/zerostack-client-sdk</link>
-      <guid isPermaLink="false">https://crates.io/crates/zerostack-client-sdk#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://crates.io/crates/zerostack-client-sdk#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Zerostack Client SDK – the Unix-like library for building agents]]></description>
     </item>
     <item>
       <title>[NEWS] Google AI Ultra plan in eligible coding agents</title>
       <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Google AI Ultra plan in eligible coding agents]]></description>
     </item>
     <item>
       <title>[NEWS] Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
       <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
-      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad]]></description>
     </item>
     <item>
-      <title>[NEWS] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</title>
-      <link>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</link>
-      <guid isPermaLink="false">https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 On Donald Knuth’s lecture “Claude and The Art of Computer Programming”]]></description>
+      <title>[PAPER] Palimpsest: Spatial Belief Improvement through Self-Evolving Agents</title>
+      <link>https://arxiv.org/abs/2611.40627</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.40627#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations. When an entity has weak support or a question exposes an unresolved reference, the agent revisits relevant views and writes accepted revisions back to the world. Spatial programs then compute answers from the revised records. Across 380 ReVSI scenes, Palimpsest scores 67.2, a gain of 19.9 points over direct video answering with the same model backbone. In a separate test of missing-object recovery, revisions triggered only by other questions improve the score by 7.21 points over the world before recovery. This amounts to 87% of the gain obtained when all questions are allowed to trigger recovery.]]></description>
     </item>
     <item>
-      <title>[PAPER] Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving</title>
-      <link>https://arxiv.org/abs/2612.12957</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.12957#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26times on the RTX PRO 6000 and NVIDIA&apos;s NVFP4 by 1.23times on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, without having to rely on generic solutions or costly manual co-design. More broadly, our results highlight the potential of autonomous agents to optimize critical infrastructure components, such as LLM serving quantization, showcasing the full RSI (Recursive Self-Intelligence) potential of these agents.]]></description>
+      <title>[PAPER] Behavioral Hijacking of World Models</title>
+      <link>https://arxiv.org/abs/2612.04135</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.04135#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Video-generative world models have demonstrated remarkable capabilities in synthesizing realistic and physically plausible videos. Yet they can generate visually coherent futures that deviate from the conditioning instructions or control actions. We study targeted behavioral hijacking, in which an attacker exploits this vulnerability by altering only the initial observation with an imperceptible perturbation to induce an attacker-specified behavior, while the model weights and the original instruction or action sequence remain unchanged. We propose SPiCA (Semantic-Pixel Cascaded Attack), a two-stage framework that aligns semantic responses and denoiser predictions with the target behavior, followed by adversarial input synthesis. We also introduce BHBench, a benchmark of 78 paired source-target behaviors spanning language-conditioned robotic manipulation and action-conditioned gaming. SPiCA achieves targeted success rates of 76.9% on ViDAR and 89.7% on ForgeWM, and 71.8% on ViDAR when generated videos are executed in simulation through a frozen inverse-dynamics model. On ViDAR, it exceeds the strongest baseline, VPH, by 41.0 percentage points while reducing input mean squared error by 99.4%, despite imposing no norm constraint. The attacks transfer weakly to a further-trained derivative model, and input resizing suppresses them, although resizing-aware optimization partially restores their attack effectiveness. These results identify the initial observation as a security-critical interface of world models, even when model weights and task conditions are protected.]]></description>
     </item>
     <item>
-      <title>[PAPER] One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens</title>
-      <link>https://arxiv.org/abs/2612.12068</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.12068#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which are often unknown or outdated. Learned odometry usually assumes a calibrated pinhole camera, and classical systems need initial values for both. We present One-VIO, a learned visual-inertial odometry that starts without intrinsics or extrinsics and estimates them online, for any lens. It tracks the unrectified images through one camera model valid beyond 180 degrees. A lens prior learned from over ten thousand real lens calibrations reduces the ambiguity between focal length and distortion. Since the camera and the IMU rotate by the same angle, the gyroscope constrains the focal length before the camera-IMU rotation is known. An inertial back-end then estimates the rotation, lever arm, and time offset from identity. With the official calibration, One-VIO is as accurate as the best visual-inertial systems on most of the seven datasets and fails on fewer sequences than any of them. Without calibration, it tracks more than twice as many held-out sequences as the best of them and ranks among the most accurate even against systems given the official calibration. Code, lens prior, training renders, and benchmark will be released at https://rvp-group.github.io/one-vio/.]]></description>
+      <title>[PAPER] Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies</title>
+      <link>https://arxiv.org/abs/2612.14093</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.14093#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose thematic structure, and schemas drift unchecked. Destructive overwrites erase historical recall, while SQL DELETE breaks least-privilege audit databases.
+  post-graph-rag (v1.23-v1.27) adds three strictly additive lifecycle layers inside one PostgreSQL database. Continuous-time Signals store unbounded latent direct and propagated accumulators with exact half-life decay, bounded tanh readout, bi-temporal and hub-safe ripples, and zero-residual retraction. A three-layer Concept overlay builds acyclic taxonomic DAGs and risk-tiered self-auditing ontologies. UPDATE-only tombstoning and batched provenance enforce least-privilege governance.
+  Across seven paired PostgreSQL 18 suites (frontier gemini-3.6-flash with an independent three-judge panel plus local models), we isolate each mechanism on fixed graphs. On all 78 LongMemEval knowledge-update instances, relation signals reach 97.44 percent accuracy with 100 percent rank neutrality, while hard chunk filtering reveals a destructive-overwrite cliff on historical/comparative queries (100.0 percent to 28.6 percent, McNemar p = 0.0020). Across five Boeing 10-K filings, naive retraction poisons 63.9 percent of shared hubs and cuts relations by 91.0 percent; hub-safe protection spares 36/36 hubs, and pre-top-k UPDATE-only tombstoning reaches 100.0 percent unanimous accuracy with 1.0000 provenance accuracy and zero deletes. Concept overlays add +12.5 points on thematic synthesis (64.9 percent blind pairwise win rate) with 100 percent dossier suppression, safe-tier ontology promotion flags 12 signature violations, and six-partition retrieval sustains 14.62 QPS with 0.0 percent leakage.
+  Code: https://github.com/crajah/post-graph-rag, https://github.com/crajah/post-graph]]></description>
     </item>
     <item>
-      <title>[PAPER] A Simple World Action Model</title>
-      <link>https://arxiv.org/abs/2612.07966</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.07966#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and fast WAM recipe that regresses actions directly from frozen visual features using only an L_1 loss. It generates action chunks in one forward pass without future imagination and keeps the vision backbones fixed during training. We implement FAR with seven pretrained visual encoders and evaluate it on LIBERO, RoboTwin 2.0, and real-world conveyor grasping tasks. Our best configurations achieve 98.50% success on LIBERO and 93.00% on RoboTwin 2.0, comparable to leading WAMs. On real-world conveyor grasping tasks, FAR achieves 60% success at 6.0 cm/s, compared with 0% for FastWAM and π_{0.5}. Thanks to FAR&apos;s algorithmic simplicity and hardware acceleration, our fastest configurations achieve median H100 latencies of 5.70 ms on LIBERO and 5.72 ms on RoboTwin 2.0 (I/O excluded). To our knowledge, in this setting, FAR is one of the simplest and fastest (when hardware accelerated) WAM recipes to date, with highly competitive performance. Project page: https://haodong2000.github.io/FAR/]]></description>
+      <title>[PAPER] Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.12407</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.12407#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Given an input X, a large language model (LLM) outputs the probability P(Y mid X) that an output Y will follow. An LLM uses such probabilities to generate text, and a user may interpret a high probability as confidence that the output is correct. Yet P(Y mid X) can be high even when X is not relevant to the truth of Y. Confirmation theory treats probability and relevance as two dimensions of argument strength. We adapt a relevance measure for LLMs and ask two questions: (1) Does the relevance score R(Y, X) distinguish sound arguments from unsound ones better than probability P(Y mid X)? Sound arguments are arguments with true completed sentences (e.g., X = &quot;The capital of France is&quot; and Y = &quot;Paris&quot;). (2) How much overlap and absorption is there between probability and relevance (in separating sound from unsound arguments)? We answer these questions using 27 instruction-tuned LLMs from six families, ranging from 135 million to 72 billion parameters, and templated arguments built from PopQA. First, relevance distinguishes sound from unsound arguments better than probability alone in 26 of 27 LLMs (significantly in 22 after FDR correction). The gap is largest among models with fewer than 2 billion total parameters, where average precision is 0.78 for relevance and 0.67 for probability. Among LLMs with more than 13 billion parameters, the gap averages 0.03. Second, in LLMs with fewer than 2 billion total parameters, probability captures about 23% of what relevance explains about whether an argument is sound. In LLMs with more than 13 billion parameters, that figure rises to 50%. LLMs with more parameters tend to show greater overlap between probability and relevance scores. After accounting for similarities within model families, we find no clear evidence that vocabulary size or the LLMs&apos; width-to-depth ratio explains this additional overlap.]]></description>
     </item>
     <item>
-      <title>[PAPER] Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation</title>
-      <link>https://arxiv.org/abs/2612.11879</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.11879#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly when many checkpoints are considered. We study task vector reuse as a lower cost alternative, transferring the task vector from an anchor checkpoint to other checkpoints along the same pre-training trajectory. Across four trajectories of different pre-training settings, we find that task vector transfer can equip pre-training checkpoints with post-training capabilities. However, the score gap from SFT-then-Eval tends to grow as the target moves farther from the anchor, while checkpoint ranking consistency generally improves with later anchors. Our analysis of model weight patterns finds that the task vector is nearly orthogonal to the pre-training weight change, its norm varies little across checkpoints, and task vectors from later checkpoints cluster more closely in parameter space. Under the assumption that parameter space proximity reflects benchmark performance similarity, these patterns are consistent with the observed results. We further explore two strategies with distinct objectives. PCA-guided task vector correction improves prediction accuracy when reusing task vectors and yields results closest to SFT-then-Eval among five correction baselines. Continued SFT from a target checkpoint initialized with a transferred task vector reduces training compute, approaching SFT-then-Eval results with only 22\% of the full SFT compute on average. It also improves checkpoint ranking consistency from 0.39 to 0.43 compared with direct task vector transfer.]]></description>
+      <title>[PAPER] GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion</title>
+      <link>https://arxiv.org/abs/2612.08438</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.08438#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Sparse-view 3D Gaussian splatting (3DGS) renders often suffer from floaters, blur, and missing geometry. Diffusion models adapted to refine 3DGS renders can mitigate such artifacts. However, refiners built on single-view or video diffusion models lack explicit geometric supervision and can hallucinate content inconsistent with the training views. We introduce GeoFix, which instead refines renders in the latent space of a geometric foundation model trained on multi-view 3D reconstruction tasks. This provides a geometry-aware representation for relating the degraded render to the training views. GeoFix also warps all training views into the target camera and uses the resulting pixel-aligned image, together with the nearest training views, to guide refinement. Our approach achieves state-of-the-art performance across a range of metrics and datasets, with the highest PSNR on the held-out DL3DV test set (20.44 vs. 18.13 dB for the best prior method) and on six unseen datasets, with the largest gains on nuScenes (19.89 vs. 17.54 dB) and RealEstate10K (23.36 vs. 21.17 dB).]]></description>
     </item>
     <item>
-      <title>[PAPER] VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments</title>
-      <link>https://arxiv.org/abs/2612.11416</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.11416#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate&apos;s representation. We train 2B and 27B models using recursive self-improvement (RSI), with recurring evaluation errors guiding successive training runs. In a controlled three-seed text study, MoR improves in-domain accuracy by 1.0 percentage point overall and by 4.1 points on questions with ten or more candidates. Over successive RSI rounds, the 2B model improves from 35.3 to 64.5 on the public Decision Index text track. We also introduce the Multimodal Agent Decision Index (MADI), a held-out benchmark of 4,400 image and video decisions spanning six grounded capabilities. VLX-Decide-27B leads all 29 baselines across all six capabilities, achieving a MADI score of 85.9. VLX-Decide-2B scores 80.4, exceeding the strongest baseline, a 27B model, by 9.2 points.]]></description>
+      <title>[PAPER] Rare but Sufficient: Extremely Sparse Native Supports in Frozen Vision Representations</title>
+      <link>https://arxiv.org/abs/2612.14001</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.14001#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Frozen vision foundation models provide dense representations for downstream segmentation, yet these representations are typically used in full. Random-subset analyses reveal diffuse redundancy but leave open whether rare native supports can sustain strong performance at extreme sparsity. We define a support as a fixed dataset-level subset of the original spatial feature maps, physically remove all other channels, discard the discovery model, and train a fresh decoder from scratch. We use coarse-to-fine backward search with fresh-decoder acceptance to identify candidate supports. On ACDC with frozen DINOv3 features, four of 384 native channels achieve a development Dice of 0.787, compared with 0.807 for the full representation. None of 512 uniformly sampled four-channel supports reaches this score. On unseen patients, the fixed support retains 95.2% of full-decoder Dice. Across ten additional discovery runs, independently selected supports contain five to eight channels, each retaining at least 95% of its corresponding full-decoder test Dice. Excluding the four primary support coordinates, a separate search recovers a 13-channel support with comparable performance, demonstrating non-uniqueness. The same qualitative sparse-support phenomenon recurs on COCO, ADE20K, M&amp;Ms, MSD Liver, and G1020, spanning distinct anatomical targets, imaging settings, and visual domains, although sparsity varies across tasks. With a freshly trained decoder, the ACDC support also transfers directly to M&amp;Ms. These results indicate that redundancy in frozen dense representations is highly structured: broadly distributed task information can coexist with rare, non-unique, highly capable native supports. Code will be released on GitHub after the review process.]]></description>
     </item>
     <item>
-      <title>[PAPER] Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3</title>
-      <link>https://arxiv.org/abs/2612.13358</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13358#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model. In video editing, however, such full bidirectional attention poses two challenges: target video frames depend on future video frames, preventing streaming, and attention cost grows quadratically with video length, slowing down editing. To address these challenges, we propose F^2Edit, a framework toward real-time streaming video editing. Unlike prior methods that typically add source features to target features at corresponding spatial positions, F^2Edit at its core leverages a sparse attention mechanism, where each target frame attends only to its corresponding source frame and a bounded window of target key-value tokens. This design achieves the best of three worlds: (1) it removes dependencies on future tokens, enabling streaming without a separate teacher-forcing or self-forcing stage; (2) it makes attention complexity linear in video length, bringing editing toward real time; and (3) attending to the entire corresponding source frame supports a wider range of edits, including changes to spatial layout. Moreover, to further speed up editing, we introduce an edit-region head that identifies the regions to edit after the first denoising step, so that subsequent steps process only the tokens in those regions, and refine the editor by preference optimization on its own samples. Experiments demonstrate that F^2Edit achieves editing quality comparable to that of offline editing and, in streaming mode, runs end to end at 2.4 FPS on two A100 GPUs and 24 FPS on eight B200 GPUs.]]></description>
+      <title>[PAPER] GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion</title>
+      <link>https://arxiv.org/abs/2612.14050</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.14050#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Foundation models such as SAM and MedSAM have exhibited strong out-of-distribution generalization for medical image segmentation; however, their reliance on geometric prompts limits their ability to resolve nested anatomical ambiguities (e.g., discriminating the left ventricle from the surrounding myocardium). Recent text-guided models, including BiomedParse and SAM3, alleviate this limitation but require hundreds of millions of parameters and costly training. To address these challenges, we propose GroupMedSAM, a lightweight framework that enables class-specific text-driven segmentation while keeping the LiteMedSAM backbone frozen. It introduces a 4.8M-parameter Group Fusion Layer that aggregates encoder features into structure-aware tokens and integrates them with BiomedCLIP text embeddings. Instead of requiring explicit geometric prompts at inference, GroupMedSAM maps text-conditioned structural representations into the prompt-embedding space of the frozen LiteMedSAM decoder, allowing textual queries to guide segmentation analogously to box prompts. To the best of our knowledge, GroupMedSAM is the first MedSAM-based framework to support class-specific text-driven segmentation through prompt-embedding adaptation without backbone fine-tuning. By injecting semantic guidance into the frozen decoder, it provides a lightweight mechanism for effectively alleviating nested anatomical ambiguity caused by purely geometric prompting. With only 4.8M trainable parameters, GroupMedSAM outperforms MedSAM across five benchmarks (ACDC, MSD Liver, MSD Brain Tumor, G1020, and UK Biobank) and achieves performance comparable to large text-guided segmentation models, while using less than 1.1% of their trainable parameters. The code is released at https://github.com/AnghongDu/GroupMedSAM.]]></description>
     </item>
     <item>
-      <title>[PAPER] Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation</title>
-      <link>https://arxiv.org/abs/2612.13564</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13564#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Earth observation archives hold decades of imagery, yet finding where and when a described change occurred remains an open problem. We formulate open-vocabulary change localization: given a change query in natural language, find where it happened in an archive of image sequences, when, and both. We contribute two datasets annotated from scratch: FCEarth, 1,529 satellite sequences from around the world, and FCPrague, 1,178 new aerial sequences that cover Prague over twenty years. We also introduce ChangeScan, a training-free method that works with any vision-language model (VLM): it scores every span of a sequence to find where, and every step to find when. We compare it with 18 baselines from six families, repurposed for the new task. ChangeScan is the best method overall on both datasets, answers a query in under a second, and improves as VLMs improve. However, finding a change in space and time is still an open challenge.]]></description>
+      <title>[PAPER] Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers</title>
+      <link>https://arxiv.org/abs/2611.41556</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.41556#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Open LLMs are heavily remixed, so their lineages are difficult to trace. Existing weight-based model lineage measurements are restricted to models of the same size or tokenizers or do not properly handle model symmetries. Output-based lineage measurements cannot distinguish weight descent from distillation. We introduce Spanner (D), a weights-only pseudometric that projects attention and MLP invariants onto shared tokens and compares layer spans with Yanai&apos;s GCD. Spanner compares LLMs across architectures, tokenizers, and dimensions while ignoring symmetries such as residual stream rotation that do not change the models&apos; outputs. We show that D is invariant to model symmetries, that D^2 is an effective measurement of cumulative learning rate on Pythia (R^2 = 0.98), and that D is competitive with or outperforms published baselines (0.991 AUROC on AWM, 0.889 on LLM Biometrics). We also show that D separates weight descent from behavioral convergence. We use D to audit a set of open models on the Hugging Face Hub and find several models with potentially misattributed parents. Excluding download time, D can calculate a full distance matrix between 1,000 8B models in about 17 hours for $30 on a Hugging Face l40sx1, so our method enables large-scale open model lineage tracing and auditing.]]></description>
     </item>
     <item>
-      <title>[PAPER] A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning</title>
-      <link>https://arxiv.org/abs/2612.11873</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.11873#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed to address convergence, stability, and sample efficiency. Expectation-Maximization (EM) brings a probabilistic perspective on policy optimization, viewing it as maximum-likelihood estimation in a latent-variable model, spanning continuous control and robotics, offline RL, preference-based alignment of large language models, self-training with verifiable rewards, learning in world models, diffusion and flow-matching models. In this view, optimality is introduced as observed evidence, and policy optimization is accomplished by inferring which actions are most likely conditioned on achieving future returns. We survey and unify EM-based methods for policy optimization in deep RL through a framework that we term materialize-then-project. In the canonical E-step, a non-parametric target policy is materialized by reweighting an anchor policy by exponentiated advantages, and in the M-step, a parametric policy is projected onto that target through weighted maximum-likelihood estimation. We organize the surveyed literature according to modifications that methods make to the canonical EM loop&apos;s E-step or M-step. In addition, we consolidate the practical implementation techniques, including temperature adaptation, advantage estimation and filtering, and trust-region constraints. Finally, we empirically examine a subset of these techniques and provide diagnostics, code-level optimizations, and reproducible implementations.]]></description>
+      <title>[REPO] Misakago/langcore-live2d-studio</title>
+      <link>https://github.com/Misakago/langcore-live2d-studio</link>
+      <guid isPermaLink="false">https://github.com/Misakago/langcore-live2d-studio#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill)]]></description>
+    </item>
+    <item>
+      <title>[REPO] agnogad/ohmyrust</title>
+      <link>https://github.com/agnogad/ohmyrust</link>
+      <guid isPermaLink="false">https://github.com/agnogad/ohmyrust#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.]]></description>
+    </item>
+    <item>
+      <title>[REPO] mingzi206-gh/GemBridge</title>
+      <link>https://github.com/mingzi206-gh/GemBridge</link>
+      <guid isPermaLink="false">https://github.com/mingzi206-gh/GemBridge#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.]]></description>
     </item>
     <item>
       <title>[REPO] QwinkleTee/fastsh</title>
       <link>https://github.com/QwinkleTee/fastsh</link>
-      <guid isPermaLink="false">https://github.com/QwinkleTee/fastsh#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/QwinkleTee/fastsh#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe]]></description>
-    </item>
-    <item>
-      <title>[REPO] DominikScholz/walzer</title>
-      <link>https://github.com/DominikScholz/walzer</link>
-      <guid isPermaLink="false">https://github.com/DominikScholz/walzer#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.]]></description>
     </item>
     <item>
       <title>[REPO] erkamyaman/sleepytoken</title>
       <link>https://github.com/erkamyaman/sleepytoken</link>
-      <guid isPermaLink="false">https://github.com/erkamyaman/sleepytoken#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/erkamyaman/sleepytoken#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.]]></description>
-    </item>
-    <item>
-      <title>[REPO] liebridunin1973/meshmuse</title>
-      <link>https://github.com/liebridunin1973/meshmuse</link>
-      <guid isPermaLink="false">https://github.com/liebridunin1973/meshmuse#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.]]></description>
     </item>
     <item>
       <title>[REPO] sai2fast/zword</title>
       <link>https://github.com/sai2fast/zword</link>
-      <guid isPermaLink="false">https://github.com/sai2fast/zword#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/sai2fast/zword#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.]]></description>
-    </item>
-    <item>
-      <title>[REPO] NVlabs/nanolize</title>
-      <link>https://github.com/NVlabs/nanolize</link>
-      <guid isPermaLink="false">https://github.com/NVlabs/nanolize#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD]]></description>
     </item>
     <item>
       <title>[REPO] HKUDS/Game-Anything</title>
       <link>https://github.com/HKUDS/Game-Anything</link>
-      <guid isPermaLink="false">https://github.com/HKUDS/Game-Anything#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/HKUDS/Game-Anything#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Game-Anything: Play Games. Learn Anything]]></description>
     </item>
     <item>
-      <title>[REPO] xikhar/pixelcore</title>
-      <link>https://github.com/xikhar/pixelcore</link>
-      <guid isPermaLink="false">https://github.com/xikhar/pixelcore#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 An Agent Skill for making pixel art games and animations]]></description>
+      <title>[REPO] DominikScholz/walzer</title>
+      <link>https://github.com/DominikScholz/walzer</link>
+      <guid isPermaLink="false">https://github.com/DominikScholz/walzer#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.]]></description>
     </item>
   </channel>
 </rss>
