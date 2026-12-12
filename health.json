@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T00:01:01.809Z",
+  "generated_at": "2026-12-12T00:01:06.761Z",
   "history_days": 14,
   "latest_run": {
-    "id": 64,
+    "id": 65,
     "trigger": "schedule",
     "status": "running",
-    "started_at": "2026-12-11T00:00:57Z",
+    "started_at": "2026-12-12T00:00:59Z",
     "finished_at": null,
     "items_fetched": 0,
     "items_new": 0,
@@ -15,16 +15,50 @@
   },
   "runs": [
     {
-      "id": 64,
+      "id": 65,
       "trigger": "schedule",
       "status": "running",
-      "started_at": "2026-12-11T00:00:57Z",
+      "started_at": "2026-12-12T00:00:59Z",
       "finished_at": null,
       "items_fetched": 0,
       "items_new": 0,
       "llm_requests": 0,
       "error": null,
       "sources": []
+    },
+    {
+      "id": 64,
+      "trigger": "schedule",
+      "status": "success",
+      "started_at": "2026-12-11T00:00:57Z",
+      "finished_at": "2026-12-11T00:01:02Z",
+      "items_fetched": 101,
+      "items_new": 62,
+      "llm_requests": 1,
+      "error": null,
+      "sources": [
+        {
+          "key": "github_search",
+          "fetched": 30
+        },
+        {
+          "key": "hackernews",
+          "fetched": 1
+        },
+        {
+          "key": "hf_papers",
+          "fetched": 50
+        },
+        {
+          "key": "semantic_scholar",
+          "fetched": 0
+        },
+        {
+          "key": "openalex",
+          "fetched": 20,
+          "error": "UNIQUE constraint failed: items.source_id, items.external_id"
+        }
+      ]
     },
     {
       "id": 63,
@@ -426,44 +460,37 @@
           "error": "[openalex] HTTP 504: {\"error\":\"Gateway timeout\",\"message\":\"Your query took longer than 9 seconds and was stopped before completing. This usually means a very broad search (e.g. many OR/AND/NOT terms). Please narrow the query and try again. You were not charged for this request.\",\"reason\":\"query_timeout\",\"timeout_seconds\":9}"
         }
       ]
-    },
-    {
-      "id": 51,
-      "trigger": "schedule",
-      "status": "success",
-      "started_at": "2026-11-28T00:01:00Z",
-      "finished_at": "2026-11-28T00:01:15Z",
-      "items_fetched": 88,
-      "items_new": 52,
-      "llm_requests": 1,
-      "error": null,
-      "sources": [
-        {
-          "key": "github_search",
-          "fetched": 30
-        },
-        {
-          "key": "hackernews",
-          "fetched": 8
-        },
-        {
-          "key": "hf_papers",
-          "fetched": 50
-        },
-        {
-          "key": "semantic_scholar",
-          "fetched": 0
-        },
-        {
-          "key": "openalex",
-          "fetched": 0,
-          "error": "[openalex] HTTP 504: {\"error\":\"Gateway timeout\",\"message\":\"Your query took longer than 9 seconds and was stopped before completing. This usually means a very broad search (e.g. many OR/AND/NOT terms). Please narrow the query and try again. You were not charged for this request.\",\"reason\":\"query_timeout\",\"timeout_seconds\":9}"
-        }
-      ]
     }
   ],
   "llm_usage": [
     {
+      "usage_date": "2026-12-12",
+      "provider": "ollama",
+      "model": "llama3.2",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
+      "usage_date": "2026-12-12",
+      "provider": "groq",
+      "model": "",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
+      "usage_date": "2026-12-12",
+      "provider": "gemini",
+      "model": "",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
       "usage_date": "2026-12-11",
       "provider": "ollama",
       "model": "llama3.2",
@@ -1329,33 +1356,6 @@
     },
     {
       "usage_date": "2026-11-09",
-      "provider": "ollama",
-      "model": "llama3.2",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-09",
-      "provider": "groq",
-      "model": "",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-09",
-      "provider": "gemini",
-      "model": "",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-08",
       "provider": "ollama",
       "model": "llama3.2",
       "requests": 1,
