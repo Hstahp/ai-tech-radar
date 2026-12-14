@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-13T00:01:17.368Z",
+  "generated_at": "2026-12-14T00:01:08.543Z",
   "items": [
+    {
+      "key": "85dbfcb0f4a8a0032b120f6420fff32db402294cac978a326527657269d21d8e",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "category": "news",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "tags": [],
+      "purpose": "AI is writing the equivalent of the public internet every 15 days",
+      "highlight": null,
+      "action": null,
+      "verdict": null,
+      "stars": null
+    },
+    {
+      "key": "7b9eec91640a987a6aef8c4801d55ea35eac87e1819de62778fca60d29169a38",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "category": "news",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "tags": [],
+      "purpose": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "highlight": null,
+      "action": null,
+      "verdict": null,
+      "stars": null
+    },
+    {
+      "key": "945daa633aa75383816bcb29724342c86233609ab664a59844d70175144f3170",
+      "title": "TldrTLS: TLS in Plain English",
+      "category": "news",
+      "url": "https://tldrtls.com/",
+      "tags": [],
+      "purpose": "TldrTLS: TLS in Plain English",
+      "highlight": null,
+      "action": null,
+      "verdict": null,
+      "stars": null
+    },
+    {
+      "key": "738b728fb4816d641c6ab0065e042c20950f9deda2cd885846dcd3586c17fe00",
+      "title": "OpenDNS Service Unavailable to Users in Belgium",
+      "category": "news",
+      "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
+      "tags": [],
+      "purpose": "OpenDNS Service Unavailable to Users in Belgium",
+      "highlight": null,
+      "action": null,
+      "verdict": null,
+      "stars": null
+    },
     {
       "key": "78abf4bc5cc370ba832f930be1045778c3c3db584d8ea4f4337399398e1b2c58",
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
@@ -50,84 +98,36 @@
       "stars": null
     },
     {
-      "key": "09e210714a0cd22ae6bd0c8601cf11fb1bed8c1de364515f705fe5f19fab6fa8",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "category": "news",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "tags": [],
-      "purpose": "OpenAI reportedly sees major revenue slowdown",
-      "highlight": null,
-      "action": null,
-      "verdict": null,
-      "stars": null
-    },
-    {
-      "key": "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
-      "title": "GPT-6.3 Astra",
-      "category": "news",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "tags": [],
-      "purpose": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a>",
-      "highlight": null,
-      "action": null,
-      "verdict": null,
-      "stars": null
-    },
-    {
-      "key": "aadd54951392e42a09d751d79ff67719a70527c188664cabcb8e1f4977169f25",
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "category": "news",
-      "url": "https://openface.co/",
-      "tags": [],
-      "purpose": "OpenFace – A permanent archive for open-source AI models",
-      "highlight": null,
-      "action": null,
-      "verdict": null,
-      "stars": null
-    },
-    {
-      "key": "a784a5303c5054c8a91f10243b9099191711dfc59166003676a0fdf2fcab18fc",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "category": "news",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "tags": [],
-      "purpose": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "highlight": null,
-      "action": null,
-      "verdict": null,
-      "stars": null
-    },
-    {
-      "key": "c904832e68ae21330a406178485bb5f7516201c78a09c193a2dfefdedd3ad64e",
-      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "key": "0e5d51fc8f87a4309f18235ee0aca37e3896567458dd38d2d7da62252618973a",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
       "category": "paper",
-      "url": "https://arxiv.org/abs/2612.15464",
+      "url": "https://arxiv.org/abs/2612.17172",
       "tags": [],
-      "purpose": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find that naively fine-tuning video generative models on pairs of videos with and without the requested edits leads to a failure we call the reference shortcut: the model tends to copy the reference motion and ignore the instruction. It occurs because the image and the reference video determine most of the target video, allowing the model to achieve a low training loss without following the instruction. To address this problem, we propose the instruction contrast, an additional term in the flow-matching objective that encourages the model to focus on fine-grained motion differences induced by the text instruction. Although fine-tuned only on rendered videos, EditAnimate generalizes to real people and filmed motions, as well as to cartoon and animal characters. On in-the-wild videos, it makes the requested edits while preserving the remaining reference motion better than all compared methods, including commercial systems.",
+      "purpose": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
       "highlight": null,
       "action": null,
       "verdict": null,
       "stars": null
     },
     {
-      "key": "d6e99ec2d83438087f28ee5510edd861d8e2c704e80d7724af5f3383a78c720d",
-      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "key": "5badeb7fa6dbe9498a721c8154a67eca76016801b483159b2571d92f46a2fcf9",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
       "category": "paper",
-      "url": "https://arxiv.org/abs/2611.38678",
+      "url": "https://arxiv.org/abs/2612.15230",
       "tags": [],
-      "purpose": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We challenge this belief with a simple observation: in DMD, the causal teacher never generates videos itself; it only scores student rollouts. Whereas sampling on clean context accumulates errors, scoring does not have to: such error propagation can be substantially mitigated if the teacher avoids scoring student rollouts under a clean yet drifted context. Motivated by this insight, we propose Causal Self Forcing (CSF), which lets a Diffusion-Forcing (DF) teacher score on-policy student rollouts under a heavily noised history context, where rollout errors are largely masked rather than propagated. Built on Wan2.2-5B, our few-step CSF student outperforms strictly matched distillation baselines with either bidirectional or causal teachers, and surpasses its own multi-step teacher. In minute-long generation, its advantage widens further, and it even matches or exceeds substantially larger world models.",
+      "purpose": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on ResearchRubrics and 88.3% accuracy on the full BrowseComp benchmark. These gains also generalize to unseen tasks. Harnesses evolved solely on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot gains of up to 15.9 points.",
       "highlight": null,
       "action": null,
       "verdict": null,
       "stars": null
     },
     {
-      "key": "7f97e50e596587a96b5f849b2c4707ddf85a96e5676a188415be1223934ffb87",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "key": "1388328d4bcfaf006d4338453332e1645fafc93fbbc8ca828feb9e6c438dbcc1",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
       "category": "paper",
-      "url": "https://arxiv.org/abs/2612.17181",
+      "url": "https://arxiv.org/abs/2612.17246",
       "tags": [],
-      "purpose": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+      "purpose": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
       "highlight": null,
       "action": null,
       "verdict": null,
@@ -146,52 +146,100 @@
       "stars": null
     },
     {
-      "key": "59606472f88d571802d8cf0873891a27ed67912ad8483bfefe208254341ba18e",
-      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "key": "da39e077a2e1536b27a97560240cc5d0c9291c4f286f0134aba543cdc2d96950",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
       "category": "paper",
-      "url": "https://arxiv.org/abs/2612.14777",
+      "url": "https://arxiv.org/abs/2612.07307",
       "tags": [],
-      "purpose": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete instance-level meshes and annotations. It includes short (5--15 s) and long (1--2 min) rendered videos featuring static and dynamic objects, with physically simulated object motion. We verify our design on MiniMax-H3 and Wan2.1-I2V-14B. Object Anchor achieves state-of-the-art object consistency and camera following among open-source models on PROWBench. Project page: https://genuxtech.com/research/object-anchor/",
+      "purpose": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present GoodCodeBench, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes spanning modularity, API design, duplication, complexity, testability, and readability. In offline containers without later Git history, agents edit code to address the review. Patches that compile and pass existing tests are graded by three LLM judges from distinct model families (given downstream callers and the human merged fix to check completeness while allowing alternative designs) and static complexity and duplication checks. Across 13 models (1,300 runs), 90.2% of patches compile and keep existing tests passing. Yet keeping tests green does not resolve the review: 51.5% of test-passing patches fail maintainability review due to partial migrations, thin wrappers, or silent bugs on untested paths. Only 43.8% of runs earn unanimous three-judge approval, led by Claude Fable 5.2 (72%) and GPT-6.1 Terra (71%), while open-weight Kimi-K3 hits 38% and models keeping tests green on over 95% of tasks score as low as 26%.",
       "highlight": null,
       "action": null,
       "verdict": null,
       "stars": null
     },
     {
-      "key": "1c3047b9d4e886e7e6b2d09f18100718e7852936b4c5f4a79a3a01b83cc2564e",
-      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "key": "0ce4928ba2e431056dd56e09cd4496d6542bc4357b9daec6c5f3bc1a85832bfc",
+      "title": "Real-Time VLAs with World Model Foresight",
       "category": "paper",
-      "url": "https://arxiv.org/abs/2612.17346",
+      "url": "https://arxiv.org/abs/2612.17132",
       "tags": [],
-      "purpose": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning, surpassing Nano-Banana-2 and GPT-Image-2. Scaling test-time compute further lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.",
+      "purpose": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
       "highlight": null,
       "action": null,
       "verdict": null,
       "stars": null
     },
     {
-      "key": "0bf1f9a06e8e0068d61479ec42586e61afa771be55ef5cbf42505199fbee9203",
-      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+      "key": "9623ffcefda3e3eac170b9da1adafd8c7b671d43c1381792bfffc002ef4bd20d",
+      "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
       "category": "paper",
-      "url": "https://arxiv.org/abs/2612.15910",
+      "url": "https://arxiv.org/abs/2612.13730",
       "tags": [],
-      "purpose": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local contour fragments carrying geometry and appearance attributes. We represent contour geometry through spatially sampled on-contour points, decoupling geometric learning from authored curve parameterizations. Structured latent flow models generate contour support and its associated local content, which is decoded and assembled into editable SVGs supporting open strokes, closed shapes, and compound fills. Experiments on the SVG-Stack dataset show that StruC outperforms the evaluated baselines in structural recovery and editability, while maintaining strong raster fidelity and efficient inference. Project Page: https://mingrui-zhao.github.io/StruC/",
+      "purpose": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse MoE fine-tuning. We present KTransformers-FineTune (KT-FT), a heterogeneous fine-tuning system that replaces offloading with co-compute, turning the host CPU into an active participant in MoE execution. KT-FT combines a layout-aware memory engine with skew-tolerant scheduling to eliminate repacking overheads, sustain efficient CPU execution, and avoid out-of-memory failures at long context lengths. To further improve utility under tight GPU memory budgets, KT-FT introduces LoRA Experts, which use residual VRAM to accelerate convergence and improve final model quality. Across frontier MoE models, KT-FT delivers 4.0 to 16.1 times the fine-tuning throughput of prior offloading systems and scales to 128K-token contexts without OOMs. It also enables the fine-tuning of the 671B-parameter DeepSeek model with a 2K-token context in BF16 precision using merely 10 GB of GPU VRAM alongside the host CPU. As a drop-in backend for existing fine-tuning stacks, KT-FT has already seen adoption in open-source communities, small- and medium-sized enterprises, and foundation-model teams, making privacy-preserving adaptation of trillion-parameter MoE models practical and cost-effective.",
       "highlight": null,
       "action": null,
       "verdict": null,
       "stars": null
     },
     {
-      "key": "e252b5e7f9423d8aa324d58f018ca83e651cc38e2d3040e2ec98cd447924b38b",
-      "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+      "key": "9bd1259e5c64a1250bab1eabbdf415e8334dfbec343641ab691983549f8dec25",
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
       "category": "paper",
-      "url": "https://arxiv.org/abs/2612.16424",
+      "url": "https://arxiv.org/abs/2612.14377",
       "tags": [],
-      "purpose": "Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint. This task becomes especially challenging when the recording camera moves. To address this challenge, we introduce Casual Exo2Ego, a framework that generates egocentric video from a single monocular exocentric video. Our method combines reconstructed scene geometry, human motion, and camera cues to guide a pretrained video generator. To support diverse activities and camera motion, we train the model on real and synthetic data covering recordings from both static and moving cameras. Quantitative evaluations on Ego-Exo4D and Nymeria show that our method improves visual fidelity and video quality over existing methods. Additionally, qualitative results on DAVIS demonstrate the method's effectiveness on casual, in-the-wild recordings.",
+      "purpose": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, and local views lose room context. We present MobileRUA, a generalist robot-use agent (RUA) framework coupling spatial prompts, offline language priors, and two-tier primitives. MobileRUA projects single-arm reachability masks onto the head view for stance and arm choice, builds a truncated signed distance field (TSDF) map online via simultaneous localization and mapping (SLAM), and pairs goal-level and motion-level primitives to reduce queries while preserving low-level control. Without per-task training or routing, MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).",
       "highlight": null,
       "action": null,
       "verdict": null,
       "stars": null
+    },
+    {
+      "key": "8d91c70bad42e0bfc23a865c0ff3416871857039919f444d6713890832b6a645",
+      "title": "51bodila/awesome-chatgpt-trading",
+      "category": "repo",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "tags": [],
+      "purpose": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "highlight": null,
+      "action": null,
+      "verdict": null,
+      "stars": 988
+    },
+    {
+      "key": "c218a3a3cf0e95c40e38eb854cb59c223e94de4517843acf0d67d25a51379385",
+      "title": "hejingzhouai/geminidock",
+      "category": "repo",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "tags": [],
+      "purpose": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "highlight": null,
+      "action": null,
+      "verdict": null,
+      "stars": 682
+    },
+    {
+      "key": "34122491ce50fb9725f61b8740a6d99197df8bb93e878db72c123c5fdb688c05",
+      "title": "anomalyco/baku",
+      "category": "repo",
+      "url": "https://github.com/anomalyco/baku",
+      "tags": [],
+      "purpose": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "highlight": null,
+      "action": null,
+      "verdict": null,
+      "stars": 451
+    },
+    {
+      "key": "7cc8485e223f830b662fdfa3c02f3ef06562f42f057ec709292028e840575d46",
+      "title": "lmdk321321/AI-API-Gateway-Rankings",
+      "category": "repo",
+      "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+      "tags": [],
+      "purpose": "Compare AI API gateways worldwide by pricing and overall value.",
+      "highlight": null,
+      "action": null,
+      "verdict": null,
+      "stars": 389
     },
     {
       "key": "1455d097792e4218a893e32e3ed9eee23e32a2e3da09ee718fce2c4d6c88d774",
@@ -203,19 +251,7 @@
       "highlight": null,
       "action": null,
       "verdict": null,
-      "stars": 5769
-    },
-    {
-      "key": "6a5a0a6abc2ae6a572a55bed167238d24a5f934c6d665636f51a7989c08f88cc",
-      "title": "maobao-ai/banana3-25d-parallax",
-      "category": "repo",
-      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-      "tags": [],
-      "purpose": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
-      "highlight": null,
-      "action": null,
-      "verdict": null,
-      "stars": 1011
+      "stars": 6196
     },
     {
       "key": "626e05489ba6e2aebb044a5c9459e1f2d99d503fc47e1cc745abd5c249c9823c",
@@ -227,7 +263,7 @@
       "highlight": null,
       "action": null,
       "verdict": null,
-      "stars": 2545
+      "stars": 2725
     },
     {
       "key": "a726cbb41d8dd488c4fdfa0259125f8e005a40cfe32276c4694b14d45ee2278a",
@@ -239,7 +275,7 @@
       "highlight": null,
       "action": null,
       "verdict": null,
-      "stars": 2899
+      "stars": 3089
     },
     {
       "key": "7c5ebfb95ca27fab6dcec7fb0b955145eb684fb7421c54d1842c16a2756a76ce",
@@ -251,43 +287,7 @@
       "highlight": null,
       "action": null,
       "verdict": null,
-      "stars": 1064
-    },
-    {
-      "key": "ae2b904cb84a14c9567142772f17f0b91ce43c43f72062b5d94a23921c5e4b33",
-      "title": "sai2fast/zword",
-      "category": "repo",
-      "url": "https://github.com/sai2fast/zword",
-      "tags": [],
-      "purpose": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "highlight": null,
-      "action": null,
-      "verdict": null,
-      "stars": 2667
-    },
-    {
-      "key": "9c646a42ffc039cf2387288b737205cad22cc446acad78d7afe2ae845fc6bd45",
-      "title": "Jonnyhlkw/muse-xkit",
-      "category": "repo",
-      "url": "https://github.com/Jonnyhlkw/muse-xkit",
-      "tags": [],
-      "purpose": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-      "highlight": null,
-      "action": null,
-      "verdict": null,
-      "stars": 325
-    },
-    {
-      "key": "3957617251effe5f87dffccae57e5337634a28b444a3eba87969238e70d73298",
-      "title": "AFangTeam/TriBody-Agents",
-      "category": "repo",
-      "url": "https://github.com/AFangTeam/TriBody-Agents",
-      "tags": [],
-      "purpose": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
-      "highlight": null,
-      "action": null,
-      "verdict": null,
-      "stars": 195
+      "stars": 1214
     }
   ]
 }
