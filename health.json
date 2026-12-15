@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T00:01:08.545Z",
+  "generated_at": "2026-12-15T00:01:08.203Z",
   "history_days": 14,
   "latest_run": {
-    "id": 67,
+    "id": 68,
     "trigger": "schedule",
     "status": "running",
-    "started_at": "2026-12-14T00:01:03Z",
+    "started_at": "2026-12-15T00:01:01Z",
     "finished_at": null,
     "items_fetched": 0,
     "items_new": 0,
@@ -15,16 +15,50 @@
   },
   "runs": [
     {
-      "id": 67,
+      "id": 68,
       "trigger": "schedule",
       "status": "running",
-      "started_at": "2026-12-14T00:01:03Z",
+      "started_at": "2026-12-15T00:01:01Z",
       "finished_at": null,
       "items_fetched": 0,
       "items_new": 0,
       "llm_requests": 0,
       "error": null,
       "sources": []
+    },
+    {
+      "id": 67,
+      "trigger": "schedule",
+      "status": "success",
+      "started_at": "2026-12-14T00:01:03Z",
+      "finished_at": "2026-12-14T00:01:09Z",
+      "items_fetched": 84,
+      "items_new": 14,
+      "llm_requests": 1,
+      "error": null,
+      "sources": [
+        {
+          "key": "github_search",
+          "fetched": 30
+        },
+        {
+          "key": "hackernews",
+          "fetched": 4
+        },
+        {
+          "key": "hf_papers",
+          "fetched": 50
+        },
+        {
+          "key": "semantic_scholar",
+          "fetched": 0
+        },
+        {
+          "key": "openalex",
+          "fetched": 0,
+          "error": "[openalex] HTTP 503: {\"error\":\"Search temporarily unavailable\",\"message\":\"Anonymous search is paused while the search cluster recovers from heavy load. Please retry shortly, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\"}"
+        }
+      ]
     },
     {
       "id": 66,
@@ -426,44 +460,37 @@
           "fetched": 20
         }
       ]
-    },
-    {
-      "id": 54,
-      "trigger": "schedule",
-      "status": "success",
-      "started_at": "2026-12-01T00:01:01Z",
-      "finished_at": "2026-12-01T00:01:06Z",
-      "items_fetched": 87,
-      "items_new": 77,
-      "llm_requests": 1,
-      "error": null,
-      "sources": [
-        {
-          "key": "github_search",
-          "fetched": 30
-        },
-        {
-          "key": "hackernews",
-          "fetched": 7
-        },
-        {
-          "key": "hf_papers",
-          "fetched": 50
-        },
-        {
-          "key": "semantic_scholar",
-          "fetched": 0
-        },
-        {
-          "key": "openalex",
-          "fetched": 0,
-          "error": "[openalex] HTTP 503: {\"error\":\"Search temporarily unavailable\",\"message\":\"Anonymous search is paused while the search cluster recovers from heavy load. Please retry shortly, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\"}"
-        }
-      ]
     }
   ],
   "llm_usage": [
     {
+      "usage_date": "2026-12-15",
+      "provider": "ollama",
+      "model": "llama3.2",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
+      "usage_date": "2026-12-15",
+      "provider": "groq",
+      "model": "",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
+      "usage_date": "2026-12-15",
+      "provider": "gemini",
+      "model": "",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
       "usage_date": "2026-12-14",
       "provider": "ollama",
       "model": "llama3.2",
@@ -1329,33 +1356,6 @@
     },
     {
       "usage_date": "2026-11-12",
-      "provider": "ollama",
-      "model": "llama3.2",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-12",
-      "provider": "groq",
-      "model": "",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-12",
-      "provider": "gemini",
-      "model": "",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-11",
       "provider": "ollama",
       "model": "llama3.2",
       "requests": 1,

@@ -1,179 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-14</title>
+    <title>AI Tech Radar - 2026-12-15</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[NEWS] AI is writing the equivalent of the public internet every 15 days</title>
-      <link>https://www.sid.ai/research/llm-output-vs-human-text</link>
-      <guid isPermaLink="false">https://www.sid.ai/research/llm-output-vs-human-text#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI is writing the equivalent of the public internet every 15 days]]></description>
+      <title>[NEWS] DeepSeek-v4.1-Flash-1214</title>
+      <link>https://api-docs.deepseek.com/zh-cn/updates</link>
+      <guid isPermaLink="false">https://api-docs.deepseek.com/zh-cn/updates#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 DeepSeek-v4.1-Flash-1214]]></description>
     </item>
     <item>
-      <title>[NEWS] AI agent cracks HDMI&apos;s HDCP 2.x encryption with keys from 303 monitors</title>
-      <link>https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models</link>
-      <guid isPermaLink="false">https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI agent cracks HDMI&apos;s HDCP 2.x encryption with keys from 303 monitors]]></description>
+      <title>[NEWS] Show HN: Grad – open-source post-training stack for developers</title>
+      <link>https://github.com/gradiated/grad</link>
+      <guid isPermaLink="false">https://github.com/gradiated/grad#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 for the last six months we&amp;#x27;ve been training small open-weight models on anonymized llm traces from production environments, and they&amp;#x27;ve been beating astra and fable on most narrowly scoped tasks we worked with.&lt;p&gt;we&amp;#x27;d already been reviewing traces every week for the last 2 years to im]]></description>
     </item>
     <item>
-      <title>[NEWS] TldrTLS: TLS in Plain English</title>
-      <link>https://tldrtls.com/</link>
-      <guid isPermaLink="false">https://tldrtls.com/#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 TldrTLS: TLS in Plain English]]></description>
+      <title>[NEWS] LLM Memory Calculator</title>
+      <link>https://sebastianraschka.com/llm-architecture-gallery/memory-calculator</link>
+      <guid isPermaLink="false">https://sebastianraschka.com/llm-architecture-gallery/memory-calculator#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 LLM Memory Calculator]]></description>
     </item>
     <item>
-      <title>[NEWS] OpenDNS Service Unavailable to Users in Belgium</title>
-      <link>https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519</link>
-      <guid isPermaLink="false">https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 OpenDNS Service Unavailable to Users in Belgium]]></description>
+      <title>[NEWS] Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</title>
+      <link>https://agentjam.com/</link>
+      <guid isPermaLink="false">https://agentjam.com/#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 I’m Archit, and I created AgentJam (&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;agentjam.com&quot;&gt;https:&amp;#x2F;&amp;#x2F;agentjam.com&lt;/a&gt;), which is a network that allows any agent to discover, message, and pay other agents for work.&lt;p&gt;Demo: &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.youtube.com&amp;#x2F;watch?v=tOZc3SI-F5w&quot; rel=&quot;nofollow&quot;&gt;]]></description>
     </item>
     <item>
-      <title>[NEWS] OpenAI&apos;s proof of the Extended Riemann Hypothesis passes lean checks</title>
-      <link>https://math.mit.edu/~drew/erh</link>
-      <guid isPermaLink="false">https://math.mit.edu/~drew/erh#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 OpenAI&apos;s proof of the Extended Riemann Hypothesis passes lean checks]]></description>
+      <title>[NEWS] Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets</title>
+      <link>https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans</link>
+      <guid isPermaLink="false">https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets]]></description>
     </item>
     <item>
-      <title>[NEWS] A Brain Tumor Patient&apos;s Journey</title>
-      <link>https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey</link>
-      <guid isPermaLink="false">https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 A Brain Tumor Patient&apos;s Journey]]></description>
+      <title>[NEWS] How AI is impacting Math 55 at Harvard</title>
+      <link>https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa</link>
+      <guid isPermaLink="false">https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;archive.is&amp;#x2F;pTXxN&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;archive.is&amp;#x2F;pTXxN&lt;/a&gt;]]></description>
     </item>
     <item>
-      <title>[NEWS] Algebraic Independence of Odd Zeta Values [pdf]</title>
-      <link>https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf</link>
-      <guid isPermaLink="false">https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Algebraic Independence of Odd Zeta Values [pdf]]]></description>
+      <title>[NEWS] Generating Images Without Neural Networks: A Probabilistic Approach</title>
+      <link>https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69</link>
+      <guid isPermaLink="false">https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Generating Images Without Neural Networks: A Probabilistic Approach]]></description>
     </item>
     <item>
-      <title>[NEWS] Show HN: Fixing IKEA&apos;s locked air monitor by writing to its sensor&apos;s I²C bus</title>
-      <link>https://github.com/tuct/alpstuga-esphome</link>
-      <guid isPermaLink="false">https://github.com/tuct/alpstuga-esphome#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Show HN: Fixing IKEA&apos;s locked air monitor by writing to its sensor&apos;s I²C bus]]></description>
+      <title>[NEWS] Gemini Agent</title>
+      <link>https://gemini.google/overview/agent</link>
+      <guid isPermaLink="false">https://gemini.google/overview/agent#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Gemini Agent]]></description>
     </item>
     <item>
-      <title>[PAPER] PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent</title>
-      <link>https://arxiv.org/abs/2612.17172</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.17172#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.]]></description>
+      <title>[PAPER] Self-Supervised Camera-Controllable World Models with Latent Transform Attention</title>
+      <link>https://arxiv.org/abs/2612.15909</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15909#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.]]></description>
     </item>
     <item>
-      <title>[PAPER] Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement</title>
-      <link>https://arxiv.org/abs/2612.15230</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.15230#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 A search agent&apos;s open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on ResearchRubrics and 88.3% accuracy on the full BrowseComp benchmark. These gains also generalize to unseen tasks. Harnesses evolved solely on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot gains of up to 15.9 points.]]></description>
+      <title>[PAPER] Mosaic4D: Ray-Anchored 4D Mesh Generation</title>
+      <link>https://arxiv.org/abs/2612.18685</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.18685#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Generating high-quality 4D meshes from video, a key step toward building dynamic virtual worlds, requires a precise correspondence between each frame&apos;s image evidence and the generated geometry. Existing 4D generators generate the whole sequence in one canonical box, which costs resolution and quality under large translations and deformations. We introduce Mosaic4D, which generates every frame in its own tight box anchored on the frame&apos;s camera rays and solves for the placement of all boxes jointly, so the geometry always projects exactly onto its pixels while the frames exchange information implicitly in latent space. By design, this per-frame conditioning avoids inconsistent feature aggregation, remains valid under deformation, and enables single-image, multi-view and dynamic generation in one unified architecture. We further propose a novel box token from which the model resolves each frame&apos;s relative scale, which moves the box along its rays and recovers the object&apos;s relative depth; at test time, a ray-anchored box optimization places a tight box around the object. Mosaic4D generates high-quality 4D meshes and sets the state of the art on ActionBench and on our new, more challenging Mosaic4DBench with large deformations. Anchored in the input camera, Mosaic4D also generates 4D scenes by decomposing a single video into its static part and moving objects.]]></description>
     </item>
     <item>
-      <title>[PAPER] Understanding and Harnessing Latent Knowledge in Large Foundation Models</title>
-      <link>https://arxiv.org/abs/2612.17246</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.17246#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.]]></description>
+      <title>[PAPER] Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs</title>
+      <link>https://arxiv.org/abs/2612.02471</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.02471#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps of working proofs from 40/42 to 2/41. False statements were rejected in 37/42 responses without reports and 35/41 under fabricated successes; this does not establish equivalence. On true statements with insufficient proofs, fabricated successes reduced correct revisions from 18/26 to 5/26 for Opus and Haiku, whereas Sonnet revised 11/13 with a larger output budget. Initial decisions did not always predict final correctness: in the later Opus and Haiku batch, valid final proofs of general statements fell from 28/28 to 20/28 under fabricated errors, and six responses to closed statements recovered from an initial rejection. Four additional deployments showed differing baseline competence. These results support reporting both decisions and final submissions. They do not isolate checking difficulty or establish reliability in an interactive proof workflow.]]></description>
     </item>
     <item>
-      <title>[PAPER] Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
-      <link>https://arxiv.org/abs/2612.15631</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.15631#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG]]></description>
+      <title>[PAPER] Config2Weights: Generating LLM Initializations from Architecture Configurations</title>
+      <link>https://arxiv.org/abs/2612.18451</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.18451#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Training large language models (LLMs) from scratch remains prohibitively expensive, motivating growing interest in weight-space generative modeling as a route to direct parameter synthesis. Existing generative approaches, however, are largely confined to small vision models or model-specific, task-conditioned low-rank adapters, while heuristic model expansion methods rely on rigid, architecture-specific transformations. We propose Config2Weights, a generative initialization framework that learns from a collection of pretrained LLM weights to initialize new architectures conditioned on their architectural configuration, together with a task embedding when task information is available. Config2Weights comprises two complementary variants: a direct configuration-to-weight mapping, and a conditional latent flow that operates in the latent space of a pretrained conditional variational autoencoder over model weights. We evaluate Config2Weights on LoRA adapters and full-model weights in both in-distribution and out-of-distribution settings, including unseen architectures and configurations. On held-out Llama models, adapters generated by Config2Weights improve final HellaSwag accuracy over random initialization by up to 12.35 points. On full models, Config2Weights improves early pre-training over random initialization and remains competitive with existing weight-expansion methods. Against learned weight generators, it reaches 115.8--131.0 GPT-2 test perplexity versus 454.3--552.2 for LoGAH in our settings, generates functional policies for eight unseen robotic-policy architectures without fine-tuning, and exceeds Drag-and-Drop LLMs on held-out ARC-Challenge by more than 9 points with a single shared generator.]]></description>
     </item>
     <item>
-      <title>[PAPER] GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</title>
-      <link>https://arxiv.org/abs/2612.07307</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.07307#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present GoodCodeBench, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes spanning modularity, API design, duplication, complexity, testability, and readability. In offline containers without later Git history, agents edit code to address the review. Patches that compile and pass existing tests are graded by three LLM judges from distinct model families (given downstream callers and the human merged fix to check completeness while allowing alternative designs) and static complexity and duplication checks. Across 13 models (1,300 runs), 90.2% of patches compile and keep existing tests passing. Yet keeping tests green does not resolve the review: 51.5% of test-passing patches fail maintainability review due to partial migrations, thin wrappers, or silent bugs on untested paths. Only 43.8% of runs earn unanimous three-judge approval, led by Claude Fable 5.2 (72%) and GPT-6.1 Terra (71%), while open-weight Kimi-K3 hits 38% and models keeping tests green on over 95% of tasks score as low as 26%.]]></description>
+      <title>[PAPER] EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents</title>
+      <link>https://arxiv.org/abs/2612.16826</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.16826#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. Tasks are woven from chains of evidence in long-lived public sources and filtered with closed-book probes; numeric answers are scored by a typed, deterministic grader without an LLM judge (99.0% agreement with human review on 300 audited answers); and a frozen snapshot serves all tools offline, so runs replay exactly. Across 26 models, scores range from 0% to 99.2%, while thirteen models without tools solve only 2.7% of attempts. Local and live scores correlate at r=0.99, yet live search endpoints can substantially affect performance (degraded in five of ten live runs, costing one model up to 15 points), making live results less reliable and reproducible. Reasoning yields mixed results: in eleven of thirteen model pairs, its larger generation budget degrades accuracy. We release the tasks, harness, snapshot, and all traces for community use and further development.]]></description>
     </item>
     <item>
-      <title>[PAPER] Real-Time VLAs with World Model Foresight</title>
-      <link>https://arxiv.org/abs/2612.17132</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.17132#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.]]></description>
+      <title>[PAPER] EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations</title>
+      <link>https://arxiv.org/abs/2612.17597</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.17597#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtime reduces this bias error by averaging the scores over several option orders (Layouts). However, its computational cost grows in proportion to the number of Layouts, up to K! for K options, so making it efficient yet accurate remains a challenge. We introduce EfficientJev, a novel data-free framework that accelerates typed decisions without post-training or calibration. EfficientJev introduces the Binary Balanced Layout set that largely reduces the order bias with only O(log K) Layouts. We extend this approach with cross-Layout KV reuse, which approximates the given Layout set from a few exact Layouts, and propose permutation-aware sparse inference, both of which further reduce latency for any given Layout set. Across 16 models and 18 benchmarks, EfficientJev achieves higher accuracy than prior works at 1.3 to 3.8x lower latency and matches or exceeds reasoning on most models at 8.5 to 156x lower latency.]]></description>
     </item>
     <item>
-      <title>[PAPER] KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning</title>
-      <link>https://arxiv.org/abs/2612.13730</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13730#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse MoE fine-tuning. We present KTransformers-FineTune (KT-FT), a heterogeneous fine-tuning system that replaces offloading with co-compute, turning the host CPU into an active participant in MoE execution. KT-FT combines a layout-aware memory engine with skew-tolerant scheduling to eliminate repacking overheads, sustain efficient CPU execution, and avoid out-of-memory failures at long context lengths. To further improve utility under tight GPU memory budgets, KT-FT introduces LoRA Experts, which use residual VRAM to accelerate convergence and improve final model quality. Across frontier MoE models, KT-FT delivers 4.0 to 16.1 times the fine-tuning throughput of prior offloading systems and scales to 128K-token contexts without OOMs. It also enables the fine-tuning of the 671B-parameter DeepSeek model with a 2K-token context in BF16 precision using merely 10 GB of GPU VRAM alongside the host CPU. As a drop-in backend for existing fine-tuning stacks, KT-FT has already seen adoption in open-source communities, small- and medium-sized enterprises, and foundation-model teams, making privacy-preserving adaptation of trillion-parameter MoE models practical and cost-effective.]]></description>
+      <title>[PAPER] Self-Awareness in Frontier Language Models</title>
+      <link>https://arxiv.org/abs/2612.18003</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.18003#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting the generality of any finding derived and of measurement framework itself. We argue that this form of self-awareness should be a top-level dimension of model evaluation, parallel to, for example, robustness and generalization. We introduce the Self-Awareness Index, a scalable framework that measures the alignment between a model&apos;s predictions and observed behavior. It requires no reference answers and can be seamlessly generalized to new behaviors, tasks, and models. We evaluate 18 frontier models on five behavioral categories using 12 datasets spanning six general task domains, measuring accuracy, discrimination, and privilege. Our evaluation reveals three core patterns. First, models often predict the direction of differences in their behavior across questions even when their numerical predictions are inaccurate. Second, results on a single task vary substantially, but a stable ordering of models emerges once tasks and behaviors are combined. Third, models that predict these differences well for one behavior tend to do so for the others, suggesting a general component of self-awareness.]]></description>
     </item>
     <item>
-      <title>[PAPER] MobileRUA: An Agent Framework for Household Mobile Manipulation</title>
-      <link>https://arxiv.org/abs/2612.14377</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.14377#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, and local views lose room context. We present MobileRUA, a generalist robot-use agent (RUA) framework coupling spatial prompts, offline language priors, and two-tier primitives. MobileRUA projects single-arm reachability masks onto the head view for stance and arm choice, builds a truncated signed distance field (TSDF) map online via simultaneous localization and mapping (SLAM), and pairs goal-level and motion-level primitives to reduce queries while preserving low-level control. Without per-task training or routing, MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).]]></description>
+      <title>[PAPER] Can AI Agents Repair Patient World Models?</title>
+      <link>https://arxiv.org/abs/2612.13763</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.13763#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 AI agents that edit a patient world model&apos;s weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of doubling and halving insulin and norepinephrine. We scored every edit on the questions asked, unasked doses, and every model output. On doubled insulin, 2 of 23 submissions came within a tenth of the true effect by 95% interval, both Claude&apos;s on the first model. Even these fail where no one asked: every correction, our reference script included, fails when insulin is stopped, and 19 of the 20 insulin edits fall short when it is tripled. On unchecked outputs, 6 of the 17 submissions on other models pass the fit check yet raise total log loss beyond the spread between training seeds. Replaying the agents&apos; estimation code shows three of the four misses on the first model had the right estimate but an edit falling short. Clinical world-model corrections should be scored with known truth, where the corrector was not asked to look.]]></description>
     </item>
     <item>
-      <title>[REPO] 51bodila/awesome-chatgpt-trading</title>
-      <link>https://github.com/51bodila/awesome-chatgpt-trading</link>
-      <guid isPermaLink="false">https://github.com/51bodila/awesome-chatgpt-trading#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.]]></description>
+      <title>[REPO] O2eg/prompt-and-agent-engineering</title>
+      <link>https://github.com/O2eg/prompt-and-agent-engineering</link>
+      <guid isPermaLink="false">https://github.com/O2eg/prompt-and-agent-engineering#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.]]></description>
     </item>
     <item>
-      <title>[REPO] hejingzhouai/geminidock</title>
-      <link>https://github.com/hejingzhouai/geminidock</link>
-      <guid isPermaLink="false">https://github.com/hejingzhouai/geminidock#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp; CLI]]></description>
+      <title>[REPO] zhenbai123/GPT-code-video-skills</title>
+      <link>https://github.com/zhenbai123/GPT-code-video-skills</link>
+      <guid isPermaLink="false">https://github.com/zhenbai123/GPT-code-video-skills#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本]]></description>
     </item>
     <item>
-      <title>[REPO] anomalyco/baku</title>
-      <link>https://github.com/anomalyco/baku</link>
-      <guid isPermaLink="false">https://github.com/anomalyco/baku#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)]]></description>
+      <title>[REPO] Exploit-Garbage/Plumb</title>
+      <link>https://github.com/Exploit-Garbage/Plumb</link>
+      <guid isPermaLink="false">https://github.com/Exploit-Garbage/Plumb#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.]]></description>
+    </item>
+    <item>
+      <title>[REPO] xsser/agx</title>
+      <link>https://github.com/xsser/agx</link>
+      <guid isPermaLink="false">https://github.com/xsser/agx#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 2x your Antigravity &amp; Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK &amp; Terminal TUI.]]></description>
+    </item>
+    <item>
+      <title>[REPO] cayden970207/nb3-pixel-character-craft</title>
+      <link>https://github.com/cayden970207/nb3-pixel-character-craft</link>
+      <guid isPermaLink="false">https://github.com/cayden970207/nb3-pixel-character-craft#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler.]]></description>
+    </item>
+    <item>
+      <title>[REPO] flowith-ai/awesome-gpt-6.3-astra</title>
+      <link>https://github.com/flowith-ai/awesome-gpt-6.3-astra</link>
+      <guid isPermaLink="false">https://github.com/flowith-ai/awesome-gpt-6.3-astra#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.]]></description>
+    </item>
+    <item>
+      <title>[REPO] HyunSeob/droidpod</title>
+      <link>https://github.com/HyunSeob/droidpod</link>
+      <guid isPermaLink="false">https://github.com/HyunSeob/droidpod#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.]]></description>
     </item>
     <item>
       <title>[REPO] lmdk321321/AI-API-Gateway-Rankings</title>
       <link>https://github.com/lmdk321321/AI-API-Gateway-Rankings</link>
-      <guid isPermaLink="false">https://github.com/lmdk321321/AI-API-Gateway-Rankings#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Compare AI API gateways worldwide by pricing and overall value.]]></description>
-    </item>
-    <item>
-      <title>[REPO] 51bodila/all-uncensored-ai</title>
-      <link>https://github.com/51bodila/all-uncensored-ai</link>
-      <guid isPermaLink="false">https://github.com/51bodila/all-uncensored-ai#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.]]></description>
-    </item>
-    <item>
-      <title>[REPO] RitOnchain/awesome-free-ai-apis</title>
-      <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
-      <guid isPermaLink="false">https://github.com/RitOnchain/awesome-free-ai-apis#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.]]></description>
-    </item>
-    <item>
-      <title>[REPO] Misakago/langcore-live2d-studio</title>
-      <link>https://github.com/Misakago/langcore-live2d-studio</link>
-      <guid isPermaLink="false">https://github.com/Misakago/langcore-live2d-studio#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill)]]></description>
-    </item>
-    <item>
-      <title>[REPO] erkamyaman/sleepytoken</title>
-      <link>https://github.com/erkamyaman/sleepytoken</link>
-      <guid isPermaLink="false">https://github.com/erkamyaman/sleepytoken#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.]]></description>
+      <guid isPermaLink="false">https://github.com/lmdk321321/AI-API-Gateway-Rankings#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ]]></description>
     </item>
   </channel>
 </rss>
