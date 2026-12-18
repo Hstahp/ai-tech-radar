@@ -1,151 +1,151 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-17</title>
+    <title>AI Tech Radar - 2026-12-18</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>[REPO] Misakago/langcore-live2d-studio</title>
-      <link>https://github.com/Misakago/langcore-live2d-studio</link>
-      <guid isPermaLink="false">https://github.com/Misakago/langcore-live2d-studio#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill)]]></description>
-    </item>
-    <item>
-      <title>[REPO] erkamyaman/sleepytoken</title>
-      <link>https://github.com/erkamyaman/sleepytoken</link>
-      <guid isPermaLink="false">https://github.com/erkamyaman/sleepytoken#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.]]></description>
-    </item>
     <item>
       <title>[REPO] cayden970207/nb3-pixel-character-craft</title>
       <link>https://github.com/cayden970207/nb3-pixel-character-craft</link>
-      <guid isPermaLink="false">https://github.com/cayden970207/nb3-pixel-character-craft#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/cayden970207/nb3-pixel-character-craft#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler.]]></description>
     </item>
     <item>
       <title>[REPO] zhenbai123/GPT-code-video-skills</title>
       <link>https://github.com/zhenbai123/GPT-code-video-skills</link>
-      <guid isPermaLink="false">https://github.com/zhenbai123/GPT-code-video-skills#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/zhenbai123/GPT-code-video-skills#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本]]></description>
     </item>
     <item>
       <title>[REPO] Exploit-Garbage/Plumb</title>
       <link>https://github.com/Exploit-Garbage/Plumb</link>
-      <guid isPermaLink="false">https://github.com/Exploit-Garbage/Plumb#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Exploit-Garbage/Plumb#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.]]></description>
     </item>
     <item>
       <title>[REPO] 51bodila/all-uncensored-ai</title>
       <link>https://github.com/51bodila/all-uncensored-ai</link>
-      <guid isPermaLink="false">https://github.com/51bodila/all-uncensored-ai#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/51bodila/all-uncensored-ai#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.]]></description>
     </item>
     <item>
       <title>[REPO] RitOnchain/awesome-free-ai-apis</title>
       <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
-      <guid isPermaLink="false">https://github.com/RitOnchain/awesome-free-ai-apis#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/RitOnchain/awesome-free-ai-apis#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.]]></description>
     </item>
     <item>
       <title>[REPO] lmdk321321/AI-API-Gateway-Rankings</title>
       <link>https://github.com/lmdk321321/AI-API-Gateway-Rankings</link>
-      <guid isPermaLink="false">https://github.com/lmdk321321/AI-API-Gateway-Rankings#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/lmdk321321/AI-API-Gateway-Rankings#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ]]></description>
     </item>
     <item>
-      <title>[REPO] sai2fast/zword</title>
-      <link>https://github.com/sai2fast/zword</link>
-      <guid isPermaLink="false">https://github.com/sai2fast/zword#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.]]></description>
+      <title>[REPO] Misakago/langcore-live2d-studio</title>
+      <link>https://github.com/Misakago/langcore-live2d-studio</link>
+      <guid isPermaLink="false">https://github.com/Misakago/langcore-live2d-studio#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill)]]></description>
+    </item>
+    <item>
+      <title>[REPO] erkamyaman/sleepytoken</title>
+      <link>https://github.com/erkamyaman/sleepytoken</link>
+      <guid isPermaLink="false">https://github.com/erkamyaman/sleepytoken#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.]]></description>
+    </item>
+    <item>
+      <title>[REPO] walidboulanouar/freefall</title>
+      <link>https://github.com/walidboulanouar/freefall</link>
+      <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
     </item>
     <item>
       <title>[REPO] flowith-ai/awesome-gpt-6.3-astra</title>
       <link>https://github.com/flowith-ai/awesome-gpt-6.3-astra</link>
-      <guid isPermaLink="false">https://github.com/flowith-ai/awesome-gpt-6.3-astra#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/flowith-ai/awesome-gpt-6.3-astra#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.]]></description>
     </item>
     <item>
       <title>[REPO] xsser/agx</title>
       <link>https://github.com/xsser/agx</link>
-      <guid isPermaLink="false">https://github.com/xsser/agx#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/xsser/agx#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 2x your Antigravity &amp; Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK &amp; Terminal TUI.]]></description>
     </item>
     <item>
       <title>[REPO] maobao-ai/banana3-25d-parallax</title>
       <link>https://github.com/maobao-ai/banana3-25d-parallax</link>
-      <guid isPermaLink="false">https://github.com/maobao-ai/banana3-25d-parallax#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/maobao-ai/banana3-25d-parallax#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)]]></description>
     </item>
     <item>
-      <title>[REPO] QwinkleTee/fastsh</title>
-      <link>https://github.com/QwinkleTee/fastsh</link>
-      <guid isPermaLink="false">https://github.com/QwinkleTee/fastsh#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe]]></description>
+      <title>[REPO] crispens/fanqiecli</title>
+      <link>https://github.com/crispens/fanqiecli</link>
+      <guid isPermaLink="false">https://github.com/crispens/fanqiecli#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 🍅 番茄小说下载器 &amp; 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader]]></description>
+    </item>
+    <item>
+      <title>[REPO] sai2fast/zword</title>
+      <link>https://github.com/sai2fast/zword</link>
+      <guid isPermaLink="false">https://github.com/sai2fast/zword#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.]]></description>
     </item>
     <item>
       <title>[PAPER] HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds</title>
       <link>https://arxiv.org/abs/2612.22396</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.22396#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.22396#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis&apos;s Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.]]></description>
     </item>
     <item>
       <title>[PAPER] Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation</title>
       <link>https://arxiv.org/abs/2611.38678</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.38678#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.38678#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher&apos;s own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We challenge this belief with a simple observation: in DMD, the causal teacher never generates videos itself; it only scores student rollouts. Whereas sampling on clean context accumulates errors, scoring does not have to: such error propagation can be substantially mitigated if the teacher avoids scoring student rollouts under a clean yet drifted context. Motivated by this insight, we propose Causal Self Forcing (CSF), which lets a Diffusion-Forcing (DF) teacher score on-policy student rollouts under a heavily noised history context, where rollout errors are largely masked rather than propagated. Built on Wan2.2-5B, our few-step CSF student outperforms strictly matched distillation baselines with either bidirectional or causal teachers, and surpasses its own multi-step teacher. In minute-long generation, its advantage widens further, and it even matches or exceeds substantially larger world models.]]></description>
     </item>
     <item>
       <title>[PAPER] Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
       <link>https://arxiv.org/abs/2612.15631</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.15631#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15631#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG]]></description>
+    </item>
+    <item>
+      <title>[NEWS] I don&apos;t want your goddamn Claude output</title>
+      <link>https://news.ycombinator.com/item?id=50927814</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927814#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude ]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Gemini Live 1 and Gemini Live Duplex 1</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Gemini Live 1 and Gemini Live Duplex 1]]></description>
     </item>
     <item>
       <title>[NEWS] OpenAI&apos;s proof of the Extended Riemann Hypothesis passes lean checks</title>
       <link>https://math.mit.edu/~drew/erh</link>
-      <guid isPermaLink="false">https://math.mit.edu/~drew/erh#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://math.mit.edu/~drew/erh#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 OpenAI&apos;s proof of the Extended Riemann Hypothesis passes lean checks]]></description>
-    </item>
-    <item>
-      <title>[NEWS] A Brain Tumor Patient&apos;s Journey</title>
-      <link>https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey</link>
-      <guid isPermaLink="false">https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 A Brain Tumor Patient&apos;s Journey]]></description>
-    </item>
-    <item>
-      <title>[NEWS] Algebraic Independence of Odd Zeta Values [pdf]</title>
-      <link>https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf</link>
-      <guid isPermaLink="false">https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Algebraic Independence of Odd Zeta Values [pdf]]]></description>
-    </item>
-    <item>
-      <title>[NEWS] Show HN: Fixing IKEA&apos;s locked air monitor by writing to its sensor&apos;s I²C bus</title>
-      <link>https://github.com/tuct/alpstuga-esphome</link>
-      <guid isPermaLink="false">https://github.com/tuct/alpstuga-esphome#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Show HN: Fixing IKEA&apos;s locked air monitor by writing to its sensor&apos;s I²C bus]]></description>
     </item>
   </channel>
 </rss>
