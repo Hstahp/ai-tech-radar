@@ -1,180 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-18</title>
+    <title>AI Tech Radar - 2026-12-19</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[NEWS] GPT‑Live‑1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-live-1-2#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 GPT‑Live‑1.2 with full-duplex video]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Lies, Damned Lies, and AI Benchmarks</title>
+      <link>https://hamel.dev/blog/posts/benchmarks</link>
+      <guid isPermaLink="false">https://hamel.dev/blog/posts/benchmarks#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Lies, Damned Lies, and AI Benchmarks]]></description>
+    </item>
+    <item>
+      <title>[NEWS] M 7.1 – East of Hokkaido, Japan</title>
+      <link>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive</link>
+      <guid isPermaLink="false">https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 M 7.1 – East of Hokkaido, Japan]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Ask HN: What is the point of LICENCE in the AI age?</title>
+      <link>https://news.ycombinator.com/item?id=50954030</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50954030#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 If everyone is using AI, and it&amp;#x27;s assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.&lt;p&gt;From a society and legal standpoint, why should anyone respect any licence any more?]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Gemini Helium</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Gemini Helium]]></description>
+    </item>
     <item>
       <title>[NEWS] Pangram Bounty Claimed</title>
       <link>https://www.pangram.com/blog/false-positive-bounty-update-2026</link>
-      <guid isPermaLink="false">https://www.pangram.com/blog/false-positive-bounty-update-2026#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://www.pangram.com/blog/false-positive-bounty-update-2026#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Pangram Bounty Claimed]]></description>
     </item>
     <item>
       <title>[NEWS] 1Password autofill leaked name, email and partial card numbers</title>
       <link>https://www.terra.security/blog/1leak-1password-autofill-leak</link>
-      <guid isPermaLink="false">https://www.terra.security/blog/1leak-1password-autofill-leak#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://www.terra.security/blog/1leak-1password-autofill-leak#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 1Password autofill leaked name, email and partial card numbers]]></description>
     </item>
     <item>
       <title>[NEWS] Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows</title>
       <link>https://lukstei.com/dsh-plugins</link>
-      <guid isPermaLink="false">https://lukstei.com/dsh-plugins#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://lukstei.com/dsh-plugins#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows]]></description>
     </item>
     <item>
-      <title>[NEWS] Ask HN: Google disabled my company&apos;s billing mail out of the blue</title>
-      <link>https://news.ycombinator.com/item?id=50936177</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50936177#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Hey,&lt;p&gt;Long time lurker here.&lt;p&gt;I simply don&amp;#x27;t know where to ask for advice.
-My company&amp;#x27;s billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can&amp;#x27;t login because of the broken SMS loop so I can&amp;#x27;t appeal. Called google one from my recov]]></description>
+      <title>[PAPER] Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning</title>
+      <link>https://arxiv.org/abs/2612.22924</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.22924#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-training. Perspective renders become empty when the camera leaves the input field of view, but 360° renders tend to keep the reconstructed points in view and thus continue to guide Surround. As the renders are sparse and lack appearance detail, Surround also takes the input images as context. We further distill Surround into a few-step autoregressive generator that streams long 360° video at up to 6.8 frames per second. Surround outperforms perspective NVS methods as well as a perspective version of itself, and produces temporally consistent videos, which we attribute to generating the whole scene at once. It also surpasses existing 360° generative methods in video quality and camera control, and its videos yield better 3D Gaussian Splatting reconstructions than those of perspective methods.]]></description>
     </item>
     <item>
-      <title>[NEWS] Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier</title>
-      <link>https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier</link>
-      <guid isPermaLink="false">https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier]]></description>
+      <title>[PAPER] BSM Atlas: Forces and Matter Beyond the Standard Model</title>
+      <link>https://arxiv.org/abs/2612.27739</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.27739#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory&apos;s gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that scientific attention is highly concentrated, with the ten most studied theories collectively appearing in two thirds of the 31,307 linked papers. A keyword search of the linked papers&apos; titles and abstracts associates 53.5% of theories with at most one problem and 90.0% with at most one mechanism. The common entry format makes the atlas easy to extend with further calculations; as examples, we derive perturbative anomaly equations and count renormalizable operators. Individual theories beyond the Standard Model (BSM) usually play a secondary role in particle physics, in part because we can write down far more of them than we have time to study in detail. With AI, it may become possible to systematically work out what each one predicts and compare whole families of theories with experiment. The prospect that AI could make charting the space of theories at scale both feasible and important motivates our atlas. We outline how the atlas could support AI-assisted BSM phenomenology, reinforcement learning in BSM theory space, simulation-based inference of forces and matter, and a benchmark for AI models.]]></description>
     </item>
     <item>
-      <title>[NEWS] Claude Conjectures</title>
-      <link>https://www.anthropic.com/conjectures</link>
-      <guid isPermaLink="false">https://www.anthropic.com/conjectures#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Claude Conjectures]]></description>
+      <title>[PAPER] Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis</title>
+      <link>https://arxiv.org/abs/2612.28290</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.28290#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge question difficulty. We propose two synthesis loops for different training stages. A high-throughput loop screens drafts in batches, while a verification-guided loop checks each clue against its source. We use easier questions from the first loop for a cold start with SFT, then use asynchronous RL on harder questions. During RL, our outcome-gated reward credits only correct answers, based on how fully the final report covers graph-derived claims and how well context compression preserves those supported by evidence gathered so far. On our internal evaluation set, the first RL round raises accuracy from 46.8% after SFT to 69.6%. After the updated policy guides further synthesis, a second RL round brings it to 73.1%. Cirrus-Search-35B achieves 95.5% on fixed-corpus BrowseComp-Plus. With live search, it scores 85.6% on BrowseComp, 55.4% on text-only HLE with tools, and 88.0% on DeepSearchQA, placing it among the leading search agents with at most 35B parameters. Its multi-agent configuration, Cirrus-Search-35B-M, raises these scores to 89.1%, 59.4%, and 90.9%, respectively, rivaling many frontier models.]]></description>
     </item>
     <item>
-      <title>[NEWS] I don&apos;t want your goddamn Claude output</title>
-      <link>https://news.ycombinator.com/item?id=50927814</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927814#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude ]]></description>
+      <title>[PAPER] Benchmarking Embodied Fluid Intelligence</title>
+      <link>https://arxiv.org/abs/2612.29393</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29393#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment&apos;s objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment&apos;s mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.]]></description>
     </item>
     <item>
-      <title>[NEWS] Gemini Live 1 and Gemini Live Duplex 1</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Gemini Live 1 and Gemini Live Duplex 1]]></description>
+      <title>[PAPER] FEAL: The First Exam for Agentic Laboratories</title>
+      <link>https://arxiv.org/abs/2612.25628</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.25628#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL&apos;s virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate. Across all 90 experiments, 50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. We release FEAL with 90 experiments and will work with more laboratories to extend the benchmark to the instruments they use and the failures they encounter.]]></description>
     </item>
     <item>
-      <title>[PAPER] Estimating LLM Serving Latency Near and Beyond the Training Data</title>
-      <link>https://arxiv.org/abs/2612.25078</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25078#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment&apos;s configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) with a roofline bound computed from public specifications and with learned corrections to it. We hold out GPUs, GPU families, models, and attention designs from 3,286 runs of the public InferenceX benchmark. We then test the methods blind on five batches of our own measurements on eleven GPUs, released as ServeRoofline-Bench. Near the training data, the learned methods have median TPOT errors of 11.7 to 12.4%, against 68.5% for the bound. On our runs, corrections trained on InferenceX alone overestimate latency on about nine runs in ten. Most InferenceX runs serve large models on four or eight GPUs and stay far below the bound, while most of ours use one or two GPUs and come close to it. Adding 530 of our runs to the InferenceX training data reduces the correction&apos;s median error from 63.0% to 11.5% on three GPUs absent from all training data, with models that are in our training runs. Scored on held-out InferenceX runs, the same addition significantly lowers the error at three of the six hold-out levels and raises it by 2.7 points at one. With one short run on the target GPU, rescaling the bound gives a median error below 7% in every blind test on NVIDIA GPUs, and 21.7 to 23.3% on AMD MI350X. On our NVIDIA runs, a correction trained on similar runs has a lower median error than the bound alone in every blind test where it was scored. We also release ServeRoofline, a tool that estimates TPOT before a deployment is measured, with or without one run on the target GPU.]]></description>
+      <title>[PAPER] DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies</title>
+      <link>https://arxiv.org/abs/2612.29367</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29367#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle&apos;s recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.]]></description>
     </item>
     <item>
-      <title>[PAPER] RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams</title>
-      <link>https://arxiv.org/abs/2612.25282</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25282#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation infrastructure. A more natural choice is to leverage feedback that is generated through everyday user and system interactions and can reflect the evolving needs and conditions of the deployment environment. Yet these readily available signals are often noisy, e.g., incomplete, inconsistent, or incorrect. Although many RSI methods have demonstrated gains by repeatedly optimizing agents against reliable feedback on fixed task sets, applying the same process to noisy feedback can reward a modification for reproducing an error in the feedback that motivated it, even when it does not help on subsequent tasks. To tackle the challenge of continual improvement from noisy feedback, we introduce RoVeRSI in this work, a ROlling-VErified workflow for Recursive Self-Improvement. RoVeRSI proposes changes from incoming feedback and evaluates their effects on subsequent tasks that did not inform their generation or selection. Evidence accumulated across these tasks guides merging, while continued verification of merged changes supports their retention, revision, or removal. Both learning and verification use the same noisy feedback stream, without requiring a separate source of clean supervision. Experiments on an internal industrial dataset and a public continual-learning benchmark show that \roversi can evolve incrementally as new batches of noisy feedback arrive, achieving higher held-out performance than the evaluated RSI baselines while preserving most of its clean-feedback gains.]]></description>
+      <title>[PAPER] A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models</title>
+      <link>https://arxiv.org/abs/2612.28528</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.28528#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert&apos;s action is almost entirely determined by the state. We propose A^2-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert&apos;s commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions during training, keeping the representation sensitive to them. Across seven Meta-World tasks, A^2-JEPA raises success on goals beyond expert trajectories from 23.9% to 71.9%, and its excitation strategy generalizes to other planners and world models.]]></description>
     </item>
     <item>
-      <title>[PAPER] Magnitude-preserving Discriminators Enable Efficient GANs</title>
-      <link>https://arxiv.org/abs/2612.25388</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25388#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even as training remains stable. We identify severe growth of discriminator activation magnitudes as a hidden pathology accompanying this plateau. Our analysis shows that adversarial training permits the discriminator to increase empirical real-fake separation by amplifying already-discriminative responses, without necessarily improving the underlying representation. Motivated by this observation, we redesign R3GAN&apos;s network components to preserve activation magnitudes statistically. Across a roadmap of configurations, we perform diagnostic ablations showing that the gains depend primarily on the discriminator redesign. We train all generators and discriminators from scratch, without pretrained discriminator features. The resulting R3GAN2 models reach FIDs of 2.12 with 17M parameters, 1.60 with 61M, and 1.52 with 131M on class-conditional ImageNet-256. At 1 NFE, this is substantially more efficient than competing diffusion and autoregressive methods, and than prior GAN baselines too (e.g., 10x fewer parameters than StyleGAN-XL for similar FID). We also train directly in pixel space, achieving FIDs of 1.65 on CIFAR-10 and 2.19 on FFHQ 256x256, where our generator achieves comparable FID to StyleGAN-XL with fewer than half as many parameters. In sum, identifying and removing this discriminator magnitude pathology yields a new SOTA in FID/parameter efficiency for GANs. Code: https://github.com/brownvc/R3GAN2]]></description>
+      <title>[PAPER] DECIDE Benchmark: Decision Evaluation in Calls</title>
+      <link>https://arxiv.org/abs/2612.28106</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.28106#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.]]></description>
     </item>
     <item>
-      <title>[PAPER] Memory Enables Continual Improvement of Biomedical AI Agents</title>
-      <link>https://arxiv.org/abs/2612.24873</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.24873#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was correct. Here we introduce Distilled Memory Evolution (DiME), an external memory with which fixed language-model agents continually improve from scientific experience, without model retraining or correct-answer labels. DiME scores each attempt with a language model that never sees the answer and distils well-supported experience into human-readable principles that describe analysis strategies and checks rather than answers. On BioMysteryBench&apos;s open-ended bioinformatics problems on real data, DiME raises Claude Opus 5.5 to 85.6%, above the best leaderboard entry, Claude Fable 5.2 (83.7%), and lifts DeepSeek V4.1 Flash from 67.8% to 76.7%. Gains hold on six further benchmarks, and memory transfers between agents. In Crohn&apos;s disease, principles learned on practice tasks change how the same agent analyses a published study&apos;s unseen data, and blinded experts prefer its interpretations to those made without DiME. Most drug targets it nominates keep their direction of change in an independent cohort of over 3,000 patients. Because the memory is readable and checkable, DiME could help agents accumulate methodology in biomedical and other sciences where confirmation comes late.]]></description>
+      <title>[REPO] SirilLM/siri-llm</title>
+      <link>https://github.com/SirilLM/siri-llm</link>
+      <guid isPermaLink="false">https://github.com/SirilLM/siri-llm#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型]]></description>
     </item>
     <item>
-      <title>[PAPER] Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles</title>
-      <link>https://arxiv.org/abs/2612.15943</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.15943#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear what latent steps should contain, and agents often ignore them. In puzzles and games, however, the correct reasoning is available during training: the game engine knows the true state, and an exact solver knows the optimal plan. We introduce PLAR, which distills this privileged reasoner into the latent reasoning of a visual agent. Each group of latents is trained to decode the board after one more planned move, forming a multi-step lookahead. A latent bottleneck, an attention mask that lets the action attend only to the latents, forces the agent to act through it. For puzzles that show the full board only on the first screen, such as a maze whose map is visible at the start but afterwards only around the agent, a few latents are carried across moves as a memory, and reinforcement learning refines the agent on its own play. On harder puzzles unseen in training, PLAR with Qwen3-VL-4B reaches 60% success with only 10 latents per move, versus 49% for action-only fine-tuning and 32% for a text world model writing 486 tokens per move, and outperforms latent reasoning without step targets (e.g., Coconut) and latents that predict future screen features, across five models from three families. With the same number of latents, the gain comes from looking ahead: latents that only encode the current board help little, and success grows with more lookahead steps at test time. On memory puzzles, the memory raises success from 34% to 72% over the same training without it, and reinforcement learning lifts the harder puzzles from 60% to 67%.]]></description>
+      <title>[REPO] nexu-io/opentv</title>
+      <link>https://github.com/nexu-io/opentv</link>
+      <guid isPermaLink="false">https://github.com/nexu-io/opentv#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok.]]></description>
     </item>
     <item>
-      <title>[PAPER] Apriel Agent Preview: Efficient Post-Training for Enterprise Agents</title>
-      <link>https://arxiv.org/abs/2612.25636</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25636#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model&apos;s broader capabilities. Our approach focuses on choosing the right tasks and maximizing their supervision signal. We use AutoSynthData, an agentic task generation pipeline that creates verifiable problems targeting specific capability gaps, prioritizing tasks with controlled difficulty to maximize the learnable signals. Using tasks with different difficulties, we stage training so that harder and more specialized tasks build on a shared foundation. Distillation and merging then combine specialist improvements into one model. Apriel Agent outperforms Gemma on single- and cross-application workflows, policy-governed customer service, knowledge-grounded technical support, and spreadsheet analysis. Across workflow automation, enterprise operations, and customer service benchmarks, it surpasses both a peer-sized and a much larger Western open-weight model while retaining Gemma&apos;s broader capabilities on control evaluations. We release the model weights under the MIT license alongside an interactive playground for testing Apriel Agent on enterprise applications.]]></description>
+      <title>[REPO] xzx34/PaperDraw</title>
+      <link>https://github.com/xzx34/PaperDraw</link>
+      <guid isPermaLink="false">https://github.com/xzx34/PaperDraw#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex]]></description>
     </item>
     <item>
-      <title>[PAPER] Fast Weight External Memory</title>
-      <link>https://arxiv.org/abs/2612.27029</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27029#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained language models with an external neural memory via fast weight programming. Experiments on long-context benchmarks show that our fast weight memory allows fixed-window language models to recall evicted information across long horizons without test-time gradients, enabling efficient, constant-memory inference. We openly release our code and weights at https://github.com/sdkyuanpanda/FWEM]]></description>
+      <title>[REPO] kesnsandi/Uncensored-AI-Image-Video-Generator</title>
+      <link>https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator</link>
+      <guid isPermaLink="false">https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Uncensored AI image &amp; video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn]]></description>
     </item>
     <item>
-      <title>[PAPER] Online Context Distillation: Learning from a Single Forward Pass</title>
-      <link>https://arxiv.org/abs/2612.26372</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.26372#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an online fashion. Initially we keep a document in-context, then as queries arrive we mask those (document) tokens in the attention computation and use the block-wise residual as the target for ridge regression. By using a fused kernel we are able to simultaneously perform inference with the document in-context but doing direct adapter updates, thus keeping the VRAM and compute to a minimum during the training phase. Thus, we learn the adapter using predominantly a single forward pass (something that would be performed anyway as part of normal inference serving), eliminating the need for a separate training infrastructure. Across 3 classification tasks using Mistral-7B, our method reaches 81.6% accuracy with 10% document-free passes, compared with 81.9% with the document in-context. During training, our fused kernel cost ~4% more compute than the pure inference pass on vLLM. But already after ~50 requests, the model is close to convergence and the document can be removed from in-context and purely be served as an adapter. After which point our method is 26.6%-46.9% cheaper than a statically KV-cached document, and 75.5%-90% cheaper under more realistic production cache-hit scenarios. This means that the training is breaking even already at 3 requests after the switch. Additionally, our LoRA adapter uses about 80 MiB VRAM, as compared to about 1 GiB KV-cache for a 8K token document. That&apos;s VRAM that can potentially be used for more KV-cache or larger models.]]></description>
+      <title>[REPO] voyager-so/physika</title>
+      <link>https://github.com/voyager-so/physika</link>
+      <guid isPermaLink="false">https://github.com/voyager-so/physika#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake]]></description>
+    </item>
+    <item>
+      <title>[REPO] challmy/Sharkode</title>
+      <link>https://github.com/challmy/Sharkode</link>
+      <guid isPermaLink="false">https://github.com/challmy/Sharkode#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.]]></description>
+    </item>
+    <item>
+      <title>[REPO] jasersandi/AI-Girlfriend-Photo-Video-Generator</title>
+      <link>https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator</link>
+      <guid isPermaLink="false">https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 AI girlfriend photo &amp; video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn]]></description>
     </item>
     <item>
       <title>[REPO] lymvista/DeskDive</title>
       <link>https://github.com/lymvista/DeskDive</link>
-      <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.]]></description>
-    </item>
-    <item>
-      <title>[REPO] TiElixir/blender-anything</title>
-      <link>https://github.com/TiElixir/blender-anything</link>
-      <guid isPermaLink="false">https://github.com/TiElixir/blender-anything#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.]]></description>
-    </item>
-    <item>
-      <title>[REPO] ZSeven-W/craft-flow</title>
-      <link>https://github.com/ZSeven-W/craft-flow</link>
-      <guid isPermaLink="false">https://github.com/ZSeven-W/craft-flow#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.]]></description>
-    </item>
-    <item>
-      <title>[REPO] huizhi-ai/AI-IAM</title>
-      <link>https://github.com/huizhi-ai/AI-IAM</link>
-      <guid isPermaLink="false">https://github.com/huizhi-ai/AI-IAM#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Enterprise Identity, RBAC &amp; Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX &amp; MCP Gateway)]]></description>
-    </item>
-    <item>
-      <title>[REPO] IA-pour-adultes/ai-best-video-tool</title>
-      <link>https://github.com/IA-pour-adultes/ai-best-video-tool</link>
-      <guid isPermaLink="false">https://github.com/IA-pour-adultes/ai-best-video-tool#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git]]></description>
-    </item>
-    <item>
-      <title>[REPO] EschatiaLabs/localdive</title>
-      <link>https://github.com/EschatiaLabs/localdive</link>
-      <guid isPermaLink="false">https://github.com/EschatiaLabs/localdive#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker.]]></description>
-    </item>
-    <item>
-      <title>[REPO] walidboulanouar/freefall</title>
-      <link>https://github.com/walidboulanouar/freefall</link>
-      <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
-    </item>
-    <item>
-      <title>[REPO] crispens/fanqiecli</title>
-      <link>https://github.com/crispens/fanqiecli</link>
-      <guid isPermaLink="false">https://github.com/crispens/fanqiecli#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 🍅 番茄小说下载器 &amp; 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader]]></description>
     </item>
   </channel>
 </rss>
