@@ -1,178 +1,178 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-19</title>
+    <title>AI Tech Radar - 2026-12-20</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[NEWS] GPT‑Live‑1.2 with full-duplex video</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-live-1-2#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 GPT‑Live‑1.2 with full-duplex video]]></description>
+      <title>[NEWS] Don&apos;t Pay Claude API Rates</title>
+      <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
+      <guid isPermaLink="false">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Don&apos;t Pay Claude API Rates]]></description>
     </item>
     <item>
-      <title>[NEWS] Lies, Damned Lies, and AI Benchmarks</title>
-      <link>https://hamel.dev/blog/posts/benchmarks</link>
-      <guid isPermaLink="false">https://hamel.dev/blog/posts/benchmarks#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Lies, Damned Lies, and AI Benchmarks]]></description>
+      <title>[NEWS] City Wikis could make the internet kinda fun again</title>
+      <link>https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again</link>
+      <guid isPermaLink="false">https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 City Wikis could make the internet kinda fun again]]></description>
     </item>
     <item>
-      <title>[NEWS] M 7.1 – East of Hokkaido, Japan</title>
-      <link>https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive</link>
-      <guid isPermaLink="false">https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 M 7.1 – East of Hokkaido, Japan]]></description>
+      <title>[NEWS] Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel</title>
+      <link>https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html</link>
+      <guid isPermaLink="false">https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel]]></description>
     </item>
     <item>
-      <title>[NEWS] Ask HN: What is the point of LICENCE in the AI age?</title>
-      <link>https://news.ycombinator.com/item?id=50954030</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50954030#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 If everyone is using AI, and it&amp;#x27;s assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.&lt;p&gt;From a society and legal standpoint, why should anyone respect any licence any more?]]></description>
+      <title>[NEWS] MIT + NO CLAUDE License (MITNC-1.0)</title>
+      <link>https://github.com/the-shop/mitnc</link>
+      <guid isPermaLink="false">https://github.com/the-shop/mitnc#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 MIT + NO CLAUDE License (MITNC-1.0)]]></description>
     </item>
     <item>
-      <title>[NEWS] Gemini Helium</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Gemini Helium]]></description>
+      <title>[NEWS] SSHush – a policy-aware SSH agent</title>
+      <link>https://sshu.sh/</link>
+      <guid isPermaLink="false">https://sshu.sh/#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 SSHush – a policy-aware SSH agent]]></description>
     </item>
     <item>
-      <title>[NEWS] Pangram Bounty Claimed</title>
-      <link>https://www.pangram.com/blog/false-positive-bounty-update-2026</link>
-      <guid isPermaLink="false">https://www.pangram.com/blog/false-positive-bounty-update-2026#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Pangram Bounty Claimed]]></description>
+      <title>[NEWS] Signal Desktop Retains Contact Info After You Delete a Chat</title>
+      <link>https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat</link>
+      <guid isPermaLink="false">https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Signal Desktop Retains Contact Info After You Delete a Chat]]></description>
     </item>
     <item>
-      <title>[NEWS] 1Password autofill leaked name, email and partial card numbers</title>
-      <link>https://www.terra.security/blog/1leak-1password-autofill-leak</link>
-      <guid isPermaLink="false">https://www.terra.security/blog/1leak-1password-autofill-leak#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 1Password autofill leaked name, email and partial card numbers]]></description>
+      <title>[NEWS] Wix refunded my com domain transfer, locked my account, and now claims ownership</title>
+      <link>https://news.ycombinator.com/item?id=50962809</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50962809#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r]]></description>
     </item>
     <item>
-      <title>[NEWS] Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows</title>
-      <link>https://lukstei.com/dsh-plugins</link>
-      <guid isPermaLink="false">https://lukstei.com/dsh-plugins#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows]]></description>
-    </item>
-    <item>
-      <title>[PAPER] Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning</title>
-      <link>https://arxiv.org/abs/2612.22924</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.22924#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-training. Perspective renders become empty when the camera leaves the input field of view, but 360° renders tend to keep the reconstructed points in view and thus continue to guide Surround. As the renders are sparse and lack appearance detail, Surround also takes the input images as context. We further distill Surround into a few-step autoregressive generator that streams long 360° video at up to 6.8 frames per second. Surround outperforms perspective NVS methods as well as a perspective version of itself, and produces temporally consistent videos, which we attribute to generating the whole scene at once. It also surpasses existing 360° generative methods in video quality and camera control, and its videos yield better 3D Gaussian Splatting reconstructions than those of perspective methods.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] BSM Atlas: Forces and Matter Beyond the Standard Model</title>
-      <link>https://arxiv.org/abs/2612.27739</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27739#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory&apos;s gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that scientific attention is highly concentrated, with the ten most studied theories collectively appearing in two thirds of the 31,307 linked papers. A keyword search of the linked papers&apos; titles and abstracts associates 53.5% of theories with at most one problem and 90.0% with at most one mechanism. The common entry format makes the atlas easy to extend with further calculations; as examples, we derive perturbative anomaly equations and count renormalizable operators. Individual theories beyond the Standard Model (BSM) usually play a secondary role in particle physics, in part because we can write down far more of them than we have time to study in detail. With AI, it may become possible to systematically work out what each one predicts and compare whole families of theories with experiment. The prospect that AI could make charting the space of theories at scale both feasible and important motivates our atlas. We outline how the atlas could support AI-assisted BSM phenomenology, reinforcement learning in BSM theory space, simulation-based inference of forces and matter, and a benchmark for AI models.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis</title>
-      <link>https://arxiv.org/abs/2612.28290</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.28290#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge question difficulty. We propose two synthesis loops for different training stages. A high-throughput loop screens drafts in batches, while a verification-guided loop checks each clue against its source. We use easier questions from the first loop for a cold start with SFT, then use asynchronous RL on harder questions. During RL, our outcome-gated reward credits only correct answers, based on how fully the final report covers graph-derived claims and how well context compression preserves those supported by evidence gathered so far. On our internal evaluation set, the first RL round raises accuracy from 46.8% after SFT to 69.6%. After the updated policy guides further synthesis, a second RL round brings it to 73.1%. Cirrus-Search-35B achieves 95.5% on fixed-corpus BrowseComp-Plus. With live search, it scores 85.6% on BrowseComp, 55.4% on text-only HLE with tools, and 88.0% on DeepSearchQA, placing it among the leading search agents with at most 35B parameters. Its multi-agent configuration, Cirrus-Search-35B-M, raises these scores to 89.1%, 59.4%, and 90.9%, respectively, rivaling many frontier models.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] Benchmarking Embodied Fluid Intelligence</title>
-      <link>https://arxiv.org/abs/2612.29393</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29393#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment&apos;s objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment&apos;s mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.]]></description>
+      <title>[NEWS] Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
+      <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
+      <guid isPermaLink="false">https://www.manifold.security/blog/chicane-open-source-web-decoy#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks]]></description>
     </item>
     <item>
       <title>[PAPER] FEAL: The First Exam for Agentic Laboratories</title>
       <link>https://arxiv.org/abs/2612.25628</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25628#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.25628#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL&apos;s virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate. Across all 90 experiments, 50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. We release FEAL with 90 experiments and will work with more laboratories to extend the benchmark to the instruments they use and the failures they encounter.]]></description>
     </item>
     <item>
-      <title>[PAPER] DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies</title>
-      <link>https://arxiv.org/abs/2612.29367</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29367#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle&apos;s recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.]]></description>
+      <title>[PAPER] ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</title>
+      <link>https://arxiv.org/abs/2612.28817</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.28817#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.]]></description>
     </item>
     <item>
-      <title>[PAPER] A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models</title>
-      <link>https://arxiv.org/abs/2612.28528</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.28528#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert&apos;s action is almost entirely determined by the state. We propose A^2-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert&apos;s commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions during training, keeping the representation sensitive to them. Across seven Meta-World tasks, A^2-JEPA raises success on goals beyond expert trajectories from 23.9% to 71.9%, and its excitation strategy generalizes to other planners and world models.]]></description>
+      <title>[PAPER] AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?</title>
+      <link>https://arxiv.org/abs/2612.29408</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29408#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.]]></description>
     </item>
     <item>
-      <title>[PAPER] DECIDE Benchmark: Decision Evaluation in Calls</title>
-      <link>https://arxiv.org/abs/2612.28106</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.28106#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.]]></description>
+      <title>[PAPER] ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices</title>
+      <link>https://arxiv.org/abs/2612.29160</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29160#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1times and 16times larger than prior local systems, respectively. It achieves up to 15times faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3times. These results show that large-scale personal AI can run locally while users retain control of their data.]]></description>
+    </item>
+    <item>
+      <title>[PAPER] PEAR-Go: Learning to Use Robots Efficiently</title>
+      <link>https://arxiv.org/abs/2612.29072</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29072#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.]]></description>
+    </item>
+    <item>
+      <title>[PAPER] Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction</title>
+      <link>https://arxiv.org/abs/2612.29005</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29005#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier LLMs on held-out dialogues, our study reveals consistent patterns. Unguided agents agree far more with peers than with humans, missing most human shifts. Exposing all multimodal signals without guidance fails to lift attribution over video alone, while motion cues alone still keep most video timing recall. Under controlled evolution, an editor co-evolves concise guidelines and Python tools lifting both discovery and attribution. Frozen harnesses evolved on a single base model transfer zero-shot across held-out families, lifting third-person shifts and hidden private self-reports alike. Evolved workflows unify detector use and visual batching, while broad shift discovery and tight-budget salience ranking remain unresolved open challenges.]]></description>
+    </item>
+    <item>
+      <title>[PAPER] What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models</title>
+      <link>https://arxiv.org/abs/2612.29446</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29446#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver&apos;s most frequent answer serves as a self-defined &quot;golden label&quot;. This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B&apos;s average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80), and consistently improves Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60). Evidence-grounded targets drive most of the gain, outperforming majority-vote targets by 2.43 points, while a learned Proposer adds a consistent 1.30-point gain over a frozen one.]]></description>
+    </item>
+    <item>
+      <title>[PAPER] StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching</title>
+      <link>https://arxiv.org/abs/2612.29130</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29130#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge. This enables us to branch a right view from the left view&apos;s ongoing sampling trajectory through depth-guided latent warping, leaving most sampling steps available to synthesize newly visible regions. To maintain agreement as both views develop, we introduce a donor chain: periodic refreshes align shared surfaces with the evolving left view while preserving the right branch&apos;s own predictions in disoccluded regions. This mechanism supports concurrent sampling without modifying the generator&apos;s weights or architecture. The same approach converts existing videos to stereo through inversion, with direct control over stereo separation in both tasks. Experiments on Wan 2.1 and LTX-2.3 demonstrate the method&apos;s applicability across video backbones. On Wan 2.1, StereoGraft achieves the best stereo-quality and right-view image-quality scores among the evaluated methods at all four tested disparity settings in both tasks. Compared with the closest training-free baseline, it reduces multi-view inconsistency by 18-22% in real-video conversion, and generates stereo videos from text in less than half the time.]]></description>
+    </item>
+    <item>
+      <title>[REPO] stefaniaeth2/uncensored-ai-photo-video-generator</title>
+      <link>https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator</link>
+      <guid isPermaLink="false">https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com]]></description>
+    </item>
+    <item>
+      <title>[REPO] web-casa/divemakeup</title>
+      <link>https://github.com/web-casa/divemakeup</link>
+      <guid isPermaLink="false">https://github.com/web-casa/divemakeup#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp; MCP.]]></description>
+    </item>
+    <item>
+      <title>[REPO] xuliang2024/lowb</title>
+      <link>https://github.com/xuliang2024/lowb</link>
+      <guid isPermaLink="false">https://github.com/xuliang2024/lowb#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription &amp; API relay price comparison tracker.]]></description>
+    </item>
+    <item>
+      <title>[REPO] DanielOu1208/stardive</title>
+      <link>https://github.com/DanielOu1208/stardive</link>
+      <guid isPermaLink="false">https://github.com/DanielOu1208/stardive#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Voice-driven agent that operates an iPhone in real time, running on the phone.]]></description>
+    </item>
+    <item>
+      <title>[REPO] rustyardorg/rustyard</title>
+      <link>https://github.com/rustyardorg/rustyard</link>
+      <guid isPermaLink="false">https://github.com/rustyardorg/rustyard#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.]]></description>
     </item>
     <item>
       <title>[REPO] SirilLM/siri-llm</title>
       <link>https://github.com/SirilLM/siri-llm</link>
-      <guid isPermaLink="false">https://github.com/SirilLM/siri-llm#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/SirilLM/siri-llm#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型]]></description>
     </item>
     <item>
       <title>[REPO] nexu-io/opentv</title>
       <link>https://github.com/nexu-io/opentv</link>
-      <guid isPermaLink="false">https://github.com/nexu-io/opentv#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/nexu-io/opentv#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok.]]></description>
-    </item>
-    <item>
-      <title>[REPO] xzx34/PaperDraw</title>
-      <link>https://github.com/xzx34/PaperDraw</link>
-      <guid isPermaLink="false">https://github.com/xzx34/PaperDraw#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex]]></description>
-    </item>
-    <item>
-      <title>[REPO] kesnsandi/Uncensored-AI-Image-Video-Generator</title>
-      <link>https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator</link>
-      <guid isPermaLink="false">https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Uncensored AI image &amp; video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn]]></description>
-    </item>
-    <item>
-      <title>[REPO] voyager-so/physika</title>
-      <link>https://github.com/voyager-so/physika</link>
-      <guid isPermaLink="false">https://github.com/voyager-so/physika#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake]]></description>
-    </item>
-    <item>
-      <title>[REPO] challmy/Sharkode</title>
-      <link>https://github.com/challmy/Sharkode</link>
-      <guid isPermaLink="false">https://github.com/challmy/Sharkode#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.]]></description>
-    </item>
-    <item>
-      <title>[REPO] jasersandi/AI-Girlfriend-Photo-Video-Generator</title>
-      <link>https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator</link>
-      <guid isPermaLink="false">https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI girlfriend photo &amp; video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn]]></description>
     </item>
     <item>
       <title>[REPO] lymvista/DeskDive</title>
       <link>https://github.com/lymvista/DeskDive</link>
-      <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.]]></description>
     </item>
   </channel>
