@@ -1,179 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-20</title>
+    <title>AI Tech Radar - 2026-12-21</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[NEWS] I got a live feed of everyone&apos;s Gemini chat titles</title>
+      <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
+      <guid isPermaLink="false">https://paul.koeck.dev/writeups/gemini-chat-titles#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 I got a live feed of everyone&apos;s Gemini chat titles]]></description>
+    </item>
+    <item>
+      <title>[NEWS] The free-energy principle: a unified brain theory? (2010) [pdf]</title>
+      <link>https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf</link>
+      <guid isPermaLink="false">https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The free-energy principle: a unified brain theory? (2010) [pdf]]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Eating blueberries increases blood flow to brain regions linked to cognition</title>
+      <link>https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</link>
+      <guid isPermaLink="false">https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Eating blueberries increases blood flow to brain regions linked to cognition]]></description>
+    </item>
+    <item>
+      <title>[NEWS] The reconstructed Simula 1986 standard is now available</title>
+      <link>https://news.ycombinator.com/item?id=50929628</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50929628#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 This year I gained access to the minutes of the Simula Standards Group. I&amp;#x27;m doing a study on the evolution of the language.&lt;p&gt;As a side effect and to my surprise, the document assumed to be the 1986 standard so far turned out to actually be an incomplete draft. The 1986 SSG minutes not only con]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Tektronix TDS3000(B) Rotary Encoder Repair</title>
+      <link>https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html</link>
+      <guid isPermaLink="false">https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Tektronix TDS3000(B) Rotary Encoder Repair]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Linux in the Land of LLMs [video]</title>
+      <link>https://www.youtube.com/watch?v=YGoV73qx12c</link>
+      <guid isPermaLink="false">https://www.youtube.com/watch?v=YGoV73qx12c#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Linux in the Land of LLMs [video]]]></description>
+    </item>
     <item>
       <title>[NEWS] Don&apos;t Pay Claude API Rates</title>
       <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
-      <guid isPermaLink="false">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Don&apos;t Pay Claude API Rates]]></description>
     </item>
     <item>
       <title>[NEWS] City Wikis could make the internet kinda fun again</title>
       <link>https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again</link>
-      <guid isPermaLink="false">https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 City Wikis could make the internet kinda fun again]]></description>
     </item>
     <item>
-      <title>[NEWS] Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel</title>
-      <link>https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html</link>
-      <guid isPermaLink="false">https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel]]></description>
+      <title>[PAPER] AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</title>
+      <link>https://arxiv.org/abs/2612.23279</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.23279#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.]]></description>
     </item>
     <item>
-      <title>[NEWS] MIT + NO CLAUDE License (MITNC-1.0)</title>
-      <link>https://github.com/the-shop/mitnc</link>
-      <guid isPermaLink="false">https://github.com/the-shop/mitnc#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 MIT + NO CLAUDE License (MITNC-1.0)]]></description>
+      <title>[PAPER] ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models</title>
+      <link>https://arxiv.org/abs/2612.21677</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.21677#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to extend pretrained VLMs to embodied decision-making with action prediction heads by training on robot data. However, generalization remains a key challenge for VLAs, particularly under out-of-domain distribution shifts. Existing methods mainly exploit the inherited visual-language understanding ability of VLMs for object- or semantic-level generalization, but often struggle with action-related generalization, such as variations in robot initial states and camera views. We attribute this limitation to the representation gap between VLM pretraining and VLA requirements: VLMs learn object- and semantic-centric representations, while VLA tasks require action-aware representations that capture discriminative action-related information. To bridge this gap, we propose ActAlign, a method for learning action-aware representations without additional annotations. First, ActAlign leverages action embeddings as dense supervision to explicitly align VLM representations with action-aware structures through a decoder-based reconstruction objective. Second, it shares the action decoder between the alignment module and the diffusion action head, combining representation alignment and action generation within a unified action-aware latent space for better generation. Extensive experiments on simulation and real-robot benchmarks show that ActAlign improves VLA performance and generalization.]]></description>
     </item>
     <item>
-      <title>[NEWS] SSHush – a policy-aware SSH agent</title>
-      <link>https://sshu.sh/</link>
-      <guid isPermaLink="false">https://sshu.sh/#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 SSHush – a policy-aware SSH agent]]></description>
+      <title>[PAPER] Recurva: Explicit Recursive Self-Improvement via Nested Loops</title>
+      <link>https://arxiv.org/abs/2612.29132</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29132#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we instantiate Harness^2, a two-layer harness-improvement algorithm, on Recurva: it raises the reproduction rate on CyberGym from 28.47% to 42.87%, yet yields no significant gain on Harvey LAB, where objective online feedback is absent and baseline headroom is scarce. A/B testing a held-out retention rule reveals that the filtering threshold falls within measurement noise and inner-loop updates overfit visible feedback without generalizing to held-out tasks, illustrating how Recurva turns RSI from an implicit aspiration into an explicit, diagnosable experiment. Recurva will be open-sourced to support systematic and transparent RSI research.]]></description>
     </item>
     <item>
-      <title>[NEWS] Signal Desktop Retains Contact Info After You Delete a Chat</title>
-      <link>https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat</link>
-      <guid isPermaLink="false">https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Signal Desktop Retains Contact Info After You Delete a Chat]]></description>
+      <title>[PAPER] Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety</title>
+      <link>https://arxiv.org/abs/2612.23707</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.23707#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model&apos;s prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning (RL) on multi-turn games. In our default variant, PARRY-Shared, the attacker is a low-rank adapter on the defender&apos;s current weights, allowing it to co-evolve with the defender, with the guarantee that attacker gradients never alter the defender&apos;s weights. A turn-level guard reward with a discounted reward-to-go penalizes the early concessions that enable a later jailbreak, and a trajectory-level LLM judge penalizes over-refusal. Against X-Teaming, an adaptive multi-turn attack framework whose conversations are more than twice as long as our training games, PARRY-Shared reduces attack success rates by 31 to 47 percentage points across Qwen3-8B, Qwen3.5-9B, and Qwen3.8-27B while preserving general capability and the benign answer rate. It substantially outperforms single-turn adversarial RL and multi-turn supervised fine-tuning baselines, establishing a new state of the art in multi-turn safety as measured by X-Teaming. These results show that online self-play can train robustness to adaptive multi-turn attacks without pre-collected attack conversations or a more capable attacker model.]]></description>
     </item>
     <item>
-      <title>[NEWS] Wix refunded my com domain transfer, locked my account, and now claims ownership</title>
-      <link>https://news.ycombinator.com/item?id=50962809</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50962809#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r]]></description>
+      <title>[PAPER] OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation</title>
+      <link>https://arxiv.org/abs/2612.29445</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29445#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting &quot;smoke rising from an incense stick and honey dripping from a spoon&quot; may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoPhysBench, and Physics-IQ, covering both single and multiple physical events, show that OctoPhys substantially improves physical plausibility over the base model and outperforms existing approaches. We also release OctoPhysBench, a benchmark for evaluating the physical plausibility of generated videos depicting multiple concurrent physical events.]]></description>
     </item>
     <item>
-      <title>[NEWS] Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
-      <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
-      <guid isPermaLink="false">https://www.manifold.security/blog/chicane-open-source-web-decoy#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks]]></description>
+      <title>[PAPER] Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation</title>
+      <link>https://arxiv.org/abs/2612.29327</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29327#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. We also present WellLog-LLM, a domain-specialized model family built on three open backbones: K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B. Each backbone is post-trained with DPO and GRPO, then refined through inference-time Group Relative Context Optimization (GRCO). On the full benchmark, GPT-5.6 Luna (high) leads with an Overall score of 71.4. WellLog-LLM-27B reaches 66.9, on par with one of the strongest open-weight models, the 763B DeepSeek V4.1 Flash, with 28x fewer parameters, and WellLog-LLM-7B comes within one point of it with 109x fewer. Both surpass the 1T-parameter Kimi-K2.6 and are on par with or better than the closed-source Gemini 2.5 Pro, and WellLog-LLM-3.7B is on par with Kimi-K2.6. Post-training raises the Overall score of every backbone by 9 to 11 points. Project page: https://welllogbench.com/ Petrophys: https://welllogbench.com/petrophys/ Hugging Face: https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench]]></description>
     </item>
     <item>
-      <title>[PAPER] FEAL: The First Exam for Agentic Laboratories</title>
-      <link>https://arxiv.org/abs/2612.25628</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25628#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL&apos;s virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate. Across all 90 experiments, 50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. We release FEAL with 90 experiments and will work with more laboratories to extend the benchmark to the instruments they use and the failures they encounter.]]></description>
+      <title>[PAPER] Ageval: Composable and Durable Framework for Evaluating Long-Running Agents</title>
+      <link>https://arxiv.org/abs/2612.28044</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.28044#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often couple interaction control flow to a specific harness or execution backend and retain only task-level outcomes, lacking synchronized persistence of interaction history and environment state. We propose ageval, a composable and durable framework for evaluating long-running agents. For the coupling between control flow and execution backends, ageval separates task logic, harnesses, execution environments, and model configurations via programmable task scripts and declarative plugin slots, validates component contracts and locks configurations before execution, and isolates reference materials during solving. For the lack of synchronized persistence of interaction history and environment state, ageval pairs activity logs with file snapshots as runtime infrastructure supporting upper-layer interruption recovery, same-progress branching, and terminal-action replay, alongside an open-source Hub for tracing results and evidence. Experiments with seven frontier models across five benchmark categories show that model rankings and resource efficiency diverge markedly by task type, and archived trajectories reveal distinct dominant failure causes across models. On self-built long-horizon tasks with injected faults, interruption-recovery comparisons confirm the completion and cost gains of this infrastructure: at a 10% request fault rate, completion reaches 75.6% versus 33.3% and 37.8% for two from-scratch rerun baselines, and under fixed crash depths, paired token usage drops by 14.6%-42.8%.]]></description>
     </item>
     <item>
-      <title>[PAPER] ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</title>
-      <link>https://arxiv.org/abs/2612.28817</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.28817#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.]]></description>
+      <title>[PAPER] Geometric Decomposition of Reasoning Logic in Latent Spaces</title>
+      <link>https://arxiv.org/abs/2612.28819</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.28819#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry. Based on compact singular value decomposition, we introduce a geometric decomposition of the latent reasoning chain, separating the reasoning space into the principal direction and the orthogonal subspace. We empirically connect the two geometric objects with different aspects of reasoning logic: the principal direction is associated with the core logical form, while the orthogonal subspace is associated with semantic transitional logic in reasoning. Furthermore, we propose a geometric decomposition-based auxiliary objective for distillation-based latent reasoning. It aligns the latent reasoning chain with the language CoT&apos;s principal direction, and uniformly expands the latent reasoning chain in the orthogonal subspace. We theoretically and empirically show that outcome-rewarding models can lead to ill-conditioned reasoning as intermediate states converge to an &quot;ideal exit&quot; in the reasoning space, which harms the reasoning ability on difficult problems. In contrast, our geometric decomposition-based objective alleviates the latent chain convergence, expands the orthogonal subspace and provides richer reasoning information for answer decoding. Experiments on Llama 3 and Qwen 3 models show 12.7%--35.5% average Pass@1 relative improvements over outcome-rewarding methods on difficult mathematical reasoning settings, validating its effectiveness and geometric interpretability. Code: https://github.com/Newiz430/Geometric-Decomposition]]></description>
     </item>
     <item>
-      <title>[PAPER] AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?</title>
-      <link>https://arxiv.org/abs/2612.29408</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29408#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices</title>
-      <link>https://arxiv.org/abs/2612.29160</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29160#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1times and 16times larger than prior local systems, respectively. It achieves up to 15times faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3times. These results show that large-scale personal AI can run locally while users retain control of their data.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] PEAR-Go: Learning to Use Robots Efficiently</title>
-      <link>https://arxiv.org/abs/2612.29072</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29072#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction</title>
-      <link>https://arxiv.org/abs/2612.29005</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29005#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier LLMs on held-out dialogues, our study reveals consistent patterns. Unguided agents agree far more with peers than with humans, missing most human shifts. Exposing all multimodal signals without guidance fails to lift attribution over video alone, while motion cues alone still keep most video timing recall. Under controlled evolution, an editor co-evolves concise guidelines and Python tools lifting both discovery and attribution. Frozen harnesses evolved on a single base model transfer zero-shot across held-out families, lifting third-person shifts and hidden private self-reports alike. Evolved workflows unify detector use and visual batching, while broad shift discovery and tight-budget salience ranking remain unresolved open challenges.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models</title>
-      <link>https://arxiv.org/abs/2612.29446</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29446#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver&apos;s most frequent answer serves as a self-defined &quot;golden label&quot;. This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B&apos;s average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80), and consistently improves Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60). Evidence-grounded targets drive most of the gain, outperforming majority-vote targets by 2.43 points, while a learned Proposer adds a consistent 1.30-point gain over a frozen one.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching</title>
-      <link>https://arxiv.org/abs/2612.29130</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29130#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge. This enables us to branch a right view from the left view&apos;s ongoing sampling trajectory through depth-guided latent warping, leaving most sampling steps available to synthesize newly visible regions. To maintain agreement as both views develop, we introduce a donor chain: periodic refreshes align shared surfaces with the evolving left view while preserving the right branch&apos;s own predictions in disoccluded regions. This mechanism supports concurrent sampling without modifying the generator&apos;s weights or architecture. The same approach converts existing videos to stereo through inversion, with direct control over stereo separation in both tasks. Experiments on Wan 2.1 and LTX-2.3 demonstrate the method&apos;s applicability across video backbones. On Wan 2.1, StereoGraft achieves the best stereo-quality and right-view image-quality scores among the evaluated methods at all four tested disparity settings in both tasks. Compared with the closest training-free baseline, it reduces multi-view inconsistency by 18-22% in real-video conversion, and generates stereo videos from text in less than half the time.]]></description>
-    </item>
-    <item>
-      <title>[REPO] stefaniaeth2/uncensored-ai-photo-video-generator</title>
-      <link>https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator</link>
-      <guid isPermaLink="false">https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com]]></description>
+      <title>[REPO] Bndrwe/bob</title>
+      <link>https://github.com/Bndrwe/bob</link>
+      <guid isPermaLink="false">https://github.com/Bndrwe/bob#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.]]></description>
     </item>
     <item>
       <title>[REPO] web-casa/divemakeup</title>
       <link>https://github.com/web-casa/divemakeup</link>
-      <guid isPermaLink="false">https://github.com/web-casa/divemakeup#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/web-casa/divemakeup#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp; MCP.]]></description>
     </item>
     <item>
       <title>[REPO] xuliang2024/lowb</title>
       <link>https://github.com/xuliang2024/lowb</link>
-      <guid isPermaLink="false">https://github.com/xuliang2024/lowb#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/xuliang2024/lowb#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription &amp; API relay price comparison tracker.]]></description>
-    </item>
-    <item>
-      <title>[REPO] DanielOu1208/stardive</title>
-      <link>https://github.com/DanielOu1208/stardive</link>
-      <guid isPermaLink="false">https://github.com/DanielOu1208/stardive#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Voice-driven agent that operates an iPhone in real time, running on the phone.]]></description>
-    </item>
-    <item>
-      <title>[REPO] rustyardorg/rustyard</title>
-      <link>https://github.com/rustyardorg/rustyard</link>
-      <guid isPermaLink="false">https://github.com/rustyardorg/rustyard#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.]]></description>
     </item>
     <item>
       <title>[REPO] SirilLM/siri-llm</title>
       <link>https://github.com/SirilLM/siri-llm</link>
-      <guid isPermaLink="false">https://github.com/SirilLM/siri-llm#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/SirilLM/siri-llm#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型]]></description>
-    </item>
-    <item>
-      <title>[REPO] nexu-io/opentv</title>
-      <link>https://github.com/nexu-io/opentv</link>
-      <guid isPermaLink="false">https://github.com/nexu-io/opentv#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok.]]></description>
     </item>
     <item>
       <title>[REPO] lymvista/DeskDive</title>
       <link>https://github.com/lymvista/DeskDive</link>
-      <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.]]></description>
+      <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.]]></description>
+    </item>
+    <item>
+      <title>[REPO] TiElixir/blender-anything</title>
+      <link>https://github.com/TiElixir/blender-anything</link>
+      <guid isPermaLink="false">https://github.com/TiElixir/blender-anything#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.]]></description>
+    </item>
+    <item>
+      <title>[REPO] walidboulanouar/freefall</title>
+      <link>https://github.com/walidboulanouar/freefall</link>
+      <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
+    </item>
+    <item>
+      <title>[REPO] alesha-pro/weird-silicon</title>
+      <link>https://github.com/alesha-pro/weird-silicon</link>
+      <guid isPermaLink="false">https://github.com/alesha-pro/weird-silicon#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads.]]></description>
     </item>
   </channel>
 </rss>
