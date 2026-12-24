@@ -1,151 +1,151 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-23</title>
+    <title>AI Tech Radar - 2026-12-24</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[REPO] Bndrwe/bob</title>
+      <link>https://github.com/Bndrwe/bob</link>
+      <guid isPermaLink="false">https://github.com/Bndrwe/bob#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.]]></description>
+    </item>
     <item>
       <title>[REPO] web-casa/divemakeup</title>
       <link>https://github.com/web-casa/divemakeup</link>
-      <guid isPermaLink="false">https://github.com/web-casa/divemakeup#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/web-casa/divemakeup#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp; MCP.]]></description>
     </item>
     <item>
       <title>[REPO] SirilLM/siri-llm</title>
       <link>https://github.com/SirilLM/siri-llm</link>
-      <guid isPermaLink="false">https://github.com/SirilLM/siri-llm#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/SirilLM/siri-llm#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型]]></description>
     </item>
     <item>
       <title>[REPO] lymvista/DeskDive</title>
       <link>https://github.com/lymvista/DeskDive</link>
-      <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.]]></description>
-    </item>
-    <item>
-      <title>[REPO] Bndrwe/bob</title>
-      <link>https://github.com/Bndrwe/bob</link>
-      <guid isPermaLink="false">https://github.com/Bndrwe/bob#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.]]></description>
-    </item>
-    <item>
-      <title>[REPO] TiElixir/blender-anything</title>
-      <link>https://github.com/TiElixir/blender-anything</link>
-      <guid isPermaLink="false">https://github.com/TiElixir/blender-anything#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.]]></description>
-    </item>
-    <item>
-      <title>[REPO] walidboulanouar/freefall</title>
-      <link>https://github.com/walidboulanouar/freefall</link>
-      <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
     </item>
     <item>
       <title>[REPO] Sudhendra/pretrain-index</title>
       <link>https://github.com/Sudhendra/pretrain-index</link>
-      <guid isPermaLink="false">https://github.com/Sudhendra/pretrain-index#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Sudhendra/pretrain-index#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP]]></description>
+    </item>
+    <item>
+      <title>[REPO] TiElixir/blender-anything</title>
+      <link>https://github.com/TiElixir/blender-anything</link>
+      <guid isPermaLink="false">https://github.com/TiElixir/blender-anything#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.]]></description>
+    </item>
+    <item>
+      <title>[REPO] qybaihe/skyphone</title>
+      <link>https://github.com/qybaihe/skyphone</link>
+      <guid isPermaLink="false">https://github.com/qybaihe/skyphone#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&apos;s Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.]]></description>
+    </item>
+    <item>
+      <title>[REPO] JoasASantos/artex-arsenal-kit</title>
+      <link>https://github.com/JoasASantos/artex-arsenal-kit</link>
+      <guid isPermaLink="false">https://github.com/JoasASantos/artex-arsenal-kit#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.]]></description>
     </item>
     <item>
       <title>[REPO] xuliang2024/lowb</title>
       <link>https://github.com/xuliang2024/lowb</link>
-      <guid isPermaLink="false">https://github.com/xuliang2024/lowb#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/xuliang2024/lowb#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription &amp; API relay price comparison tracker.]]></description>
     </item>
     <item>
       <title>[REPO] nexu-io/opentv</title>
       <link>https://github.com/nexu-io/opentv</link>
-      <guid isPermaLink="false">https://github.com/nexu-io/opentv#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/nexu-io/opentv#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok.]]></description>
     </item>
     <item>
-      <title>[REPO] crispens/fanqiecli</title>
-      <link>https://github.com/crispens/fanqiecli</link>
-      <guid isPermaLink="false">https://github.com/crispens/fanqiecli#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 🍅 番茄小说下载器 &amp; 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader]]></description>
+      <title>[REPO] walidboulanouar/freefall</title>
+      <link>https://github.com/walidboulanouar/freefall</link>
+      <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
     </item>
     <item>
       <title>[PAPER] FEAL: The First Exam for Agentic Laboratories</title>
       <link>https://arxiv.org/abs/2612.25628</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25628#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.25628#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL&apos;s virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate. Across all 90 experiments, 50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. We release FEAL with 90 experiments and will work with more laboratories to extend the benchmark to the instruments they use and the failures they encounter.]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Mistral Discovery: Frontier AI in the hands of scientists</title>
+      <link>https://mistral.ai/news/mistral-discovery</link>
+      <guid isPermaLink="false">https://mistral.ai/news/mistral-discovery#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Mistral Discovery: Frontier AI in the hands of scientists]]></description>
+    </item>
+    <item>
+      <title>[NEWS] I do not consent to be governed by AI corporations</title>
+      <link>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations</link>
+      <guid isPermaLink="false">https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 I do not consent to be governed by AI corporations]]></description>
     </item>
     <item>
       <title>[NEWS] Upload your agent logs to accelerate open-source LLM research</title>
       <link>https://commontraces.org/</link>
-      <guid isPermaLink="false">https://commontraces.org/#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://commontraces.org/#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Upload your agent logs to accelerate open-source LLM research]]></description>
     </item>
     <item>
       <title>[NEWS] 4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
       <link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer</link>
-      <guid isPermaLink="false">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 4k malicious agent skills on skills.sh deliver a Windows infostealer]]></description>
     </item>
     <item>
       <title>[NEWS] I got a live feed of everyone&apos;s Gemini chat titles</title>
       <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
-      <guid isPermaLink="false">https://paul.koeck.dev/writeups/gemini-chat-titles#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://paul.koeck.dev/writeups/gemini-chat-titles#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 I got a live feed of everyone&apos;s Gemini chat titles]]></description>
     </item>
     <item>
       <title>[NEWS] Don&apos;t Pay Claude API Rates</title>
       <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
-      <guid isPermaLink="false">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Don&apos;t Pay Claude API Rates]]></description>
     </item>
     <item>
       <title>[NEWS] City Wikis could make the internet kinda fun again</title>
       <link>https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again</link>
-      <guid isPermaLink="false">https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 City Wikis could make the internet kinda fun again]]></description>
     </item>
     <item>
       <title>[NEWS] Pangram Bounty Claimed</title>
       <link>https://www.pangram.com/blog/false-positive-bounty-update-2026</link>
-      <guid isPermaLink="false">https://www.pangram.com/blog/false-positive-bounty-update-2026#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://www.pangram.com/blog/false-positive-bounty-update-2026#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Pangram Bounty Claimed]]></description>
-    </item>
-    <item>
-      <title>[NEWS] 1Password autofill leaked name, email and partial card numbers</title>
-      <link>https://www.terra.security/blog/1leak-1password-autofill-leak</link>
-      <guid isPermaLink="false">https://www.terra.security/blog/1leak-1password-autofill-leak#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 1Password autofill leaked name, email and partial card numbers]]></description>
-    </item>
-    <item>
-      <title>[NEWS] Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows</title>
-      <link>https://lukstei.com/dsh-plugins</link>
-      <guid isPermaLink="false">https://lukstei.com/dsh-plugins#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows]]></description>
-    </item>
-    <item>
-      <title>[NEWS] I don&apos;t want your goddamn Claude output</title>
-      <link>https://news.ycombinator.com/item?id=50927814</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927814#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude ]]></description>
     </item>
   </channel>
 </rss>

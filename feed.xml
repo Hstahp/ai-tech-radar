@@ -1,180 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-23</title>
+    <title>AI Tech Radar - 2026-12-24</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[NEWS] Show HN: Tracking HN sentiment on AI labs and their models</title>
+      <link>https://www.adriankrebs.ch/hn-lab-sentiment</link>
+      <guid isPermaLink="false">https://www.adriankrebs.ch/hn-lab-sentiment#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Show HN: Tracking HN sentiment on AI labs and their models]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
+      <link>https://news.ycombinator.com/item?id=51027707</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51027707#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Today I have been doing a fun, Christmas-themed mini CTF:  https:&amp;#x2F;&amp;#x2F;rootkit.zone&amp;#x2F;challenges&amp;#x2F;&lt;p&gt;Separately, I have Daybreak Blue access, and thought I&amp;#x27;d test to see if the Anthropic enshittification is contagious.  tl;dr it is.&lt;p&gt;Even with Daybreak enabled, 6.1-Sol refused to ]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Firecracker vs. GVisor for AI Agent Sandboxes</title>
+      <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+      <guid isPermaLink="false">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Firecracker vs. GVisor for AI Agent Sandboxes]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
+      <link>https://github.com/erfanzar/inferrex</link>
+      <guid isPermaLink="false">https://github.com/erfanzar/inferrex#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Air Force shoots down probable drone suspected of violating Finnish airspace</title>
+      <link>https://yle.fi/a/74-20263893</link>
+      <guid isPermaLink="false">https://yle.fi/a/74-20263893#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Air Force shoots down probable drone suspected of violating Finnish airspace]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Ono-Sendai Model 7</title>
+      <link>https://runbeyondreality.com/</link>
+      <guid isPermaLink="false">https://runbeyondreality.com/#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Ono-Sendai Model 7]]></description>
+    </item>
     <item>
       <title>[NEWS] Mistral Discovery: Frontier AI in the hands of scientists</title>
       <link>https://mistral.ai/news/mistral-discovery</link>
-      <guid isPermaLink="false">https://mistral.ai/news/mistral-discovery#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://mistral.ai/news/mistral-discovery#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Mistral Discovery: Frontier AI in the hands of scientists]]></description>
     </item>
     <item>
       <title>[NEWS] I do not consent to be governed by AI corporations</title>
       <link>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations</link>
-      <guid isPermaLink="false">https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 I do not consent to be governed by AI corporations]]></description>
     </item>
     <item>
-      <title>[NEWS] Google got Gemini back to the frontier</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Google got Gemini back to the frontier]]></description>
+      <title>[PAPER] MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters</title>
+      <link>https://arxiv.org/abs/2612.37124</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.37124#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent&apos;s current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer reranker given both the question and the query outperforms a 32-layer reranker given the question alone (54.0% vs. 50.0% recall@10 on previously uncited evidence). Masking that entity drops the 12-layer score to 43.5%. A shallow filter lets us rescore just 20 of 100 passages at full depth, cutting reranking time by 26% at similar final recall. We test parameter sharing in MAG, which uses the first four layers of one 4B model for retrieval, twelve for filtering, and all 32 for rescoring and planning. MAG achieves 94.85% final recall@10 on MuSiQue. Training separate task adapters improves test recall by 0.7 percentage points but raises peak GPU memory from 13.7 to 20.9 GB when the adapters are merged for inference.]]></description>
     </item>
     <item>
-      <title>[NEWS] AI is worse for the climate than previously known</title>
-      <link>https://skepticalscience.com/ai-worse-for-climate.html</link>
-      <guid isPermaLink="false">https://skepticalscience.com/ai-worse-for-climate.html#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI is worse for the climate than previously known]]></description>
+      <title>[PAPER] Atlas: Persistent Spatial Memory for Map-Grounded World Generation</title>
+      <link>https://arxiv.org/abs/2612.35528</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.35528#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.]]></description>
     </item>
     <item>
-      <title>[NEWS] An update on OpenAI&apos;s approach to safety cases</title>
-      <link>https://openai.com/index/openai-safety-cases-update</link>
-      <guid isPermaLink="false">https://openai.com/index/openai-safety-cases-update#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 An update on OpenAI&apos;s approach to safety cases]]></description>
+      <title>[PAPER] A Gated MLP Is a Mixture of Rank-1 Experts</title>
+      <link>https://arxiv.org/abs/2612.23584</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.23584#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-k routing. Conversely, an MoE whose experts are gated MLPs can be computed with a single wide gated MLP and a router. In practice, the difference between gated MLPs and MoE layers is therefore a matter of design: how expressive to make each expert and how sparse to make the gating function.]]></description>
     </item>
     <item>
-      <title>[NEWS] Making AI represent knowledge more accurately using less space</title>
-      <link>https://arxiv.org/abs/2612.32595</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.32595#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Making AI represent knowledge more accurately using less space]]></description>
+      <title>[PAPER] ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels</title>
+      <link>https://arxiv.org/abs/2612.32866</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.32866#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and applies unbiased BF16 stochastic rounding (SR) to 2D weights, yielding 3.10-3.70 B/p persistent storage (1.06 B/p block-128 NF4/Dyn4 state; 3.10 B/p at 6.74B). Algebraic zero-division preconditioner-space Dyn4 SR with L1-cached codebooks and Philox-7 RNG achieves 0 mismatches over 100,000 elements and 0 register spills; dot-segment 2D-only Cautious masking protects untied lm_head layers. On RTX PRO 6000 Blackwell (SM120), opt.step() beats fused FP32 AdamW across 124M-3.48B (1.65x-2.68x) and torchao 4-bit by 4.73x-14.3x up to 6.74B (fused AdamW OOMs 96 GB); A100 SM80 reaches 1.43x (1.42B) and 1.44x (3.48B). In 24 GB VRAM, 3.48B runs in auto_bypass (17.80 GiB reserved; 14.29 GiB A100 / 14.52 GiB SM120 step-in-backward) and 6.74B runs via CPUOffloadZipSR plus step-in-backward (16.76 GiB alloc, 17.791 GiB reserved, 8.07 GB pinned host). A zero-confounder SM120 2x2 ablation isolates Cautious-2D gains of -0.0732 nat (124M) and -0.1259 nat (774M); ZipSR is 4.16x faster than torchao+Emb32 and 15.94x faster than nubank ZIP-SR at 774M. On RX 7800 XT ROCm 6.4, legacy v2 beats fused AdamW (1.365x/1.361x) while OSS v3.1 measures 0.779x/0.825x (Wave64 Philox-7). A single-seed Qwen2.5-1.5B RLVR check fits in 10.68 GiB reserved (0 nonfinite). Code: https://github.com/a2o-labs/zipsr-adamw]]></description>
     </item>
     <item>
-      <title>[NEWS] Upload your agent logs to accelerate open-source LLM research</title>
-      <link>https://commontraces.org/</link>
-      <guid isPermaLink="false">https://commontraces.org/#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Upload your agent logs to accelerate open-source LLM research]]></description>
+      <title>[PAPER] VoxWM: A Self-Evolving Voxel World Model</title>
+      <link>https://arxiv.org/abs/2612.37697</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.37697#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D state paired with modular neural operators as an effective, promising design for persistent, self-evolving world models.]]></description>
     </item>
     <item>
-      <title>[NEWS] 4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
-      <link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer</link>
-      <guid isPermaLink="false">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 4k malicious agent skills on skills.sh deliver a Windows infostealer]]></description>
+      <title>[PAPER] WAMology: What Matters in World Action Modeling</title>
+      <link>https://arxiv.org/abs/2612.29375</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29375#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.]]></description>
     </item>
     <item>
-      <title>[PAPER] Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing</title>
-      <link>https://arxiv.org/abs/2612.32299</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.32299#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across models and uneven costs across each model&apos;s VLM encode, DiT denoise, and VAE decode stages. But a model can run only on GPUs that hold its weights, and GPU memory cannot hold enough replicas of every model to cover its bursts. Existing systems therefore either bind models to fixed GPUs, limiting where a burst can be served, or load weights from host memory on demand, which fits the service-level objective (SLO) slack of 50-step models but exceeds the sub-second slack of few-step ones.
-  We present Rosace, a system for serving many few-step diffusion models on a multi-GPU node under one principle: store once, run anywhere. To this end, its data plane keeps the entire catalog resident across the node&apos;s GPUs by sharing the VLM across models and partitioning the shared VLM and each DiT into one slice per GPU. Using the node&apos;s fast GPU interconnect, any GPU can rebuild any DiT from peer slices within one denoising step. Its execution plane decouples the three stages from fixed GPUs: each stage and each denoising step runs on any number of GPUs, using streamed VLM encoding, sequence-parallel DiT denoising, and strip-wise VAE decoding. At stage and step boundaries, its control plane assigns each request the fewest GPUs to meet its deadline, lends idle GPUs under light load, and sheds infeasible requests under overload. On an NVLink-connected 8xH100 node serving ten models, Rosace improves SLO attainment by up to 56.2 points over DiFlow, the strongest baseline, and sustains up to 5.7x its load at 80% SLO attainment.]]></description>
+      <title>[PAPER] SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation</title>
+      <link>https://arxiv.org/abs/2612.18237</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.18237#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine-grained observation can be missed even though its surrounding area has been traversed, and existing methods do not bring the search back to recover it. To address this limitation, we propose SAFARI, a zero-shot ObjectNav framework for target-adaptive search over functional regions. SAFARI incrementally groups nearby objects that support a shared function into functional regions, yielding a compact representation of local functional context. We further introduce a VLM-guided adaptive search policy with Region-Frontier Reasoning, which masks frontiers associated with regions where the target is unlikely to appear and selects objects in target-relevant regions for re-observation from a closer viewpoint. We evaluate SAFARI on HM3D-OVON, HM3D-v1, and HM3D-v2, where it achieves the highest SPL across all three benchmarks and the best or second-best SR among compared zero-shot methods. Ablation studies further validate the effectiveness of functional region construction and the complementary roles of frontier masking and object-guided re-observation.]]></description>
     </item>
     <item>
-      <title>[PAPER] The Cost of Sounding Different: Accent Bias in Audio Language Models</title>
-      <link>https://arxiv.org/abs/2612.35377</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.35377#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variation. With the growing use of LMs that natively process audio, similar robustness and fairness issues arise for speech variation. In our work, we examine how accent variation in English inputs affects audio LMs&apos; assessments of speakers. We evaluate six audio LMs on speech across five accent groups: American, British, Chinese, Indian, and Nigerian English. We find that several LMs assign lower speech delivery scores to Chinese- and Nigerian-accented speakers, regardless of content quality. At the individual level, delivery scores correlate negatively with acoustic distance from American English across three widely-used models (Spearman ρ= -0.35 to -0.66, all p &lt; .05), suggesting that English speech is scored against an implicit American acoustic norm. Even though models are able to transcribe the speech in our studies, their assessment and perceptions of speakers may result in allocational harm. We release our code and corpus to support future analyses of bias in audio LMs.]]></description>
+      <title>[PAPER] Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics</title>
+      <link>https://arxiv.org/abs/2612.25545</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.25545#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Language models have well-known scaling laws, popularized as &quot;Chinchilla-optimal scaling&quot;: grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo&apos;s 3D flow problems. Counting each case&apos;s millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, 48 layers, and a second dataset, DrivAerML (surface pressure). Parameters added by depth help modestly: at width 384, 48 layers instead of 12 lower the error 7 to 9% at fixed steps at 489 and 2,011 cases, and 7% at fixed compute at full data. Ensembling is another scaling axis: an ensemble of three seeds lowers the error a further 7% at fixed steps. Counting points overstates the data, because the unit of data is the case. With every boundary face kept, cutting each case to 20,000 interior points costs nothing measurable, while removing the same number of points by dropping cases multiplies the error about 10 times. We also build an exploratory model of the best use of a fixed budget for an accurate neural PDE surrogate: at 12 layers, solving cases should take most of it until a dataset serves about 115 to 290 training runs; at 20 runs, USD 10M buys 84,400 to 182,000 cases.]]></description>
     </item>
     <item>
-      <title>[PAPER] Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul</title>
-      <link>https://arxiv.org/abs/2612.34617</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.34617#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmarks fragment this ecosystem into disconnected silos: indigenous script benchmarks evaluate OCR and transliteration without Classical Arabic diacritization (Auto-Tashkeel) or Makna Gandul parsing, while Arabic diacritizers silently corrupt Pegon and Jawi codepoints (collapsing Pegon ga U+06AE vs. DBP Jawi U+0762, Pegon nya U+06D1 vs. Jawi U+06BD, or stripping the official Unicode 16.0 Pegon pepet U+0897). We introduce Turath-Nusantara v0.2, a clean-room Apache-2.0 benchmark of 240 balanced items across 4 tracks paired with a zero-dependency deterministic symbolic toolkit (turath_nusantara.py, 34/34 unit tests, 240/240 oracle self-test PASS) and a Neuro-Symbolic Guarded Auto-Tashkeel pipeline. Evaluating 4-bit open-weight models across NVIDIA L4 (aisingapore/Qwen-SEA-LION-v5-9B, NF4) and Apple M4 (mlx-community/Qwen3-8B-4bit, MLX) on v0.2 (n=240) exposes severe pure-LLM failure modes: zero-shot overall exact accuracy reaches only 23.75% (SEA-LION) and 9.17% (Qwen3), with 5.00% Unicode 16.0 script normalization and base consonant hallucination on 23.3%-31.7% of Auto-Tashkeel items. Integrating our Neuro-Symbolic Guard raises overall exact accuracy to 82.08% (+58.33 pp) and 77.50% (+68.33 pp), enforces 100.00% consonant integrity, and cuts Auto-Tashkeel DER by 21.4% relative overall (0.2215 to 0.1742) and 32.6% relative on Arabic-Pegon/Jawi code-switched lines (0.4222 to 0.2847).]]></description>
+      <title>[REPO] PycKamil/skyfall</title>
+      <link>https://github.com/PycKamil/skyfall</link>
+      <guid isPermaLink="false">https://github.com/PycKamil/skyfall#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.]]></description>
     </item>
     <item>
-      <title>[PAPER] NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks</title>
-      <link>https://arxiv.org/abs/2612.31735</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31735#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national identifiers violating Indonesia&apos;s Personal Data Protection Law (UU PDP No. 27/2022), dialect and code-switching collapse, domain hallucination, and edge quantization instability. We present NusaStack v2.4 and NusaBench 1.0, an open-weight, zero-PyTorch 15-model sovereign Indonesian AI suite spanning 12-genre multimodal document OCR (NusaDoc v3.0: 3.01%-&gt;95.14% exact record, 99.52% field accuracy across n=432 with standalone Q4_K_M + mmproj GGUF), speech ASR/TTS (NusaVoice, NusaSpeak), UU-PDP privacy guardrails (TamengNusa: 0.9756 ONNX / 0.9967 judge F1), eight Nusantara regional varieties (NusaDialek-4B: 11.25%-&gt;70.00% register accuracy, 96.74% strict code-switch JSON), 8K Matryoshka retrieval (NusaRAG: 0.994570 cosine parity at 162.85 MB, 26.4 ms/query), six vertical 8B specialists (NusaEdu-8B 69.72%, NusaHukum-8B 68.61%, NusaMed-8B 75.83% with 100% IGD triage recall, NusaFin-8B 63.06% with 66.67% live SQLite, NusaCode-8B 48.89% v1 exec, NusaAgri-8B 60.56% v1 exact), tool-calling agents (NusaAgent-4B 99.76%, NusaAgent-8B v2), and token-level span auditing (NusaVerif: 0.9824 long-context F1, 0.0000 drop). Using sensitivity-guided DP knapsack GGUF quantization (LAMQ Tier B, 1.95 GB), 4B edge models match BF16 accuracy (99.76% at 87.65 tok/s) without the 54.98-60.77 MB/tok cold flash I/O bottleneck of 35B MoE models. We release NusaBench 1.0 (pip/CLI zero-leakage and SHA-256 parity auditor), all 18 clean-room benchmarks, 31 models, and 19 interactive Spaces openly.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis</title>
-      <link>https://arxiv.org/abs/2612.31683</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31683#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements. The analysis uses 8,000 mathlib theorems and five frozen encoders applied to both Lean and English, giving 25 encoder pairs. Linear centered kernel alignment (CKA) measures how closely the two sets of representations agree on which theorems are similar. In the main sample of 4,000 theorems, mean CKA was 0.406 for single observations and 0.636 after a reliability correction based on multiple versions of each theorem (CKA*). Hypotheses, criteria and decision rules were fixed before the main analysis. On 1,713 theorems, three interventions could be compared while the English descriptions were held fixed. Replacing non-logical constants with aliases that Lean verified as definitionally equal to the originals reduced CKA* by 0.367 on average; changing a quantifier reduced it by 0.005 and removing a hypothesis by 0.009. Across encoder pairs, the mean relative decrease under alias substitution was 54.2% (95% bootstrap interval 52.3-56.0%). The two structural changes also had little effect on the similarities among Lean representations alone, and encoders trained on Lean or code data did not change this pattern. For these encoders, high linear alignment between Lean and English does not by itself establish sensitivity to changes in logical structure.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] HistoDelta: Forecasting Serial Histology by Learning Only What Changes</title>
-      <link>https://arxiv.org/abs/2612.31846</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31846#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts no change still scores high on image similarity. (b) Designed for realism, the generators we test predict changes that are too large and off the true direction. Their unscaled single samples thus lie farther from the true section in feature space than the current section does. To address these problems, we propose HistoDelta, a world model that forecasts the change between sections in frozen pathology features. To make up for the scarce pairs, HistoDelta is first pretrained on 3D prostate volumes and then fine-tuned on the target dataset. For (a), we score each forecast by how much of the error of reusing the current section it removes. For (b), HistoDelta keeps the tokens of the current section and adds a learned change to each, initialized at zero. Trained on only 1% of the skin training patients (four patients per draw), HistoDelta has the lowest average error among the forecasters we trained on the same data. On held-out prostate biopsy volumes, it also beats reusing the current section at deeper intervals of 100-300 micrometers. Our code will be made publicly available.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] ITDRBench: An Agent in a China Shop</title>
-      <link>https://arxiv.org/abs/2612.18871</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.18871#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt. Checking dependencies can narrow the response and protect those services. The attacker can still cause damage or take data during those checks. In an identity breach, the same access can let an intruder take data and let an application serve legitimate requests. ITDRBench tracks exports and service health during the response. From the state at report submission, it checks for further exports and separately observes service health under continued demand. Across 11 simulated enterprise incidents, only 2 of 429 agent attempts passed every grading check. Some agents stopped further exports after records had already left. Some services handled every request at submission and failed during follow-up.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] Don&apos;t Restart the Loop: Carrying State in Looped Diffusion Language Models</title>
-      <link>https://arxiv.org/abs/2612.24815</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.24815#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same block of layers several times. They iterate along two axes, over denoising steps and over loop iterations within each step, and along each, more iterations buy quality at the cost of speed. In their standard form, however, both axes meet the same bottleneck: only the partially unmasked sequence passes from one denoising step to the next, while the final hidden states and predictions at the positions that stay masked, and the state of the loop, are discarded. Carries relieve this bottleneck by passing the discarded state on to the next step: horizontal carries, developed for non-looped models, pass on the final hidden states or predictions, and a vertical carry starts the next step&apos;s loop from where the previous one ended. Our main goal is to study the two carries separately and, above all, in combination, which the doubly iterative nature of looped diffusion models makes natural. To obtain models suited to evaluating carries on challenging generative tasks, we first compare looped and non-looped models trained from scratch in the standard language-modeling setting at up to 1.3B parameters. As for autoregressive models, looping improves likelihood and every downstream task, most of all math and reasoning. We find that horizontal carries improve quality when denoising steps are many and that the vertical carry lets the model loop less; together, on unconditional generation and on mathematical reasoning (GSM8K), they give the best quality at a lower cost per denoising step.]]></description>
-    </item>
-    <item>
-      <title>[REPO] JoasASantos/artex-arsenal-kit</title>
-      <link>https://github.com/JoasASantos/artex-arsenal-kit</link>
-      <guid isPermaLink="false">https://github.com/JoasASantos/artex-arsenal-kit#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.]]></description>
+      <title>[REPO] zhu-j-faceonlive/Chotu-TTS</title>
+      <link>https://github.com/zhu-j-faceonlive/Chotu-TTS</link>
+      <guid isPermaLink="false">https://github.com/zhu-j-faceonlive/Chotu-TTS#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.]]></description>
     </item>
     <item>
       <title>[REPO] qybaihe/skyphone</title>
       <link>https://github.com/qybaihe/skyphone</link>
-      <guid isPermaLink="false">https://github.com/qybaihe/skyphone#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/qybaihe/skyphone#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&apos;s Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.]]></description>
     </item>
     <item>
       <title>[REPO] Bndrwe/bob</title>
       <link>https://github.com/Bndrwe/bob</link>
-      <guid isPermaLink="false">https://github.com/Bndrwe/bob#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Bndrwe/bob#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.]]></description>
+    </item>
+    <item>
+      <title>[REPO] JoasASantos/artex-arsenal-kit</title>
+      <link>https://github.com/JoasASantos/artex-arsenal-kit</link>
+      <guid isPermaLink="false">https://github.com/JoasASantos/artex-arsenal-kit#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.]]></description>
+    </item>
+    <item>
+      <title>[REPO] Return7-T/hd2d-world-builder</title>
+      <link>https://github.com/Return7-T/hd2d-world-builder</link>
+      <guid isPermaLink="false">https://github.com/Return7-T/hd2d-world-builder#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 从一句话到能走的 HD-2D 地图。用 AI 比较布局，试走白模，制作模型与贴图，检查角色通行和镜头效果。]]></description>
     </item>
     <item>
       <title>[REPO] Sudhendra/pretrain-index</title>
       <link>https://github.com/Sudhendra/pretrain-index</link>
-      <guid isPermaLink="false">https://github.com/Sudhendra/pretrain-index#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Sudhendra/pretrain-index#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP]]></description>
     </item>
     <item>
-      <title>[REPO] gmidave/ai-motion-studio</title>
-      <link>https://github.com/gmidave/ai-motion-studio</link>
-      <guid isPermaLink="false">https://github.com/gmidave/ai-motion-studio#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 All-in-one AI motion graphics &amp; 3D studio toolkit — 38 open-source video, 3D, CAD, voice &amp; audio tools wired for coding agents. By @GMIDave.]]></description>
-    </item>
-    <item>
-      <title>[REPO] jd-opensource/AnyDive</title>
-      <link>https://github.com/jd-opensource/AnyDive</link>
-      <guid isPermaLink="false">https://github.com/jd-opensource/AnyDive#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.]]></description>
-    </item>
-    <item>
-      <title>[REPO] web-casa/divemakeup</title>
-      <link>https://github.com/web-casa/divemakeup</link>
-      <guid isPermaLink="false">https://github.com/web-casa/divemakeup#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp; MCP.]]></description>
-    </item>
-    <item>
-      <title>[REPO] ndragun92/gamedev-craft</title>
-      <link>https://github.com/ndragun92/gamedev-craft</link>
-      <guid isPermaLink="false">https://github.com/ndragun92/gamedev-craft#2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.]]></description>
+      <title>[REPO] nekt0/free-trading-apis</title>
+      <link>https://github.com/nekt0/free-trading-apis</link>
+      <guid isPermaLink="false">https://github.com/nekt0/free-trading-apis#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjustable risk and export bot prompts with MCP.]]></description>
     </item>
   </channel>
 </rss>
