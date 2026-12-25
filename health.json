@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T00:01:05.998Z",
+  "generated_at": "2026-12-25T00:01:21.682Z",
   "history_days": 14,
   "latest_run": {
-    "id": 77,
+    "id": 78,
     "trigger": "schedule",
     "status": "running",
-    "started_at": "2026-12-24T00:01:01Z",
+    "started_at": "2026-12-25T00:01:16Z",
     "finished_at": null,
     "items_fetched": 0,
     "items_new": 0,
@@ -15,16 +15,50 @@
   },
   "runs": [
     {
-      "id": 77,
+      "id": 78,
       "trigger": "schedule",
       "status": "running",
-      "started_at": "2026-12-24T00:01:01Z",
+      "started_at": "2026-12-25T00:01:16Z",
       "finished_at": null,
       "items_fetched": 0,
       "items_new": 0,
       "llm_requests": 0,
       "error": null,
       "sources": []
+    },
+    {
+      "id": 77,
+      "trigger": "schedule",
+      "status": "success",
+      "started_at": "2026-12-24T00:01:01Z",
+      "finished_at": "2026-12-24T00:01:06Z",
+      "items_fetched": 106,
+      "items_new": 70,
+      "llm_requests": 1,
+      "error": null,
+      "sources": [
+        {
+          "key": "github_search",
+          "fetched": 30
+        },
+        {
+          "key": "hackernews",
+          "fetched": 6
+        },
+        {
+          "key": "hf_papers",
+          "fetched": 50
+        },
+        {
+          "key": "semantic_scholar",
+          "fetched": 0
+        },
+        {
+          "key": "openalex",
+          "fetched": 20,
+          "error": "UNIQUE constraint failed: items.source_id, items.external_id"
+        }
+      ]
     },
     {
       "id": 76,
@@ -433,44 +467,37 @@
           "error": "UNIQUE constraint failed: items.source_id, items.external_id"
         }
       ]
-    },
-    {
-      "id": 64,
-      "trigger": "schedule",
-      "status": "success",
-      "started_at": "2026-12-11T00:00:57Z",
-      "finished_at": "2026-12-11T00:01:02Z",
-      "items_fetched": 101,
-      "items_new": 62,
-      "llm_requests": 1,
-      "error": null,
-      "sources": [
-        {
-          "key": "github_search",
-          "fetched": 30
-        },
-        {
-          "key": "hackernews",
-          "fetched": 1
-        },
-        {
-          "key": "hf_papers",
-          "fetched": 50
-        },
-        {
-          "key": "semantic_scholar",
-          "fetched": 0
-        },
-        {
-          "key": "openalex",
-          "fetched": 20,
-          "error": "UNIQUE constraint failed: items.source_id, items.external_id"
-        }
-      ]
     }
   ],
   "llm_usage": [
     {
+      "usage_date": "2026-12-25",
+      "provider": "ollama",
+      "model": "llama3.2",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
+      "usage_date": "2026-12-25",
+      "provider": "groq",
+      "model": "",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
+      "usage_date": "2026-12-25",
+      "provider": "gemini",
+      "model": "",
+      "requests": 1,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "errors": 1
+    },
+    {
       "usage_date": "2026-12-24",
       "provider": "ollama",
       "model": "llama3.2",
@@ -1336,33 +1363,6 @@
     },
     {
       "usage_date": "2026-11-22",
-      "provider": "ollama",
-      "model": "llama3.2",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-22",
-      "provider": "groq",
-      "model": "",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-22",
-      "provider": "gemini",
-      "model": "",
-      "requests": 1,
-      "tokens_in": 0,
-      "tokens_out": 0,
-      "errors": 1
-    },
-    {
-      "usage_date": "2026-11-21",
       "provider": "ollama",
       "model": "llama3.2",
       "requests": 1,
