@@ -1,151 +1,151 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-26</title>
+    <title>AI Tech Radar - 2026-12-27</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[REPO] Bndrwe/bob</title>
       <link>https://github.com/Bndrwe/bob</link>
-      <guid isPermaLink="false">https://github.com/Bndrwe/bob#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Bndrwe/bob#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.]]></description>
-    </item>
-    <item>
-      <title>[REPO] web-casa/divemakeup</title>
-      <link>https://github.com/web-casa/divemakeup</link>
-      <guid isPermaLink="false">https://github.com/web-casa/divemakeup#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp; MCP.]]></description>
     </item>
     <item>
       <title>[REPO] qybaihe/skyphone</title>
       <link>https://github.com/qybaihe/skyphone</link>
-      <guid isPermaLink="false">https://github.com/qybaihe/skyphone#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/qybaihe/skyphone#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&apos;s Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.]]></description>
     </item>
     <item>
       <title>[REPO] Sudhendra/pretrain-index</title>
       <link>https://github.com/Sudhendra/pretrain-index</link>
-      <guid isPermaLink="false">https://github.com/Sudhendra/pretrain-index#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Sudhendra/pretrain-index#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP]]></description>
     </item>
     <item>
-      <title>[REPO] SirilLM/siri-llm</title>
-      <link>https://github.com/SirilLM/siri-llm</link>
-      <guid isPermaLink="false">https://github.com/SirilLM/siri-llm#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型]]></description>
+      <title>[REPO] web-casa/divemakeup</title>
+      <link>https://github.com/web-casa/divemakeup</link>
+      <guid isPermaLink="false">https://github.com/web-casa/divemakeup#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp; MCP.]]></description>
+    </item>
+    <item>
+      <title>[REPO] yetone/alma</title>
+      <link>https://github.com/yetone/alma</link>
+      <guid isPermaLink="false">https://github.com/yetone/alma#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android]]></description>
+    </item>
+    <item>
+      <title>[REPO] ConnorAILaurent/PawMuse</title>
+      <link>https://github.com/ConnorAILaurent/PawMuse</link>
+      <guid isPermaLink="false">https://github.com/ConnorAILaurent/PawMuse#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows &amp; Web]]></description>
     </item>
     <item>
       <title>[REPO] thom-heinrich/piratecontextprotocol</title>
       <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
-      <guid isPermaLink="false">https://github.com/thom-heinrich/piratecontextprotocol#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/thom-heinrich/piratecontextprotocol#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 A link is all you need to connect your LLM to anything you control. That&apos;s the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it&apos;s evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.]]></description>
     </item>
     <item>
       <title>[REPO] erfanzar/inferrax</title>
       <link>https://github.com/erfanzar/inferrax</link>
-      <guid isPermaLink="false">https://github.com/erfanzar/inferrax#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/erfanzar/inferrax#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM]]></description>
     </item>
     <item>
       <title>[REPO] PycKamil/skyfall</title>
       <link>https://github.com/PycKamil/skyfall</link>
-      <guid isPermaLink="false">https://github.com/PycKamil/skyfall#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/PycKamil/skyfall#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.]]></description>
     </item>
     <item>
       <title>[REPO] JoasASantos/artex-arsenal-kit</title>
       <link>https://github.com/JoasASantos/artex-arsenal-kit</link>
-      <guid isPermaLink="false">https://github.com/JoasASantos/artex-arsenal-kit#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/JoasASantos/artex-arsenal-kit#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.]]></description>
     </item>
     <item>
-      <title>[REPO] xuliang2024/lowb</title>
-      <link>https://github.com/xuliang2024/lowb</link>
-      <guid isPermaLink="false">https://github.com/xuliang2024/lowb#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription &amp; API relay price comparison tracker.]]></description>
+      <title>[REPO] OnlyTerp/TerpPilot</title>
+      <link>https://github.com/OnlyTerp/TerpPilot</link>
+      <guid isPermaLink="false">https://github.com/OnlyTerp/TerpPilot#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.]]></description>
+    </item>
+    <item>
+      <title>[REPO] SirilLM/siri-llm</title>
+      <link>https://github.com/SirilLM/siri-llm</link>
+      <guid isPermaLink="false">https://github.com/SirilLM/siri-llm#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型]]></description>
     </item>
     <item>
       <title>[REPO] TiElixir/blender-anything</title>
       <link>https://github.com/TiElixir/blender-anything</link>
-      <guid isPermaLink="false">https://github.com/TiElixir/blender-anything#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/TiElixir/blender-anything#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.]]></description>
     </item>
     <item>
-      <title>[REPO] lymvista/DeskDive</title>
-      <link>https://github.com/lymvista/DeskDive</link>
-      <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.]]></description>
+      <title>[PAPER] RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
+      <link>https://arxiv.org/abs/2612.41450</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.41450#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&apos;s agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness&apos;s held-out score minus the initial harness&apos;s held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Astronauts conduct Christmas Eve spacewalk to repair ISS</title>
+      <link>https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss</link>
+      <guid isPermaLink="false">https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.space.com&amp;#x2F;space-exploration&amp;#x2F;international-space-station&amp;#x2F;astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.space.com&amp;#x2F;space-exploration&amp;#x2F;international-spac]]></description>
     </item>
     <item>
       <title>[NEWS] Open-source AI backers are organizing for a Washington fight</title>
       <link>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</link>
-      <guid isPermaLink="false">https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Open-source AI backers are organizing for a Washington fight]]></description>
     </item>
     <item>
       <title>[NEWS] A full 0-click AirDrop chain from a TLS bug</title>
       <link>https://calif.io/research/airdrop</link>
-      <guid isPermaLink="false">https://calif.io/research/airdrop#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://calif.io/research/airdrop#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 A full 0-click AirDrop chain from a TLS bug]]></description>
     </item>
     <item>
       <title>[NEWS] Show HN: Tracking HN sentiment on AI labs and their models</title>
       <link>https://www.adriankrebs.ch/hn-lab-sentiment</link>
-      <guid isPermaLink="false">https://www.adriankrebs.ch/hn-lab-sentiment#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://www.adriankrebs.ch/hn-lab-sentiment#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Show HN: Tracking HN sentiment on AI labs and their models]]></description>
     </item>
     <item>
       <title>[NEWS] Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
       <link>https://news.ycombinator.com/item?id=51027707</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51027707#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51027707#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Today I have been doing a fun, Christmas-themed mini CTF:  https:&amp;#x2F;&amp;#x2F;rootkit.zone&amp;#x2F;challenges&amp;#x2F;&lt;p&gt;Separately, I have Daybreak Blue access, and thought I&amp;#x27;d test to see if the Anthropic enshittification is contagious.  tl;dr it is.&lt;p&gt;Even with Daybreak enabled, 6.1-Sol refused to ]]></description>
     </item>
     <item>
       <title>[NEWS] Mistral Discovery: Frontier AI in the hands of scientists</title>
       <link>https://mistral.ai/news/mistral-discovery</link>
-      <guid isPermaLink="false">https://mistral.ai/news/mistral-discovery#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://mistral.ai/news/mistral-discovery#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Mistral Discovery: Frontier AI in the hands of scientists]]></description>
-    </item>
-    <item>
-      <title>[NEWS] I do not consent to be governed by AI corporations</title>
-      <link>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations</link>
-      <guid isPermaLink="false">https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 I do not consent to be governed by AI corporations]]></description>
-    </item>
-    <item>
-      <title>[NEWS] Upload your agent logs to accelerate open-source LLM research</title>
-      <link>https://commontraces.org/</link>
-      <guid isPermaLink="false">https://commontraces.org/#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Upload your agent logs to accelerate open-source LLM research]]></description>
-    </item>
-    <item>
-      <title>[NEWS] 4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
-      <link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer</link>
-      <guid isPermaLink="false">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer#2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 4k malicious agent skills on skills.sh deliver a Windows infostealer]]></description>
     </item>
   </channel>
 </rss>
