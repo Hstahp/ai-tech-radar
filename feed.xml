@@ -1,182 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-28</title>
+    <title>AI Tech Radar - 2026-12-29</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[NEWS] Nvidia&apos;s AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
-      <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
-      <guid isPermaLink="false">https://epoch.ai/data-insights/nvidia-euv-capacity-share#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Nvidia&apos;s AI chips use 6–9% of world EUV capacity, up from 1% in 2023]]></description>
+      <title>[NEWS] Linux man-pages are no longer maintained due to lack of funding</title>
+      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan</link>
+      <guid isPermaLink="false">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Linux man-pages are no longer maintained due to lack of funding]]></description>
     </item>
     <item>
-      <title>[NEWS] AI debt insurance cost surges to record level</title>
-      <link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
-      <guid isPermaLink="false">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI debt insurance cost surges to record level]]></description>
+      <title>[NEWS] Check if Claude&apos;s trojan ran on your device</title>
+      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
+      <guid isPermaLink="false">https://github.com/LayoutXML/Umber-Finch-check#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Check if Claude&apos;s trojan ran on your device]]></description>
     </item>
     <item>
-      <title>[NEWS] US AI Compute to More Than Quintuple by 2028</title>
-      <link>https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</link>
-      <guid isPermaLink="false">https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 US AI Compute to More Than Quintuple by 2028]]></description>
+      <title>[NEWS] What will enter the public domain in 2027?</title>
+      <link>https://publicdomainreview.org/features/entering-the-public-domain/2027</link>
+      <guid isPermaLink="false">https://publicdomainreview.org/features/entering-the-public-domain/2027#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 What will enter the public domain in 2027?]]></description>
     </item>
     <item>
-      <title>[NEWS] Tailremote, a WebRTC desktop streaming that fits on a floppy</title>
-      <link>https://github.com/LewisOrton/tailremote</link>
-      <guid isPermaLink="false">https://github.com/LewisOrton/tailremote#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Tailremote, a WebRTC desktop streaming that fits on a floppy]]></description>
+      <title>[NEWS] The Mind of a DeepSeek Engineer</title>
+      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+      <guid isPermaLink="false">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The Mind of a DeepSeek Engineer]]></description>
     </item>
     <item>
-      <title>[NEWS] Japan&apos;s word of the year is &apos;gyurareru&apos;, a term for losing your job to AI</title>
-      <link>https://www.nippon.com/en/articles/-/58275</link>
-      <guid isPermaLink="false">https://www.nippon.com/en/articles/-/58275#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Japan&apos;s word of the year is &apos;gyurareru&apos;, a term for losing your job to AI]]></description>
+      <title>[NEWS] Regulators Blamed Brain Injuries Related to Six Flags&apos; Roller Coaster on Riders</title>
+      <link>https://lamaterial.com/p/x2-six-flags-investigation</link>
+      <guid isPermaLink="false">https://lamaterial.com/p/x2-six-flags-investigation#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Regulators Blamed Brain Injuries Related to Six Flags&apos; Roller Coaster on Riders]]></description>
     </item>
     <item>
-      <title>[NEWS] Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
-      <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-      <guid isPermaLink="false">https://epoch.ai/data-insights/laptop-open-models-eci-gap#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Frontier AI arrives in laptop-sized open models approximately 11 months later]]></description>
+      <title>[NEWS] Anthropic engineer confirms putting a trojan in Claude Desktop</title>
+      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+      <guid isPermaLink="false">https://twitter.com/addyosmani/status/2137276318526148657#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Anthropic engineer confirms putting a trojan in Claude Desktop]]></description>
     </item>
     <item>
-      <title>[NEWS] Proxmox VE flaw lets container console users run commands as root on the host</title>
-      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
-      <guid isPermaLink="false">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Proxmox VE flaw lets container console users run commands as root on the host]]></description>
+      <title>[NEWS] OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</title>
+      <link>https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</link>
+      <guid isPermaLink="false">https://github.com/Aligned-Institute/owasp-llm-procurement-checklist#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI]]></description>
     </item>
     <item>
-      <title>[NEWS] Pebble mosaic found at the school where Aristotle taught Alexander the Great</title>
-      <link>https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece</link>
-      <guid isPermaLink="false">https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Pebble mosaic found at the school where Aristotle taught Alexander the Great]]></description>
+      <title>[NEWS] Biology won&apos;t fall to AI the way math did</title>
+      <link>https://bartkolendowski.com/writing/biology-is-not-math.html</link>
+      <guid isPermaLink="false">https://bartkolendowski.com/writing/biology-is-not-math.html#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Biology won&apos;t fall to AI the way math did]]></description>
+    </item>
+    <item>
+      <title>[PAPER] Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
+      <link>https://arxiv.org/abs/2612.41432</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.41432#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.]]></description>
     </item>
     <item>
       <title>[PAPER] 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</title>
       <link>https://arxiv.org/abs/2612.41291</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41291#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.41291#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.]]></description>
     </item>
     <item>
-      <title>[PAPER] State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs</title>
-      <link>https://arxiv.org/abs/2612.40097</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.40097#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage&apos;s interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requirement may become a suggestion, or an open question a conclusion. Even when all queried topics remain recoverable, agents reverse 32.7% of their full-record decisions. Across 15 controlled variations spanning four categories of natural-language interaction, we examine both what writers convey and how readers act on it. With the handoff text held fixed, readers follow a plan more often when it is presented as a commitment, yet overall accuracy barely changes. A handoff that supports a correct decision to wait can leave readers waiting even after the evidence warrants action. In structured handoffs, highlighting unresolved issues can help agents uphold restrictions but also discourage warranted action. Taken together, our findings show how natural language allows agents to carry work forward by reorganizing information and, in doing so, reshapes the very state on which future work depends.]]></description>
+      <title>[PAPER] Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS</title>
+      <link>https://arxiv.org/abs/2612.40160</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.40160#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly precipitation. In practice, stakeholders need hourly estimates of both product bias and uncertainty across the U.S. to make informed decisions and support probabilistic modeling applications. To address this gap, we propose a deep learning framework that generates probabilistic bias corrections of the Multi-Radar Multi-Sensor (MRMS) radar QPE across CONUS at hourly-to-daily timescales. Our proposed product error networks learn to correct diverse and event-specific error sources (overshooting, beam blockage, radar outages) by mapping from auxiliary variables to surface observations. Evaluated during 2025 (a full year of test data), our method enhances both deterministic and probabilistic MRMS skill in the West---reducing hourly mean absolute error by 23.2% while improving probability score by 21.4% compared to established probabilistic models. Our results demonstrate that product error networks enhance the real-world utility of gridded radar rainfall products by correcting systematic biases and generating high-resolution uncertainty estimates, information which is currently unavailable in operations.]]></description>
     </item>
     <item>
-      <title>[PAPER] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations</title>
-      <link>https://arxiv.org/abs/2612.31967</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31967#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls. We formalize five organizational work levels, a two-axis maturity framework separating organizational autonomy from operational assurance, a four-module reference architecture covering collective cognition, environment execution, organization coordination, and safety governance, and a cost-benefit self-evolution objective ensuring structural updates earn back communication and human review costs. Quantitative analysis across 210 agent architectures and benchmarks shows that adapting communication structures, updating coordination code from past runs, and storing shared collaboration rules help teams outperform fixed pipelines and retain performance when agents are replaced. Even so, sharp accuracy drops on complex enterprise tasks and multi-year simulations show that building reliable long-lived agent organizations remains a major open challenge.]]></description>
+      <title>[PAPER] AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills</title>
+      <link>https://arxiv.org/abs/2612.38166</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.38166#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emphasis. AF-JEV improves same-text stress pairs by +5.2 points over matched replay with no detectable penalty to other skills. Extended to 53 tasks, it matches or outperforms AudioJev, Qwen-Audio-Jev, and Optio-Audio-Jev on all directly comparable benchmark configurations. Experiments on Qwen2-Audio further confirm that PCR is model-agnostic. What is replayed, not only how much, decides whether a JEV model keeps listening.]]></description>
     </item>
     <item>
-      <title>[PAPER] From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets</title>
-      <link>https://arxiv.org/abs/2612.39800</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.39800#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained geometric components and rigid kinematic links as distinct but connected levels, enabling the unified generation of geometry, articulation, and simulation-relevant physical attributes, including joint dynamics. To address the scarcity of fully annotated articulated data, we develop a scalable data pipeline and co-train the model using large-scale part-aware geometry and simulation-ready assets. Experiments demonstrate state-of-the-art performance in geometric fidelity, articulation accuracy, and simulation executability. Furthermore, manipulation policies trained on trajectories collected from our generated assets transfer successfully to real-world objects, demonstrating their value for sim-to-real robot learning.]]></description>
+      <title>[PAPER] MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages</title>
+      <link>https://arxiv.org/abs/2612.27322</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.27322#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and Italian serving as pivot languages. We release the training data, intermediate checkpoints, and comprehensive documentation. MinervaE features a bi-pivot tokenizer optimized for Italian morphology and tokenization efficiency, and a three-stage pretraining strategy that progressively improves data quality. The model achieves strong general performance and leading results on Italian linguistic and cultural benchmarks. MinervaE offers an open, reproducible case study of large-scale multilingual training with dual pivot languages.]]></description>
     </item>
     <item>
-      <title>[PAPER] MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?</title>
-      <link>https://arxiv.org/abs/2612.35130</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.35130#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA.
-  We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references.
-  Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layouts despite failing to route a fixed implementation of the same specification. Neither used its exported RTL to select gates. On all five circuits with paired commercial results for both agents, commercial tools used less cell area when they started from GPT&apos;s gate-level netlist than when they synthesized its RTL.
-  These results show that AI agents can develop circuit-specific EDA tools and jointly optimize circuits and their implementation tools to explore design alternatives beyond conventional design flows. Detailed benchmark results and design files are available at https://metaeda-bench.com/.]]></description>
+      <title>[PAPER] SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos</title>
+      <link>https://arxiv.org/abs/2612.40950</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.40950#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightweight policy that dynamically adjusts the contribution of real-world data during training. Guided by a validation-based reward, this policy closes the loop between model performance and data utilization, enabling the transfer process to adapt to the model&apos;s evolving learning needs. Compared to state-of-the-art methods, our approach reduces the end-point error (EPE) in world-coordinate tracking by 47.6% on real-world Stereo4D videos and 12.1% on WorldTrack, while also achieving competitive performance in camera pose estimation for dynamic scenes and 3D reconstruction of static scenes. The project page is available at https://zhengxunzhi.github.io/sift4d/.]]></description>
     </item>
     <item>
-      <title>[PAPER] What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast</title>
-      <link>https://arxiv.org/abs/2612.40749</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.40749#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and student, measured before training, strongly predicts the student&apos;s performance after training. This shows that reflection contrast, rather than solution content, governs the effectiveness of OPSD, while single-context distillation remains capped by the teacher. Building on this, we propose Epistemic Contrastive Self-Distillation (EpiC), which contrasts a frozen model under deliberative and direct contexts to form a static target without reference solutions or verifiers. Within a unified optimization framework, we theoretically show that EpiC preserves strict convexity with a unique optimum beyond a single teacher, and that its closed-form target avoids iterative repulsive drift. Across 14 configurations spanning six models, three families, and four regimes, EpiC consistently improves over base models and outperforms standard OPSD, surpassing native thinking baselines on competition math in cross-mode distillation while generalizing across reasoning domains.]]></description>
+      <title>[PAPER] Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences</title>
+      <link>https://arxiv.org/abs/2612.32646</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.32646#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answer pairs. With it, we build EgoDays, a benchmark that follows five profiles for 28 days each and contains 1,000 questions. Experiments show that the best memory method reaches only 43.4% accuracy, versus 77.7% with the evidence frames given. Further analysis reveals that memory methods struggle to identify the right day among many similar ones, even when relevant evidence is retained. We hope EgoSandbox and EgoDays open a path toward assistants that remember not only what happens every day, but also what makes each day different.]]></description>
     </item>
     <item>
-      <title>[PAPER] Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work</title>
-      <link>https://arxiv.org/abs/2612.39025</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.39025#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI&apos;s reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achieves a 77.2 percent average pass rate and solves 51 of 60 tasks at least once in three attempts. Even rejected answers can reveal substantial information. On a household occupancy task, all seven audited submissions correctly identified at least 46 of 48 hours despite receiving zero credit. The data has not changed. The observer has.]]></description>
+      <title>[PAPER] BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</title>
+      <link>https://arxiv.org/abs/2612.40707</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.40707#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate 14 solver models across 30 benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy tasks where most models score above 81% and ranking reliability drops near zero. BenchSage instead achieves the highest task discrimination, split-half reliability, and LLM-judged validity. Inspecting solver trajectories on the BenchSage benchmarks further reveals where agents fail. On Coding, agents often stop as soon as existing tests pass, so their changes fail on edge cases or break existing functionality. On Scientific Discovery, scripts run cleanly, yet agents fail silently when they skip data cleaning or state conclusions that contradict their own output. We hope BenchSage makes it practical to build reliable benchmarks on demand and identify where agents fall short as they move into new domains.]]></description>
     </item>
     <item>
-      <title>[PAPER] CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows</title>
-      <link>https://arxiv.org/abs/2612.41332</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41332#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.]]></description>
+      <title>[REPO] AgentlyLabs/OpenFactory</title>
+      <link>https://github.com/AgentlyLabs/OpenFactory</link>
+      <guid isPermaLink="false">https://github.com/AgentlyLabs/OpenFactory#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.]]></description>
     </item>
     <item>
-      <title>[REPO] arezoumarita2-spec/ai-image-video-generators-no-filter</title>
-      <link>https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter</link>
-      <guid isPermaLink="false">https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com]]></description>
+      <title>[REPO] hawerjamon/gpt-pojia</title>
+      <link>https://github.com/hawerjamon/gpt-pojia</link>
+      <guid isPermaLink="false">https://github.com/hawerjamon/gpt-pojia#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。]]></description>
     </item>
     <item>
       <title>[REPO] context-dot-dev/blood-browser</title>
       <link>https://github.com/context-dot-dev/blood-browser</link>
-      <guid isPermaLink="false">https://github.com/context-dot-dev/blood-browser#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/context-dot-dev/blood-browser#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file]]></description>
-    </item>
-    <item>
-      <title>[REPO] User-fpj/-NSFW-AI-Image-Video-Generator</title>
-      <link>https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator</link>
-      <guid isPermaLink="false">https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/]]></description>
-    </item>
-    <item>
-      <title>[REPO] kekowalski/fireworks-ai-sdk</title>
-      <link>https://github.com/kekowalski/fireworks-ai-sdk</link>
-      <guid isPermaLink="false">https://github.com/kekowalski/fireworks-ai-sdk#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 For AI engineers building generative features, Fireworks AI SDK is the toolkit that runs and fine-tunes models on Fireworks&apos; inference platform.]]></description>
     </item>
     <item>
       <title>[REPO] yetone/alma</title>
       <link>https://github.com/yetone/alma</link>
-      <guid isPermaLink="false">https://github.com/yetone/alma#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/yetone/alma#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android]]></description>
     </item>
     <item>
-      <title>[REPO] erfanzar/inferrax</title>
-      <link>https://github.com/erfanzar/inferrax</link>
-      <guid isPermaLink="false">https://github.com/erfanzar/inferrax#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM]]></description>
+      <title>[REPO] zeeekh35k/deepseek-pojia</title>
+      <link>https://github.com/zeeekh35k/deepseek-pojia</link>
+      <guid isPermaLink="false">https://github.com/zeeekh35k/deepseek-pojia#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。]]></description>
     </item>
     <item>
-      <title>[REPO] gwevans/skills</title>
-      <link>https://github.com/gwevans/skills</link>
-      <guid isPermaLink="false">https://github.com/gwevans/skills#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Skills for coding agents]]></description>
+      <title>[REPO] Albert-Weasker/awesome-geo-benchmarks</title>
+      <link>https://github.com/Albert-Weasker/awesome-geo-benchmarks</link>
+      <guid isPermaLink="false">https://github.com/Albert-Weasker/awesome-geo-benchmarks#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 NiubiGEO Open AI Visibility Benchmark Dataset (2026): 75 SaaS &amp; AI brands, 2,092 ChatGPT/Perplexity answers, 14,473 cited URLs (JSON/CSV) + Open-Source &amp; Commercial GEO Tools Comparison.]]></description>
     </item>
     <item>
-      <title>[REPO] OnlyTerp/TerpPilot</title>
-      <link>https://github.com/OnlyTerp/TerpPilot</link>
-      <guid isPermaLink="false">https://github.com/OnlyTerp/TerpPilot#2026-12-28</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.]]></description>
+      <title>[REPO] garycaogan/gary-hometown-3d</title>
+      <link>https://github.com/garycaogan/gary-hometown-3d</link>
+      <guid isPermaLink="false">https://github.com/garycaogan/gary-hometown-3d#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 江南老家：46 秒一镜到底的老屋小院，全是 Blender 渲的；还有一套照着 AI 视频把里面的地方建成三维的做法。场景代码、镜头、调色、声音、导出 glTF 和云渲染指引都在里面]]></description>
+    </item>
+    <item>
+      <title>[REPO] Networkraclippers/AI-Image-Video-Generator</title>
+      <link>https://github.com/Networkraclippers/AI-Image-Video-Generator</link>
+      <guid isPermaLink="false">https://github.com/Networkraclippers/AI-Image-Video-Generator#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 AI-powered image generator for creating adult-oriented digital artwork. - https://top-nsfw-ai.pages.dev/ Customize prompts, explore artistic styles, and bring creative ideas to life.]]></description>
     </item>
   </channel>
 </rss>
