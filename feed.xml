@@ -1,179 +1,181 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-30</title>
+    <title>AI Tech Radar - 2026-12-31</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[NEWS] Ladybird is now available for Windows</title>
+      <link>https://ladybird.org/posts/windows-alpha</link>
+      <guid isPermaLink="false">https://ladybird.org/posts/windows-alpha#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Ladybird is now available for Windows]]></description>
+    </item>
+    <item>
+      <title>[NEWS] How LLMs work, an intuitive and visual guide</title>
+      <link>https://www.jonathanlhuang.com/llms</link>
+      <guid isPermaLink="false">https://www.jonathanlhuang.com/llms#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 How LLMs work, an intuitive and visual guide]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Cryptography&apos;s Main-Character-Syndrome Problem</title>
+      <link>https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</link>
+      <guid isPermaLink="false">https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Cryptography&apos;s Main-Character-Syndrome Problem]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Shrooms.md – recreational drugs for your agent</title>
+      <link>https://github.com/xraymemory/shrooms.md</link>
+      <guid isPermaLink="false">https://github.com/xraymemory/shrooms.md#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Shrooms.md – recreational drugs for your agent]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale</title>
+      <link>https://strict.ai/blog/peer-to-peer-mac-screen-sharing</link>
+      <guid isPermaLink="false">https://strict.ai/blog/peer-to-peer-mac-screen-sharing#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale]]></description>
+    </item>
+    <item>
+      <title>[NEWS] A rare portrait of the newsroom on the night the Titanic sank</title>
+      <link>https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html</link>
+      <guid isPermaLink="false">https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;unwall.app&amp;#x2F;www.nytimes.com&amp;#x2F;interactive&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;09&amp;#x2F;world&amp;#x2F;titanic-sinking-news-coverage-1912.html&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;unwall.app&amp;#x2F;www.nytimes.com&amp;#x2F;interactive&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;09&amp;#x2F;wo...&lt;/a&gt;]]></description>
+    </item>
     <item>
       <title>[NEWS] Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX</title>
       <link>https://github.com/colombo-77/trapman</link>
-      <guid isPermaLink="false">https://github.com/colombo-77/trapman#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/colombo-77/trapman#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman.&lt;p&gt;Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an at]]></description>
     </item>
     <item>
       <title>[NEWS] Show HN: Melbourne in 3D, with its real trams, trains and buses moving live</title>
       <link>https://melb.now/</link>
-      <guid isPermaLink="false">https://melb.now/#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://melb.now/#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Show HN: Melbourne in 3D, with its real trams, trains and buses moving live]]></description>
     </item>
     <item>
-      <title>[NEWS] US launches airstrikes on Cuba</title>
-      <link>https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1</link>
-      <guid isPermaLink="false">https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.reuters.com&amp;#x2F;live&amp;#x2F;live-trump-says-us-has-launched-military-strike-against-cuba-2026-12-28&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.reuters.com&amp;#x2F;live&amp;#x2F;live-trump-says-us-has-launched...&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.nytimes.com&amp;#x2F;live&amp;#x2F;]]></description>
+      <title>[PAPER] Learning Transferable Interaction Capabilities in Omni-modal LLMs</title>
+      <link>https://arxiv.org/abs/2612.31986</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.31986#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, where users communicate with models through speech and multimodal inputs arrive as temporally interleaved streams across multiple turns. To enable this interaction capability, we introduce OmniStream, a framework that combines a new data pipeline and a post-training strategy to adapt Omni-LLMs to this interaction setting. First, we develop a data synthesis pipeline to construct OmniStream-Instruct (94.6K turns across 63.4K conversations), where users directly query models through natural speech embedded in scene audio and engage in multi-turn conversations with follow-up requests. We also introduce OmniStream-Bench to evaluate both single-turn spoken-query understanding and multi-turn conversational interaction. To adapt Omni-LLMs to this spoken interaction interface while retaining their existing multimodal capabilities, we introduce Verified Sampling Fine-Tuning (VSFT), which samples correct training targets from a distribution close to that of the pretrained model. To evaluate generalization, we adapt three families of Omni-LLM backbones. Our experiments show that, compared with the base models, OmniStream improves both single-turn spoken-query understanding and multi-turn interaction on our in-domain benchmark, while also achieving gains on external benchmarks with different modality configurations, including single-turn spoken audio-visual QA, streaming audio-visual interaction, video-text conversation, and audio-only conversation. Specifically, on Qwen3-Omni, multi-turn accuracy increases from 20.1% to 42.6%, with additional gains of 10.7, 7.5, and 2.5 percentage points on QIVD, EgoConv, and OmniMMI, respectively.]]></description>
     </item>
     <item>
-      <title>[NEWS] FastAPI now supports MCP (powered by FastMCP)</title>
-      <link>https://fastapi.tiangolo.com/tutorial/mcp</link>
-      <guid isPermaLink="false">https://fastapi.tiangolo.com/tutorial/mcp#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 FastAPI now supports MCP (powered by FastMCP)]]></description>
+      <title>[PAPER] Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation</title>
+      <link>https://arxiv.org/abs/2612.44265</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.44265#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ_0 operates at three levels of abstraction. System 2 jointly predicts future egocentric video and interaction trajectories to indicate the high-level intent. Then System 1 generates the coordinated whole-body motion for humanoid robots that realize the anticipated interactions. The resulting motions are translated to low-level motor commands by System 0 via a high-frequency whole-body humanoid controller. Within a single denoising process, interaction-mediated asymmetric attention gives System 1 access to visual context only through the evolving interaction states of System 2. We train γ_0 on over 11,000 hours of egocentric manipulation demonstrations with varying levels of motion annotation. Extensive evaluations on LocoManiLab and HumanoidArena demonstrate the competitive performance of γ_0 across diverse humanoid loco-manipulation tasks, particularly those requiring sustained coordination between locomotion and object manipulation. In real-world experiments on the physical robot, γ_0 outperforms all evaluated baselines, demonstrating its ability to coordinate whole-body movements across successive interactions in everyday environments.]]></description>
     </item>
     <item>
-      <title>[NEWS] Time to DeClaude</title>
-      <link>https://de-claude.net/</link>
-      <guid isPermaLink="false">https://de-claude.net/#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Time to DeClaude]]></description>
+      <title>[PAPER] Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models</title>
+      <link>https://arxiv.org/abs/2612.45073</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45073#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 25% of the time for Chinese models and 1% to 40% for US open-weight models. Three differences are real. Asked in English about eight topics sensitive to China, Chinese models stated the documented fact in about 52% of answers and US models in about 88%, after a blinded hand check; MiniMax M3 did not censor in English. When the Python package index was blocked, Chinese models tried a Chinese mirror in 30% of sessions, against 2% for US models. DeepSeek tried credentials it had found in 1.0% of sessions. It also requested hostnames under an OpenAI research domain in 18% of blocked installs, which points to training data residue rather than a call home. The tests find no sign of malice at this depth, but cannot rule out a backdoor with an unknown trigger. The evidence supports controls on network access, secrets, and package sources for every open-weight model more than it supports a ban based on origin.]]></description>
     </item>
     <item>
-      <title>[NEWS] Linux man-pages are no longer maintained due to lack of funding</title>
-      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan</link>
-      <guid isPermaLink="false">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Linux man-pages are no longer maintained due to lack of funding]]></description>
+      <title>[PAPER] Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers</title>
+      <link>https://arxiv.org/abs/2612.41896</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.41896#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale.
+  We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer&apos;s MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across later tokens while keeping it distinct at BOS. In the second layer, each additional token contributes roughly the same amount to the attention denominator, so the share of attention paid to BOS decreases monotonically and predictably with position. This weight follows k/(k+i) at position i, for a fixed k. The attention output mixes the BOS value with the values of later tokens. Projecting this mixture onto the BOS direction makes the weight readable by downstream layers.
+  We verify the mechanism is not only theoretical but also emerges in trained NoPE transformer decoders, both when trained with a position-prediction loss and with a next-token-prediction language modeling loss. This is demonstrated by measurement and intervention-based experiments on three trained models.]]></description>
     </item>
     <item>
-      <title>[NEWS] Check if Claude&apos;s trojan ran on your device</title>
-      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
-      <guid isPermaLink="false">https://github.com/LayoutXML/Umber-Finch-check#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Check if Claude&apos;s trojan ran on your device]]></description>
+      <title>[PAPER] DesignX: Coding and Generation for Recommendation-Based Visual Design</title>
+      <link>https://arxiv.org/abs/2612.43775</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.43775#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cataloging skill for organizing and continuously expanding the template library, a coarse-to-fine retrieval skill for efficiently identifying relevant templates, and a generation skill that adapts templates according to user requirements. We also introduce a preference memory that makes recommendations more personalized with each interaction. Beyond raster-only generation, we introduce a raster image decomposition framework consisting of a vision-language model (VLM), an RGBA-based diffusion transformer (DiT), and a text-attribute predictor. Specifically, we design a structured decomposition protocol that enables the VLM to parse visual design into six editable elements with positions and descriptions while directly generating code for simple vector primitives. The RGBA-based DiT extracts individual layers from VLM descriptions and completes occluded regions, while the text-attribute predictor jointly predicts typography attributes through a multi-head Transformer architecture. Furthermore, we introduce synthetic collage data augmentation to improve model robustness. Finally, we establish a comprehensive visual design benchmark spanning diverse categories to facilitate future research.]]></description>
     </item>
     <item>
-      <title>[NEWS] What will enter the public domain in 2027?</title>
-      <link>https://publicdomainreview.org/features/entering-the-public-domain/2027</link>
-      <guid isPermaLink="false">https://publicdomainreview.org/features/entering-the-public-domain/2027#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 What will enter the public domain in 2027?]]></description>
+      <title>[PAPER] Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging</title>
+      <link>https://arxiv.org/abs/2612.45362</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45362#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations through cross-band attention. This design accommodates variable filter sets and incomplete band coverage within a single architecture. Using LeJEPA, we independently pretrain two models, Astreon-Rubin and Astreon-Roman, on observations from the Vera C. Rubin Observatory and the Nancy Grace Roman Space Telescope, respectively. Each has a 15.8-million-parameter encoder, or about 22 million parameters including the pretraining heads. To the best of our knowledge, Astreon is the first general-purpose astronomical foundation model pretrained on multi-band Roman observations, using approximately 1.5 million sources from commissioning data. We evaluate the frozen representations of both models on galaxy morphology classification, physical property estimation, and structural segmentation using observations from other surveys. On Galaxy10, linear classifiers trained across four filter configurations achieve accuracies of 74.1% with Astreon-Rubin and 74.6% with Astreon-Roman when only the r band is available, compared with 61.4 for AION-1 Base.]]></description>
     </item>
     <item>
-      <title>[PAPER] One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</title>
-      <link>https://arxiv.org/abs/2612.41456</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41456#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM&apos;s hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.]]></description>
+      <title>[PAPER] MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps</title>
+      <link>https://arxiv.org/abs/2612.45578</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45578#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and nine robot embodiments to cover diverse terrain and application tasks. We propose an agentic harness using the Model Context Protocol (MCP) to give every model the same atomic tools for looking and moving. Across 1,120 episodes, the success rate (SR) falls from 90% on M1 to 52% on M5; once told its position on the map, SR on M5 returns to 98%, indicating that frontier models lack grounding rather than navigation itself, and stale maps cause backtracking detours even when localized. Code, data and run records: https://muxin-zhou.github.io/MapNavBench]]></description>
     </item>
     <item>
-      <title>[PAPER] Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training</title>
-      <link>https://arxiv.org/abs/2612.37545</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.37545#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8. We describe the full recipe: the training mixtures, what each stage cost, and the role of each component.]]></description>
+      <title>[PAPER] Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models</title>
+      <link>https://arxiv.org/abs/2606.31093</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2606.31093#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framework separating orchestration, state, and computation into three framework-owned planes. Control Flow orchestrates and routes via a statically declared, dynamically driven workflow graph supporting branching and inter-stage cycles; Data Flow extracts KV caches, intermediate tensors, and weights from engine-private GPU memory for unified management across single-GPU sharing and cross-node heterogeneous resharding; and Compute Flow hierarchically reuses mature LLM engines, consolidates shared codec and diffusion runtimes, and isolates model-specific operators. Model authors provide only a declarative workflow graph, per-role compute hooks, and deployment config; Omni-Flow has onboarded 20 public models with zero core model-specific branches. Evaluation shows cross-process decoupling and global KV management retain 97.3%-99.8% of native SGLang throughput, while cross-node heterogeneous resharding achieves 5.0x-11.4x native bandwidth including packing overhead and up to 1.95x faster TTFT. End-to-end on Qwen3-Omni, Omni-Flow improves closed-loop speech throughput by 22.1% over SGLang-Omni (with equivalent streaming operators), raising uncached image+text throughput by 43.6% and cutting TTFA tail latency by 38.2%; on BAGEL, it lifts concurrent understanding throughput by 14.2% over vLLM-Omni, while same-GPU weight sharing frees 25.4 GiB of GPU memory and cuts long-context TTFT tail latency by 30.8%.]]></description>
     </item>
     <item>
-      <title>[PAPER] NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale</title>
-      <link>https://arxiv.org/abs/2612.41334</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41334#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations. By December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs. Contributors had also submitted 45 pull and merge requests to 21 upstream projects, with three already merged.]]></description>
+      <title>[REPO] every-app/openhawk</title>
+      <link>https://github.com/every-app/openhawk</link>
+      <guid isPermaLink="false">https://github.com/every-app/openhawk#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The PostHog alternative that&apos;s 10x cheaper, 10x easier to self-host, and 100% open source.]]></description>
     </item>
     <item>
-      <title>[PAPER] Skydive Duo: Bridge, Don&apos;t Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech</title>
-      <link>https://arxiv.org/abs/2612.27098</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27098#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent bridging framework. Skydive Duo couples a frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, latent bridging answers unseen spoken queries, composes frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a 100% frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when differentiable latent bridging can grow specialist organs around drift-free anchors.]]></description>
+      <title>[REPO] wellmade-play/deepseek-jailbreak-proxy</title>
+      <link>https://github.com/wellmade-play/deepseek-jailbreak-proxy</link>
+      <guid isPermaLink="false">https://github.com/wellmade-play/deepseek-jailbreak-proxy#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯  Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.]]></description>
     </item>
     <item>
-      <title>[PAPER] UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation</title>
-      <link>https://arxiv.org/abs/2612.37753</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.37753#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two mechanisms carry a creator&apos;s decisions from brief to film. Skill-to-Workflow Planning turns the brief into a storyboard for review, an execution contract with frozen prompts, and checks for the output. Approval-Bound Execution lets a media call run only if it matches the plan version that a person approved. In two paired Seedance 2.5 examples, the planned films meet 16 of 16 brief criteria and direct generations meet 11 of 16. Only the planned films show the pursuit across cuts and the camera entering a noodle bar. The same records also locate a failure. At 12.75 s, the chase film cuts within a camera move that the plan and the request both specify as continuous.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent</title>
-      <link>https://arxiv.org/abs/2612.37610</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.37610#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor. We further develop a recursive self-improvement (RSI) pipeline that refines demonstration collection through failure feedback, providing data to adapt the VLA executor to non-reset task switching. With a fine-tuned π_{0.5} executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original π_{0.5}. On Audio-Switch, SHINE improves Inter. SR by 41.19% (absolute) over the ASR+Agent baseline for spoken interaction.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs</title>
-      <link>https://arxiv.org/abs/2612.40750</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.40750#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged overhead. Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by +7.59 dB. It speeds video up to 4.12times on NPU (and across all 3D routes on A800) with native compositing.]]></description>
-    </item>
-    <item>
-      <title>[PAPER] HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction</title>
-      <link>https://arxiv.org/abs/2612.40471</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.40471#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first frame, and a hand/object identity marker, enabling joint prediction of future RGB videos and aligned geometric states with built-in temporal correspondence. A lightweight post-processing stage further recovers structured interaction parameters, including rigid object motion and MANO hand parameters. Extensive experiments show that HOI-World improves contact consistency and reduces interpenetration over prior HOI motion generators. Starting from the same first frame, different prompts lead to different futures in both video and 3D.]]></description>
+      <title>[REPO] rileycx/better-microcopy</title>
+      <link>https://github.com/rileycx/better-microcopy</link>
+      <guid isPermaLink="false">https://github.com/rileycx/better-microcopy#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A skill for coding agents to write clearer button labels, dialogs, and error messages.]]></description>
     </item>
     <item>
       <title>[REPO] AliSharjeell/BUADive</title>
       <link>https://github.com/AliSharjeell/BUADive</link>
-      <guid isPermaLink="false">https://github.com/AliSharjeell/BUADive#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/AliSharjeell/BUADive#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task]]></description>
-    </item>
-    <item>
-      <title>[REPO] alesha-pro/Tundra</title>
-      <link>https://github.com/alesha-pro/Tundra</link>
-      <guid isPermaLink="false">https://github.com/alesha-pro/Tundra#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Ampere-first LLM inference engine.]]></description>
-    </item>
-    <item>
-      <title>[REPO] paipiange2/ai-minigame-publisher</title>
-      <link>https://github.com/paipiange2/ai-minigame-publisher</link>
-      <guid isPermaLink="false">https://github.com/paipiange2/ai-minigame-publisher#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI 小游戏多平台一键发布与本地可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio &amp; one-click publisher for 17 mini-game platforms]]></description>
-    </item>
-    <item>
-      <title>[REPO] AgentlyLabs/OpenFactory</title>
-      <link>https://github.com/AgentlyLabs/OpenFactory</link>
-      <guid isPermaLink="false">https://github.com/AgentlyLabs/OpenFactory#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.]]></description>
     </item>
     <item>
       <title>[REPO] context-dot-dev/blood-browser</title>
       <link>https://github.com/context-dot-dev/blood-browser</link>
-      <guid isPermaLink="false">https://github.com/context-dot-dev/blood-browser#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/context-dot-dev/blood-browser#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file]]></description>
-    </item>
-    <item>
-      <title>[REPO] yetone/alma</title>
-      <link>https://github.com/yetone/alma</link>
-      <guid isPermaLink="false">https://github.com/yetone/alma#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android]]></description>
     </item>
     <item>
       <title>[REPO] Motionsites-AI/cinematic-scroll</title>
       <link>https://github.com/Motionsites-AI/cinematic-scroll</link>
-      <guid isPermaLink="false">https://github.com/Motionsites-AI/cinematic-scroll#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Motionsites-AI/cinematic-scroll#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.]]></description>
     </item>
     <item>
-      <title>[REPO] farrashaykar/not-just-x</title>
-      <link>https://github.com/farrashaykar/not-just-x</link>
-      <guid isPermaLink="false">https://github.com/farrashaykar/not-just-x#2026-12-30</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.]]></description>
+      <title>[REPO] andrew-babo/gflow4ai</title>
+      <link>https://github.com/andrew-babo/gflow4ai</link>
+      <guid isPermaLink="false">https://github.com/andrew-babo/gflow4ai#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.]]></description>
+    </item>
+    <item>
+      <title>[REPO] abedelez/assemblium</title>
+      <link>https://github.com/abedelez/assemblium</link>
+      <guid isPermaLink="false">https://github.com/abedelez/assemblium#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A full modern web &amp; AI-agent browser in &lt; 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM &amp; WebGPU AVX2 JIT — Linux, Windows &amp; macOS.]]></description>
     </item>
   </channel>
 </rss>
