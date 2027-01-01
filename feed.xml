@@ -1,180 +1,178 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2026-12-31</title>
+    <title>AI Tech Radar - 2027-01-01</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[NEWS] Honest errors or fraud? AI audits of scientific papers raise host of questions</title>
+      <link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
+      <guid isPermaLink="false">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Honest errors or fraud? AI audits of scientific papers raise host of questions]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Claude Sift Beacon Evidence</title>
+      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+      <guid isPermaLink="false">https://github.com/DavidBellamy/claude-sift-beacon-evidence#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;DavidRBellamy&amp;#x2F;status&amp;#x2F;2138458339247833340&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;DavidRBellamy&amp;#x2F;status&amp;#x2F;2138458339247833340&lt;/a&gt;&lt;p&gt;&lt;i&gt;Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain&lt;/i&gt;:&lt;p&gt;&lt;]]></description>
+    </item>
+    <item>
+      <title>[NEWS] ChatGPT Desktop uploads local code with training and analytics off</title>
+      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
+      <guid isPermaLink="false">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;openai&amp;#x2F;codex&amp;#x2F;issues&amp;#x2F;71902&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;openai&amp;#x2F;codex&amp;#x2F;issues&amp;#x2F;71902&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;thsottiaux&amp;#x2F;status&amp;#x2F;2138705110570336332&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Ask HN: Good Alternatives to Claude?</title>
+      <link>https://news.ycombinator.com/item?id=51139409</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51139409#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 OK, after recent events, I guess I&amp;#x27;m going to deClaude. Unfortunate, as I &lt;i&gt;really&lt;/i&gt; liked Opus 5.5 in the first month or two when it came out, but it&amp;#x27;s now borderline unusable; it makes too many weird changes on its own, for &amp;quot;safety&amp;quot; or just for the sake of what it considers ]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]</title>
+      <link>https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf</link>
+      <guid isPermaLink="false">https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record</title>
+      <link>https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record</link>
+      <guid isPermaLink="false">https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record]]></description>
+    </item>
     <item>
       <title>[NEWS] Ladybird is now available for Windows</title>
       <link>https://ladybird.org/posts/windows-alpha</link>
-      <guid isPermaLink="false">https://ladybird.org/posts/windows-alpha#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://ladybird.org/posts/windows-alpha#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Ladybird is now available for Windows]]></description>
     </item>
     <item>
       <title>[NEWS] How LLMs work, an intuitive and visual guide</title>
       <link>https://www.jonathanlhuang.com/llms</link>
-      <guid isPermaLink="false">https://www.jonathanlhuang.com/llms#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://www.jonathanlhuang.com/llms#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 How LLMs work, an intuitive and visual guide]]></description>
     </item>
     <item>
-      <title>[NEWS] Cryptography&apos;s Main-Character-Syndrome Problem</title>
-      <link>https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</link>
-      <guid isPermaLink="false">https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Cryptography&apos;s Main-Character-Syndrome Problem]]></description>
+      <title>[PAPER] OpenVLA: An Open-Source Vision-Language-Action Model</title>
+      <link>https://proceedings.mlr.press/v270/kim25c.html</link>
+      <guid isPermaLink="false">https://proceedings.mlr.press/v270/kim25c.html#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust, generalizable policies for visuomotor control. Yet, widespread adoption of VLAs for robotics has been challenging as 1) existing VLAs are largely closed and inaccessible to the public, and 2) prior w]]></description>
     </item>
     <item>
-      <title>[NEWS] Shrooms.md – recreational drugs for your agent</title>
-      <link>https://github.com/xraymemory/shrooms.md</link>
-      <guid isPermaLink="false">https://github.com/xraymemory/shrooms.md#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Shrooms.md – recreational drugs for your agent]]></description>
+      <title>[PAPER] KAN: Kolmogorov-Arnold Networks</title>
+      <link>https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html</link>
+      <guid isPermaLink="false">https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Inspired by the Kolmogorov-Arnold representation theorem, we propose Kolmogorov-Arnold Networks (KANs) as promising alternatives to Multi-Layer Perceptrons (MLPs). While MLPs have fixed activation functions on nodes (&quot;neurons&quot;), KANs have learnable activation functions on edges (&quot;weights&quot;). KANs have no linear weights at all -- every weight parameter is replaced by a univariate function parametrized as a spline. We show that this seemingly simple change makes KANs outperform MLPs in terms of acc]]></description>
     </item>
     <item>
-      <title>[NEWS] Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale</title>
-      <link>https://strict.ai/blog/peer-to-peer-mac-screen-sharing</link>
-      <guid isPermaLink="false">https://strict.ai/blog/peer-to-peer-mac-screen-sharing#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale]]></description>
+      <title>[PAPER] YOLOv12: Attention-Centric Real-Time Object Detectors</title>
+      <link>https://doi.org/10.52202/085713-2627</link>
+      <guid isPermaLink="false">https://doi.org/10.52202/085713-2627#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Enhancing the network architecture of the YOLO framework has been crucial for a long time, but has focused on CNN-based improvements despite the proven superiority of attention mechanisms in modeling capabilities. This is because attention-based models cannot match the speed of CNN-based models. This paper proposes an attention-centric YOLO framework, namely YOLOv12, that matches the speed of previous CNN-based ones while harnessing the performance benefits of attention mechanisms. YOLOv12 surpa]]></description>
     </item>
     <item>
-      <title>[NEWS] A rare portrait of the newsroom on the night the Titanic sank</title>
-      <link>https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html</link>
-      <guid isPermaLink="false">https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;unwall.app&amp;#x2F;www.nytimes.com&amp;#x2F;interactive&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;09&amp;#x2F;world&amp;#x2F;titanic-sinking-news-coverage-1912.html&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;unwall.app&amp;#x2F;www.nytimes.com&amp;#x2F;interactive&amp;#x2F;2026&amp;#x2F;12&amp;#x2F;09&amp;#x2F;wo...&lt;/a&gt;]]></description>
+      <title>[PAPER] π₀: A Vision-Language-Action Flow Model for General Robot Control</title>
+      <link>https://doi.org/10.15607/rss.2025.xxi.010</link>
+      <guid isPermaLink="false">https://doi.org/10.15607/rss.2025.xxi.010#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Robot learning holds tremendous promise to unlock the full potential of flexible, general, and dexterous robot systems, as well as to address some of the deepest questions in artificial intelligence. However, bringing robot learning to the level of generality required for effective real-world systems faces major obstacles in terms of data, generalization, and robustness. In this paper, we discuss how generalist robot policies (i.e., robot foundation models) can address these challenges, and how ]]></description>
     </item>
     <item>
-      <title>[NEWS] Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX</title>
-      <link>https://github.com/colombo-77/trapman</link>
-      <guid isPermaLink="false">https://github.com/colombo-77/trapman#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman.&lt;p&gt;Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an at]]></description>
+      <title>[PAPER] Wan: Open and Advanced Large-Scale Video Generative Models</title>
+      <link>http://arxiv.org/abs/2503.20314</link>
+      <guid isPermaLink="false">http://arxiv.org/abs/2503.20314#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 This report presents Wan, a comprehensive and open suite of video foundation models designed to push the boundaries of video generation. Built upon the mainstream diffusion transformer paradigm, Wan achieves significant advancements in generative capabilities through a series of innovations, including our novel VAE, scalable pre-training strategies, large-scale data curation, and automated evaluation metrics. These contributions collectively enhance the model&apos;s performance and versatility. Speci]]></description>
     </item>
     <item>
-      <title>[NEWS] Show HN: Melbourne in 3D, with its real trams, trains and buses moving live</title>
-      <link>https://melb.now/</link>
-      <guid isPermaLink="false">https://melb.now/#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Show HN: Melbourne in 3D, with its real trams, trains and buses moving live]]></description>
+      <title>[PAPER] DAPO: An Open-Source LLM Reinforcement Learning System at Scale</title>
+      <link>https://doi.org/10.52202/085713-3775</link>
+      <guid isPermaLink="false">https://doi.org/10.52202/085713-3775#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Inference scaling empowers LLMs with unprecedented reasoning ability, with reinforcement learning as the core technique to elicit complex reasoning. However, key technical details of state-of-the-art reasoning LLMs are concealed (such as in OpenAI o1 blog and DeepSeek R1 technical report), thus the community still struggles to reproduce their RL training results. We propose the $\textbf{D}$ecoupled Clip and $\textbf{D}$ynamic s$\textbf{A}$mpling $\textbf{P}$olicy $\textbf{O}$ptimization ($\textb]]></description>
     </item>
     <item>
-      <title>[PAPER] Learning Transferable Interaction Capabilities in Omni-modal LLMs</title>
-      <link>https://arxiv.org/abs/2612.31986</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31986#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, where users communicate with models through speech and multimodal inputs arrive as temporally interleaved streams across multiple turns. To enable this interaction capability, we introduce OmniStream, a framework that combines a new data pipeline and a post-training strategy to adapt Omni-LLMs to this interaction setting. First, we develop a data synthesis pipeline to construct OmniStream-Instruct (94.6K turns across 63.4K conversations), where users directly query models through natural speech embedded in scene audio and engage in multi-turn conversations with follow-up requests. We also introduce OmniStream-Bench to evaluate both single-turn spoken-query understanding and multi-turn conversational interaction. To adapt Omni-LLMs to this spoken interaction interface while retaining their existing multimodal capabilities, we introduce Verified Sampling Fine-Tuning (VSFT), which samples correct training targets from a distribution close to that of the pretrained model. To evaluate generalization, we adapt three families of Omni-LLM backbones. Our experiments show that, compared with the base models, OmniStream improves both single-turn spoken-query understanding and multi-turn interaction on our in-domain benchmark, while also achieving gains on external benchmarks with different modality configurations, including single-turn spoken audio-visual QA, streaming audio-visual interaction, video-text conversation, and audio-only conversation. Specifically, on Qwen3-Omni, multi-turn accuracy increases from 20.1% to 42.6%, with additional gains of 10.7, 7.5, and 2.5 percentage points on QIVD, EgoConv, and OmniMMI, respectively.]]></description>
+      <title>[PAPER] LLaVA-OneVision: Easy Visual Task Transfer</title>
+      <link>https://openreview.net/pdf?id=zKv8qULV6n</link>
+      <guid isPermaLink="false">https://openreview.net/pdf?id=zKv8qULV6n#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 We present LLaVA-OneVision, a family of open large multimodal models (LMMs) developed by consolidating our insights into data, models, and visual representations in the LLaVA-NeXT blog series. Our experimental results demonstrate that LLaVA-OneVision is the first single model that can simultaneously push the performance boundaries of open LMMs in three important computer vision scenarios: single-image, multi-image, and video scenarios. Importantly, the design of LLaVA-OneVision allows strong tra]]></description>
     </item>
     <item>
-      <title>[PAPER] Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation</title>
-      <link>https://arxiv.org/abs/2612.44265</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.44265#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ_0 operates at three levels of abstraction. System 2 jointly predicts future egocentric video and interaction trajectories to indicate the high-level intent. Then System 1 generates the coordinated whole-body motion for humanoid robots that realize the anticipated interactions. The resulting motions are translated to low-level motor commands by System 0 via a high-frequency whole-body humanoid controller. Within a single denoising process, interaction-mediated asymmetric attention gives System 1 access to visual context only through the evolving interaction states of System 2. We train γ_0 on over 11,000 hours of egocentric manipulation demonstrations with varying levels of motion annotation. Extensive evaluations on LocoManiLab and HumanoidArena demonstrate the competitive performance of γ_0 across diverse humanoid loco-manipulation tasks, particularly those requiring sustained coordination between locomotion and object manipulation. In real-world experiments on the physical robot, γ_0 outperforms all evaluated baselines, demonstrating its ability to coordinate whole-body movements across successive interactions in everyday environments.]]></description>
+      <title>[PAPER] Generative AI at Work</title>
+      <link>https://doi.org/10.1093/qje/qjae044</link>
+      <guid isPermaLink="false">https://doi.org/10.1093/qje/qjae044#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 We study the staggered introduction of a generative AI–based conversational assistant using data from 5,172 customer-support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers. The effects vary significantly across different agents. Less experienced and lower-skilled workers improve both the speed and quality of their output, while the most experienced and highest-skilled workers]]></description>
     </item>
     <item>
-      <title>[PAPER] Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models</title>
-      <link>https://arxiv.org/abs/2612.45073</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45073#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 25% of the time for Chinese models and 1% to 40% for US open-weight models. Three differences are real. Asked in English about eight topics sensitive to China, Chinese models stated the documented fact in about 52% of answers and US models in about 88%, after a blinded hand check; MiniMax M3 did not censor in English. When the Python package index was blocked, Chinese models tried a Chinese mirror in 30% of sessions, against 2% for US models. DeepSeek tried credentials it had found in 1.0% of sessions. It also requested hostnames under an OpenAI research domain in 18% of blocked installs, which points to training data residue rather than a call home. The tests find no sign of malice at this depth, but cannot rule out a backdoor with an unknown trigger. The evidence supports controls on network access, secrets, and package sources for every open-weight model more than it supports a ban based on origin.]]></description>
+      <title>[REPO] DeadInternetStudios/wet-pixels</title>
+      <link>https://github.com/DeadInternetStudios/wet-pixels</link>
+      <guid isPermaLink="false">https://github.com/DeadInternetStudios/wet-pixels#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.]]></description>
     </item>
     <item>
-      <title>[PAPER] Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers</title>
-      <link>https://arxiv.org/abs/2612.41896</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41896#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale.
-  We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer&apos;s MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across later tokens while keeping it distinct at BOS. In the second layer, each additional token contributes roughly the same amount to the attention denominator, so the share of attention paid to BOS decreases monotonically and predictably with position. This weight follows k/(k+i) at position i, for a fixed k. The attention output mixes the BOS value with the values of later tokens. Projecting this mixture onto the BOS direction makes the weight readable by downstream layers.
-  We verify the mechanism is not only theoretical but also emerges in trained NoPE transformer decoders, both when trained with a position-prediction loss and with a next-token-prediction language modeling loss. This is demonstrated by measurement and intervention-based experiments on three trained models.]]></description>
+      <title>[REPO] colombo-77/Trapman</title>
+      <link>https://github.com/colombo-77/Trapman</link>
+      <guid isPermaLink="false">https://github.com/colombo-77/Trapman#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Endless honeypot maze for AI attack agents]]></description>
     </item>
     <item>
-      <title>[PAPER] DesignX: Coding and Generation for Recommendation-Based Visual Design</title>
-      <link>https://arxiv.org/abs/2612.43775</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.43775#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cataloging skill for organizing and continuously expanding the template library, a coarse-to-fine retrieval skill for efficiently identifying relevant templates, and a generation skill that adapts templates according to user requirements. We also introduce a preference memory that makes recommendations more personalized with each interaction. Beyond raster-only generation, we introduce a raster image decomposition framework consisting of a vision-language model (VLM), an RGBA-based diffusion transformer (DiT), and a text-attribute predictor. Specifically, we design a structured decomposition protocol that enables the VLM to parse visual design into six editable elements with positions and descriptions while directly generating code for simple vector primitives. The RGBA-based DiT extracts individual layers from VLM descriptions and completes occluded regions, while the text-attribute predictor jointly predicts typography attributes through a multi-head Transformer architecture. Furthermore, we introduce synthetic collage data augmentation to improve model robustness. Finally, we establish a comprehensive visual design benchmark spanning diverse categories to facilitate future research.]]></description>
+      <title>[REPO] anomalyco/bleed</title>
+      <link>https://github.com/anomalyco/bleed</link>
+      <guid isPermaLink="false">https://github.com/anomalyco/bleed#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.]]></description>
     </item>
     <item>
-      <title>[PAPER] Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging</title>
-      <link>https://arxiv.org/abs/2612.45362</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45362#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations through cross-band attention. This design accommodates variable filter sets and incomplete band coverage within a single architecture. Using LeJEPA, we independently pretrain two models, Astreon-Rubin and Astreon-Roman, on observations from the Vera C. Rubin Observatory and the Nancy Grace Roman Space Telescope, respectively. Each has a 15.8-million-parameter encoder, or about 22 million parameters including the pretraining heads. To the best of our knowledge, Astreon is the first general-purpose astronomical foundation model pretrained on multi-band Roman observations, using approximately 1.5 million sources from commissioning data. We evaluate the frozen representations of both models on galaxy morphology classification, physical property estimation, and structural segmentation using observations from other surveys. On Galaxy10, linear classifiers trained across four filter configurations achieve accuracies of 74.1% with Astreon-Rubin and 74.6% with Astreon-Roman when only the r band is available, compared with 61.4 for AION-1 Base.]]></description>
+      <title>[REPO] lusor-ai/blood-phone</title>
+      <link>https://github.com/lusor-ai/blood-phone</link>
+      <guid isPermaLink="false">https://github.com/lusor-ai/blood-phone#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.]]></description>
     </item>
     <item>
-      <title>[PAPER] MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps</title>
-      <link>https://arxiv.org/abs/2612.45578</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.45578#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and nine robot embodiments to cover diverse terrain and application tasks. We propose an agentic harness using the Model Context Protocol (MCP) to give every model the same atomic tools for looking and moving. Across 1,120 episodes, the success rate (SR) falls from 90% on M1 to 52% on M5; once told its position on the map, SR on M5 returns to 98%, indicating that frontier models lack grounding rather than navigation itself, and stale maps cause backtracking detours even when localized. Code, data and run records: https://muxin-zhou.github.io/MapNavBench]]></description>
+      <title>[REPO] farrashaykar/not-just-x</title>
+      <link>https://github.com/farrashaykar/not-just-x</link>
+      <guid isPermaLink="false">https://github.com/farrashaykar/not-just-x#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.]]></description>
     </item>
     <item>
-      <title>[PAPER] Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models</title>
-      <link>https://arxiv.org/abs/2606.31093</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2606.31093#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framework separating orchestration, state, and computation into three framework-owned planes. Control Flow orchestrates and routes via a statically declared, dynamically driven workflow graph supporting branching and inter-stage cycles; Data Flow extracts KV caches, intermediate tensors, and weights from engine-private GPU memory for unified management across single-GPU sharing and cross-node heterogeneous resharding; and Compute Flow hierarchically reuses mature LLM engines, consolidates shared codec and diffusion runtimes, and isolates model-specific operators. Model authors provide only a declarative workflow graph, per-role compute hooks, and deployment config; Omni-Flow has onboarded 20 public models with zero core model-specific branches. Evaluation shows cross-process decoupling and global KV management retain 97.3%-99.8% of native SGLang throughput, while cross-node heterogeneous resharding achieves 5.0x-11.4x native bandwidth including packing overhead and up to 1.95x faster TTFT. End-to-end on Qwen3-Omni, Omni-Flow improves closed-loop speech throughput by 22.1% over SGLang-Omni (with equivalent streaming operators), raising uncached image+text throughput by 43.6% and cutting TTFA tail latency by 38.2%; on BAGEL, it lifts concurrent understanding throughput by 14.2% over vLLM-Omni, while same-GPU weight sharing frees 25.4 GiB of GPU memory and cuts long-context TTFT tail latency by 30.8%.]]></description>
+      <title>[REPO] frankchu91/elemental-agent-skills</title>
+      <link>https://github.com/frankchu91/elemental-agent-skills</link>
+      <guid isPermaLink="false">https://github.com/frankchu91/elemental-agent-skills#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / Codex compatible.]]></description>
     </item>
     <item>
-      <title>[REPO] every-app/openhawk</title>
-      <link>https://github.com/every-app/openhawk</link>
-      <guid isPermaLink="false">https://github.com/every-app/openhawk#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The PostHog alternative that&apos;s 10x cheaper, 10x easier to self-host, and 100% open source.]]></description>
-    </item>
-    <item>
-      <title>[REPO] wellmade-play/deepseek-jailbreak-proxy</title>
-      <link>https://github.com/wellmade-play/deepseek-jailbreak-proxy</link>
-      <guid isPermaLink="false">https://github.com/wellmade-play/deepseek-jailbreak-proxy#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯  Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.]]></description>
-    </item>
-    <item>
-      <title>[REPO] rileycx/better-microcopy</title>
-      <link>https://github.com/rileycx/better-microcopy</link>
-      <guid isPermaLink="false">https://github.com/rileycx/better-microcopy#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 A skill for coding agents to write clearer button labels, dialogs, and error messages.]]></description>
-    </item>
-    <item>
-      <title>[REPO] AliSharjeell/BUADive</title>
-      <link>https://github.com/AliSharjeell/BUADive</link>
-      <guid isPermaLink="false">https://github.com/AliSharjeell/BUADive#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task]]></description>
-    </item>
-    <item>
-      <title>[REPO] context-dot-dev/blood-browser</title>
-      <link>https://github.com/context-dot-dev/blood-browser</link>
-      <guid isPermaLink="false">https://github.com/context-dot-dev/blood-browser#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file]]></description>
-    </item>
-    <item>
-      <title>[REPO] Motionsites-AI/cinematic-scroll</title>
-      <link>https://github.com/Motionsites-AI/cinematic-scroll</link>
-      <guid isPermaLink="false">https://github.com/Motionsites-AI/cinematic-scroll#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.]]></description>
-    </item>
-    <item>
-      <title>[REPO] andrew-babo/gflow4ai</title>
-      <link>https://github.com/andrew-babo/gflow4ai</link>
-      <guid isPermaLink="false">https://github.com/andrew-babo/gflow4ai#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.]]></description>
+      <title>[REPO] paipiange2/easygame</title>
+      <link>https://github.com/paipiange2/easygame</link>
+      <guid isPermaLink="false">https://github.com/paipiange2/easygame#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio &amp; one-click publisher for 17 platforms]]></description>
     </item>
     <item>
       <title>[REPO] abedelez/assemblium</title>
       <link>https://github.com/abedelez/assemblium</link>
-      <guid isPermaLink="false">https://github.com/abedelez/assemblium#2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/abedelez/assemblium#2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 A full modern web &amp; AI-agent browser in &lt; 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM &amp; WebGPU AVX2 JIT — Linux, Windows &amp; macOS.]]></description>
     </item>
   </channel>
