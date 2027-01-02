@@ -1,179 +1,180 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2027-01-01</title>
+    <title>AI Tech Radar - 2027-01-02</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[NEWS] Ask HN: What tools are you using to avoid AI lock in?</title>
+      <link>https://news.ycombinator.com/item?id=51147014</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51147014#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 If 2026 has taught us anything, it&amp;#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&amp;#x27;s recent fall from grace people are also re-learning that relying on a single vendo]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Detecting speech without AI in just 18 KiB of C</title>
+      <link>https://arxiv.org/abs/2612.49265</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49265#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Detecting speech without AI in just 18 KiB of C]]></description>
+    </item>
+    <item>
+      <title>[NEWS] localhost has automatic subdomains</title>
+      <link>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost</link>
+      <guid isPermaLink="false">https://charemza.name/blog/posts/development/tips/subdomains-of-localhost#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 localhost has automatic subdomains]]></description>
+    </item>
+    <item>
+      <title>[NEWS] The frustrations of Show HN in the AI age</title>
+      <link>https://timjansen.id/p/feed/post/21</link>
+      <guid isPermaLink="false">https://timjansen.id/p/feed/post/21#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The frustrations of Show HN in the AI age]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Newer Claude seems more willing to implement user tracking</title>
+      <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
+      <guid isPermaLink="false">https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Newer Claude seems more willing to implement user tracking]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Ask HN: What career will you switch to when AI replaces developers?</title>
+      <link>https://news.ycombinator.com/item?id=51146328</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51146328#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Last time I posted this, 11
+months ago: https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=46796779]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Public Domain Day 2027 in Literature</title>
+      <link>https://standardebooks.org/blog/public-domain-day-2027</link>
+      <guid isPermaLink="false">https://standardebooks.org/blog/public-domain-day-2027#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Public Domain Day 2027 in Literature]]></description>
+    </item>
     <item>
       <title>[NEWS] Honest errors or fraud? AI audits of scientific papers raise host of questions</title>
       <link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
-      <guid isPermaLink="false">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Honest errors or fraud? AI audits of scientific papers raise host of questions]]></description>
     </item>
     <item>
-      <title>[NEWS] Claude Sift Beacon Evidence</title>
-      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
-      <guid isPermaLink="false">https://github.com/DavidBellamy/claude-sift-beacon-evidence#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;DavidRBellamy&amp;#x2F;status&amp;#x2F;2138458339247833340&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;DavidRBellamy&amp;#x2F;status&amp;#x2F;2138458339247833340&lt;/a&gt;&lt;p&gt;&lt;i&gt;Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain&lt;/i&gt;:&lt;p&gt;&lt;]]></description>
-    </item>
-    <item>
-      <title>[NEWS] ChatGPT Desktop uploads local code with training and analytics off</title>
-      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
-      <guid isPermaLink="false">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;openai&amp;#x2F;codex&amp;#x2F;issues&amp;#x2F;71902&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;github.com&amp;#x2F;openai&amp;#x2F;codex&amp;#x2F;issues&amp;#x2F;71902&lt;/a&gt;&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;thsottiaux&amp;#x2F;status&amp;#x2F;2138705110570336332&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F]]></description>
-    </item>
-    <item>
-      <title>[NEWS] Ask HN: Good Alternatives to Claude?</title>
-      <link>https://news.ycombinator.com/item?id=51139409</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51139409#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 OK, after recent events, I guess I&amp;#x27;m going to deClaude. Unfortunate, as I &lt;i&gt;really&lt;/i&gt; liked Opus 5.5 in the first month or two when it came out, but it&amp;#x27;s now borderline unusable; it makes too many weird changes on its own, for &amp;quot;safety&amp;quot; or just for the sake of what it considers ]]></description>
-    </item>
-    <item>
-      <title>[NEWS] Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]</title>
-      <link>https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf</link>
-      <guid isPermaLink="false">https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]]]></description>
-    </item>
-    <item>
-      <title>[NEWS] Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record</title>
-      <link>https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record</link>
-      <guid isPermaLink="false">https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record]]></description>
-    </item>
-    <item>
-      <title>[NEWS] Ladybird is now available for Windows</title>
-      <link>https://ladybird.org/posts/windows-alpha</link>
-      <guid isPermaLink="false">https://ladybird.org/posts/windows-alpha#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Ladybird is now available for Windows]]></description>
-    </item>
-    <item>
-      <title>[NEWS] How LLMs work, an intuitive and visual guide</title>
-      <link>https://www.jonathanlhuang.com/llms</link>
-      <guid isPermaLink="false">https://www.jonathanlhuang.com/llms#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 How LLMs work, an intuitive and visual guide]]></description>
-    </item>
-    <item>
-      <title>[PAPER] OpenVLA: An Open-Source Vision-Language-Action Model</title>
-      <link>https://proceedings.mlr.press/v270/kim25c.html</link>
-      <guid isPermaLink="false">https://proceedings.mlr.press/v270/kim25c.html#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust, generalizable policies for visuomotor control. Yet, widespread adoption of VLAs for robotics has been challenging as 1) existing VLAs are largely closed and inaccessible to the public, and 2) prior w]]></description>
-    </item>
-    <item>
-      <title>[PAPER] KAN: Kolmogorov-Arnold Networks</title>
-      <link>https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html</link>
-      <guid isPermaLink="false">https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Inspired by the Kolmogorov-Arnold representation theorem, we propose Kolmogorov-Arnold Networks (KANs) as promising alternatives to Multi-Layer Perceptrons (MLPs). While MLPs have fixed activation functions on nodes (&quot;neurons&quot;), KANs have learnable activation functions on edges (&quot;weights&quot;). KANs have no linear weights at all -- every weight parameter is replaced by a univariate function parametrized as a spline. We show that this seemingly simple change makes KANs outperform MLPs in terms of acc]]></description>
-    </item>
-    <item>
-      <title>[PAPER] YOLOv12: Attention-Centric Real-Time Object Detectors</title>
-      <link>https://doi.org/10.52202/085713-2627</link>
-      <guid isPermaLink="false">https://doi.org/10.52202/085713-2627#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Enhancing the network architecture of the YOLO framework has been crucial for a long time, but has focused on CNN-based improvements despite the proven superiority of attention mechanisms in modeling capabilities. This is because attention-based models cannot match the speed of CNN-based models. This paper proposes an attention-centric YOLO framework, namely YOLOv12, that matches the speed of previous CNN-based ones while harnessing the performance benefits of attention mechanisms. YOLOv12 surpa]]></description>
-    </item>
-    <item>
-      <title>[PAPER] π₀: A Vision-Language-Action Flow Model for General Robot Control</title>
-      <link>https://doi.org/10.15607/rss.2025.xxi.010</link>
-      <guid isPermaLink="false">https://doi.org/10.15607/rss.2025.xxi.010#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Robot learning holds tremendous promise to unlock the full potential of flexible, general, and dexterous robot systems, as well as to address some of the deepest questions in artificial intelligence. However, bringing robot learning to the level of generality required for effective real-world systems faces major obstacles in terms of data, generalization, and robustness. In this paper, we discuss how generalist robot policies (i.e., robot foundation models) can address these challenges, and how ]]></description>
-    </item>
-    <item>
-      <title>[PAPER] Wan: Open and Advanced Large-Scale Video Generative Models</title>
-      <link>http://arxiv.org/abs/2503.20314</link>
-      <guid isPermaLink="false">http://arxiv.org/abs/2503.20314#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 This report presents Wan, a comprehensive and open suite of video foundation models designed to push the boundaries of video generation. Built upon the mainstream diffusion transformer paradigm, Wan achieves significant advancements in generative capabilities through a series of innovations, including our novel VAE, scalable pre-training strategies, large-scale data curation, and automated evaluation metrics. These contributions collectively enhance the model&apos;s performance and versatility. Speci]]></description>
-    </item>
-    <item>
-      <title>[PAPER] DAPO: An Open-Source LLM Reinforcement Learning System at Scale</title>
-      <link>https://doi.org/10.52202/085713-3775</link>
-      <guid isPermaLink="false">https://doi.org/10.52202/085713-3775#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Inference scaling empowers LLMs with unprecedented reasoning ability, with reinforcement learning as the core technique to elicit complex reasoning. However, key technical details of state-of-the-art reasoning LLMs are concealed (such as in OpenAI o1 blog and DeepSeek R1 technical report), thus the community still struggles to reproduce their RL training results. We propose the $\textbf{D}$ecoupled Clip and $\textbf{D}$ynamic s$\textbf{A}$mpling $\textbf{P}$olicy $\textbf{O}$ptimization ($\textb]]></description>
-    </item>
-    <item>
-      <title>[PAPER] LLaVA-OneVision: Easy Visual Task Transfer</title>
-      <link>https://openreview.net/pdf?id=zKv8qULV6n</link>
-      <guid isPermaLink="false">https://openreview.net/pdf?id=zKv8qULV6n#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 We present LLaVA-OneVision, a family of open large multimodal models (LMMs) developed by consolidating our insights into data, models, and visual representations in the LLaVA-NeXT blog series. Our experimental results demonstrate that LLaVA-OneVision is the first single model that can simultaneously push the performance boundaries of open LMMs in three important computer vision scenarios: single-image, multi-image, and video scenarios. Importantly, the design of LLaVA-OneVision allows strong tra]]></description>
+      <title>[PAPER] AI Tools in Society: Impacts on Cognitive Offloading and the Future of Critical Thinking</title>
+      <link>https://doi.org/10.3390/soc15010006</link>
+      <guid isPermaLink="false">https://doi.org/10.3390/soc15010006#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 The proliferation of artificial intelligence (AI) tools has transformed numerous aspects of daily life, yet its impact on critical thinking remains underexplored. This study investigates the relationship between AI tool usage and critical thinking skills, focusing on cognitive offloading as a mediating factor. Utilising a mixed-method approach, we conducted surveys and in-depth interviews with 666 participants across diverse age groups and educational backgrounds. Quantitative data were analysed]]></description>
     </item>
     <item>
       <title>[PAPER] Generative AI at Work</title>
       <link>https://doi.org/10.1093/qje/qjae044</link>
-      <guid isPermaLink="false">https://doi.org/10.1093/qje/qjae044#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1093/qje/qjae044#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 We study the staggered introduction of a generative AI–based conversational assistant using data from 5,172 customer-support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers. The effects vary significantly across different agents. Less experienced and lower-skilled workers improve both the speed and quality of their output, while the most experienced and highest-skilled workers]]></description>
+    </item>
+    <item>
+      <title>[PAPER] SkyCUA: Towards Real-Time Computer-Use Agents</title>
+      <link>https://arxiv.org/abs/2612.48821</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.48821#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher&apos;s pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.]]></description>
+    </item>
+    <item>
+      <title>[PAPER] OpenVLA: An Open-Source Vision-Language-Action Model</title>
+      <link>https://proceedings.mlr.press/v270/kim25c.html</link>
+      <guid isPermaLink="false">https://proceedings.mlr.press/v270/kim25c.html#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust, generalizable policies for visuomotor control. Yet, widespread adoption of VLAs for robotics has been challenging as 1) existing VLAs are largely closed and inaccessible to the public, and 2) prior w]]></description>
+    </item>
+    <item>
+      <title>[PAPER] YOLOv12: Attention-Centric Real-Time Object Detectors</title>
+      <link>https://doi.org/10.52202/085713-2627</link>
+      <guid isPermaLink="false">https://doi.org/10.52202/085713-2627#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Enhancing the network architecture of the YOLO framework has been crucial for a long time, but has focused on CNN-based improvements despite the proven superiority of attention mechanisms in modeling capabilities. This is because attention-based models cannot match the speed of CNN-based models. This paper proposes an attention-centric YOLO framework, namely YOLOv12, that matches the speed of previous CNN-based ones while harnessing the performance benefits of attention mechanisms. YOLOv12 surpa]]></description>
+    </item>
+    <item>
+      <title>[PAPER] Mastering diverse control tasks through world models</title>
+      <link>https://doi.org/10.1038/s41586-025-08744-2</link>
+      <guid isPermaLink="false">https://doi.org/10.1038/s41586-025-08744-2#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Developing a general algorithm that learns to solve tasks across a wide range of applications has been a fundamental challenge in artificial intelligence. Although current reinforcement-learning algorithms can be readily applied to tasks similar to what they have been developed for, configuring them for new application domains requires substantial human expertise and experimentation1,2. Here we present the third generation of Dreamer, a general algorithm that outperforms specialized methods acro]]></description>
+    </item>
+    <item>
+      <title>[PAPER] π₀: A Vision-Language-Action Flow Model for General Robot Control</title>
+      <link>https://doi.org/10.15607/rss.2025.xxi.010</link>
+      <guid isPermaLink="false">https://doi.org/10.15607/rss.2025.xxi.010#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Robot learning holds tremendous promise to unlock the full potential of flexible, general, and dexterous robot systems, as well as to address some of the deepest questions in artificial intelligence. However, bringing robot learning to the level of generality required for effective real-world systems faces major obstacles in terms of data, generalization, and robustness. In this paper, we discuss how generalist robot policies (i.e., robot foundation models) can address these challenges, and how ]]></description>
+    </item>
+    <item>
+      <title>[PAPER] The rise and potential of large language model based agents: a survey</title>
+      <link>https://doi.org/10.1007/s11432-024-4222-0</link>
+      <guid isPermaLink="false">https://doi.org/10.1007/s11432-024-4222-0#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[]]></description>
+    </item>
+    <item>
+      <title>[REPO] toyxyz/Anime-Character-AI-Guide</title>
+      <link>https://github.com/toyxyz/Anime-Character-AI-Guide</link>
+      <guid isPermaLink="false">https://github.com/toyxyz/Anime-Character-AI-Guide#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.]]></description>
+    </item>
+    <item>
+      <title>[REPO] tuzuminami/symplect3d</title>
+      <link>https://github.com/tuzuminami/symplect3d</link>
+      <guid isPermaLink="false">https://github.com/tuzuminami/symplect3d#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust (portable CPU + vendor-neutral wgpu), with AI-first architecture and documentation.]]></description>
+    </item>
+    <item>
+      <title>[REPO] sunmodza/picgrep</title>
+      <link>https://github.com/sunmodza/picgrep</link>
+      <guid isPermaLink="false">https://github.com/sunmodza/picgrep#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Grep for local images in Rust — search by objects, layout, OCR &amp; CLIP for terminals and AI agents.]]></description>
+    </item>
+    <item>
+      <title>[REPO] KinGao294/voicedive</title>
+      <link>https://github.com/KinGao294/voicedive</link>
+      <guid isPermaLink="false">https://github.com/KinGao294/voicedive#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your Mac, all AI agents, WeChat &amp; Feishu for pennies/hr.]]></description>
+    </item>
+    <item>
+      <title>[REPO] Sstobo/bloodlathe</title>
+      <link>https://github.com/Sstobo/bloodlathe</link>
+      <guid isPermaLink="false">https://github.com/Sstobo/bloodlathe#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.]]></description>
+    </item>
+    <item>
+      <title>[REPO] ZDisket/Tambora</title>
+      <link>https://github.com/ZDisket/Tambora</link>
+      <guid isPermaLink="false">https://github.com/ZDisket/Tambora#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray tracing with AI denoising.]]></description>
     </item>
     <item>
       <title>[REPO] DeadInternetStudios/wet-pixels</title>
       <link>https://github.com/DeadInternetStudios/wet-pixels</link>
-      <guid isPermaLink="false">https://github.com/DeadInternetStudios/wet-pixels#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/DeadInternetStudios/wet-pixels#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.]]></description>
     </item>
     <item>
       <title>[REPO] colombo-77/Trapman</title>
       <link>https://github.com/colombo-77/Trapman</link>
-      <guid isPermaLink="false">https://github.com/colombo-77/Trapman#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/colombo-77/Trapman#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Endless honeypot maze for AI attack agents]]></description>
-    </item>
-    <item>
-      <title>[REPO] anomalyco/bleed</title>
-      <link>https://github.com/anomalyco/bleed</link>
-      <guid isPermaLink="false">https://github.com/anomalyco/bleed#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.]]></description>
-    </item>
-    <item>
-      <title>[REPO] lusor-ai/blood-phone</title>
-      <link>https://github.com/lusor-ai/blood-phone</link>
-      <guid isPermaLink="false">https://github.com/lusor-ai/blood-phone#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.]]></description>
-    </item>
-    <item>
-      <title>[REPO] farrashaykar/not-just-x</title>
-      <link>https://github.com/farrashaykar/not-just-x</link>
-      <guid isPermaLink="false">https://github.com/farrashaykar/not-just-x#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.]]></description>
-    </item>
-    <item>
-      <title>[REPO] frankchu91/elemental-agent-skills</title>
-      <link>https://github.com/frankchu91/elemental-agent-skills</link>
-      <guid isPermaLink="false">https://github.com/frankchu91/elemental-agent-skills#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / Codex compatible.]]></description>
-    </item>
-    <item>
-      <title>[REPO] paipiange2/easygame</title>
-      <link>https://github.com/paipiange2/easygame</link>
-      <guid isPermaLink="false">https://github.com/paipiange2/easygame#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio &amp; one-click publisher for 17 platforms]]></description>
-    </item>
-    <item>
-      <title>[REPO] abedelez/assemblium</title>
-      <link>https://github.com/abedelez/assemblium</link>
-      <guid isPermaLink="false">https://github.com/abedelez/assemblium#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 A full modern web &amp; AI-agent browser in &lt; 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM &amp; WebGPU AVX2 JIT — Linux, Windows &amp; macOS.]]></description>
     </item>
   </channel>
 </rss>

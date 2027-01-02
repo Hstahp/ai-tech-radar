@@ -1,151 +1,151 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>AI Tech Radar - 2027-01-01</title>
+    <title>AI Tech Radar - 2027-01-02</title>
     <link>https://ai-tech-radar.pages.dev</link>
     <description>Radar công nghệ &amp; điểm tin AI thông minh dành cho lập trình viên</description>
     <language>vi</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://ai-tech-radar.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>[REPO] yetone/alma</title>
-      <link>https://github.com/yetone/alma</link>
-      <guid isPermaLink="false">https://github.com/yetone/alma#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android]]></description>
-    </item>
     <item>
       <title>[REPO] context-dot-dev/blood-browser</title>
       <link>https://github.com/context-dot-dev/blood-browser</link>
-      <guid isPermaLink="false">https://github.com/context-dot-dev/blood-browser#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/context-dot-dev/blood-browser#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file]]></description>
+    </item>
+    <item>
+      <title>[REPO] yetone/alma</title>
+      <link>https://github.com/yetone/alma</link>
+      <guid isPermaLink="false">https://github.com/yetone/alma#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android]]></description>
     </item>
     <item>
       <title>[PAPER] 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</title>
       <link>https://arxiv.org/abs/2612.41291</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41291#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.41291#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.]]></description>
     </item>
     <item>
-      <title>[REPO] OnlyTerp/TerpPilot</title>
-      <link>https://github.com/OnlyTerp/TerpPilot</link>
-      <guid isPermaLink="false">https://github.com/OnlyTerp/TerpPilot#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.]]></description>
+      <title>[REPO] DeadInternetStudios/wet-pixels</title>
+      <link>https://github.com/DeadInternetStudios/wet-pixels</link>
+      <guid isPermaLink="false">https://github.com/DeadInternetStudios/wet-pixels#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.]]></description>
+    </item>
+    <item>
+      <title>[REPO] colombo-77/Trapman</title>
+      <link>https://github.com/colombo-77/Trapman</link>
+      <guid isPermaLink="false">https://github.com/colombo-77/Trapman#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Endless honeypot maze for AI attack agents]]></description>
     </item>
     <item>
       <title>[REPO] AliSharjeell/BUADive</title>
       <link>https://github.com/AliSharjeell/BUADive</link>
-      <guid isPermaLink="false">https://github.com/AliSharjeell/BUADive#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/AliSharjeell/BUADive#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task]]></description>
     </item>
     <item>
       <title>[REPO] AgentlyLabs/OpenFactory</title>
       <link>https://github.com/AgentlyLabs/OpenFactory</link>
-      <guid isPermaLink="false">https://github.com/AgentlyLabs/OpenFactory#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/AgentlyLabs/OpenFactory#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.]]></description>
-    </item>
-    <item>
-      <title>[REPO] zeeekh35k/deepseek-pojia</title>
-      <link>https://github.com/zeeekh35k/deepseek-pojia</link>
-      <guid isPermaLink="false">https://github.com/zeeekh35k/deepseek-pojia#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。]]></description>
     </item>
     <item>
       <title>[REPO] gwevans/skills</title>
       <link>https://github.com/gwevans/skills</link>
-      <guid isPermaLink="false">https://github.com/gwevans/skills#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/gwevans/skills#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Skills for coding agents]]></description>
-    </item>
-    <item>
-      <title>[REPO] ConnorAILaurent/PawMuse</title>
-      <link>https://github.com/ConnorAILaurent/PawMuse</link>
-      <guid isPermaLink="false">https://github.com/ConnorAILaurent/PawMuse#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows &amp; Web]]></description>
     </item>
     <item>
       <title>[REPO] farrashaykar/not-just-x</title>
       <link>https://github.com/farrashaykar/not-just-x</link>
-      <guid isPermaLink="false">https://github.com/farrashaykar/not-just-x#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/farrashaykar/not-just-x#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.]]></description>
     </item>
     <item>
-      <title>[REPO] erfanzar/inferrax</title>
-      <link>https://github.com/erfanzar/inferrax</link>
-      <guid isPermaLink="false">https://github.com/erfanzar/inferrax#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM]]></description>
+      <title>[REPO] OnlyTerp/TerpPilot</title>
+      <link>https://github.com/OnlyTerp/TerpPilot</link>
+      <guid isPermaLink="false">https://github.com/OnlyTerp/TerpPilot#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.]]></description>
     </item>
     <item>
-      <title>[PAPER] RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
-      <link>https://arxiv.org/abs/2612.41450</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.41450#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&apos;s agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness&apos;s held-out score minus the initial harness&apos;s held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/]]></description>
+      <title>[PAPER] Generative AI at Work</title>
+      <link>https://doi.org/10.1093/qje/qjae044</link>
+      <guid isPermaLink="false">https://doi.org/10.1093/qje/qjae044#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 We study the staggered introduction of a generative AI–based conversational assistant using data from 5,172 customer-support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers. The effects vary significantly across different agents. Less experienced and lower-skilled workers improve both the speed and quality of their output, while the most experienced and highest-skilled workers]]></description>
     </item>
     <item>
       <title>[REPO] Motionsites-AI/cinematic-scroll</title>
       <link>https://github.com/Motionsites-AI/cinematic-scroll</link>
-      <guid isPermaLink="false">https://github.com/Motionsites-AI/cinematic-scroll#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/Motionsites-AI/cinematic-scroll#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.]]></description>
     </item>
     <item>
       <title>[REPO] abedelez/assemblium</title>
       <link>https://github.com/abedelez/assemblium</link>
-      <guid isPermaLink="false">https://github.com/abedelez/assemblium#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/abedelez/assemblium#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 A full modern web &amp; AI-agent browser in &lt; 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM &amp; WebGPU AVX2 JIT — Linux, Windows &amp; macOS.]]></description>
+    </item>
+    <item>
+      <title>[PAPER] OpenVLA: An Open-Source Vision-Language-Action Model</title>
+      <link>https://proceedings.mlr.press/v270/kim25c.html</link>
+      <guid isPermaLink="false">https://proceedings.mlr.press/v270/kim25c.html#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust, generalizable policies for visuomotor control. Yet, widespread adoption of VLAs for robotics has been challenging as 1) existing VLAs are largely closed and inaccessible to the public, and 2) prior w]]></description>
+    </item>
+    <item>
+      <title>[PAPER] YOLOv12: Attention-Centric Real-Time Object Detectors</title>
+      <link>https://doi.org/10.52202/085713-2627</link>
+      <guid isPermaLink="false">https://doi.org/10.52202/085713-2627#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Enhancing the network architecture of the YOLO framework has been crucial for a long time, but has focused on CNN-based improvements despite the proven superiority of attention mechanisms in modeling capabilities. This is because attention-based models cannot match the speed of CNN-based models. This paper proposes an attention-centric YOLO framework, namely YOLOv12, that matches the speed of previous CNN-based ones while harnessing the performance benefits of attention mechanisms. YOLOv12 surpa]]></description>
+    </item>
+    <item>
+      <title>[PAPER] π₀: A Vision-Language-Action Flow Model for General Robot Control</title>
+      <link>https://doi.org/10.15607/rss.2025.xxi.010</link>
+      <guid isPermaLink="false">https://doi.org/10.15607/rss.2025.xxi.010#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Robot learning holds tremendous promise to unlock the full potential of flexible, general, and dexterous robot systems, as well as to address some of the deepest questions in artificial intelligence. However, bringing robot learning to the level of generality required for effective real-world systems faces major obstacles in terms of data, generalization, and robustness. In this paper, we discuss how generalist robot policies (i.e., robot foundation models) can address these challenges, and how ]]></description>
+    </item>
+    <item>
+      <title>[NEWS] Honest errors or fraud? AI audits of scientific papers raise host of questions</title>
+      <link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
+      <guid isPermaLink="false">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[🎯 Honest errors or fraud? AI audits of scientific papers raise host of questions]]></description>
     </item>
     <item>
       <title>[NEWS] Ladybird is now available for Windows</title>
       <link>https://ladybird.org/posts/windows-alpha</link>
-      <guid isPermaLink="false">https://ladybird.org/posts/windows-alpha#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://ladybird.org/posts/windows-alpha#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 Ladybird is now available for Windows]]></description>
     </item>
     <item>
       <title>[NEWS] How LLMs work, an intuitive and visual guide</title>
       <link>https://www.jonathanlhuang.com/llms</link>
-      <guid isPermaLink="false">https://www.jonathanlhuang.com/llms#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://www.jonathanlhuang.com/llms#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 How LLMs work, an intuitive and visual guide]]></description>
     </item>
     <item>
       <title>[NEWS] Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX</title>
       <link>https://github.com/colombo-77/trapman</link>
-      <guid isPermaLink="false">https://github.com/colombo-77/trapman#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://github.com/colombo-77/trapman#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
       <description><![CDATA[🎯 So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman.&lt;p&gt;Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an at]]></description>
-    </item>
-    <item>
-      <title>[NEWS] Show HN: Melbourne in 3D, with its real trams, trains and buses moving live</title>
-      <link>https://melb.now/</link>
-      <guid isPermaLink="false">https://melb.now/#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Show HN: Melbourne in 3D, with its real trams, trains and buses moving live]]></description>
-    </item>
-    <item>
-      <title>[NEWS] Linux man-pages are no longer maintained due to lack of funding</title>
-      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan</link>
-      <guid isPermaLink="false">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Linux man-pages are no longer maintained due to lack of funding]]></description>
-    </item>
-    <item>
-      <title>[NEWS] Check if Claude&apos;s trojan ran on your device</title>
-      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
-      <guid isPermaLink="false">https://github.com/LayoutXML/Umber-Finch-check#2027-01-01</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description><![CDATA[🎯 Check if Claude&apos;s trojan ran on your device]]></description>
     </item>
   </channel>
 </rss>

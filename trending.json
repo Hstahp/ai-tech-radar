@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T00:01:06.202Z",
+  "generated_at": "2027-01-02T00:01:10.674Z",
   "window_days": 7,
-  "from_date": "2026-12-25",
-  "digest_date": "2027-01-01",
+  "from_date": "2026-12-26",
+  "digest_date": "2027-01-02",
   "items_count": 7,
   "items": [
     {
@@ -10,7 +10,7 @@
       "title": "Qwen3 Technical Report",
       "url": "http://arxiv.org/abs/2505.09388",
       "category": "paper",
-      "delta": 3416,
+      "delta": 3690,
       "stars": 0
     },
     {
@@ -18,7 +18,7 @@
       "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
       "url": "https://doi.org/10.1038/s41586-025-09422-z",
       "category": "paper",
-      "delta": 2360,
+      "delta": 2498,
       "stars": 0
     },
     {
@@ -26,7 +26,7 @@
       "title": "Qwen3-VL Technical Report",
       "url": "http://arxiv.org/abs/2511.21631",
       "category": "paper",
-      "delta": 1892,
+      "delta": 1956,
       "stars": 0
     },
     {
@@ -34,7 +34,7 @@
       "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
       "url": "https://doi.org/10.1145/3703155",
       "category": "paper",
-      "delta": 1600,
+      "delta": 1704,
       "stars": 0
     },
     {
@@ -42,7 +42,7 @@
       "title": "Qwen2.5-VL Technical Report",
       "url": "http://arxiv.org/abs/2502.13923",
       "category": "paper",
-      "delta": 1318,
+      "delta": 1390,
       "stars": 0
     },
     {
@@ -50,7 +50,7 @@
       "title": "SAM 2: Segment Anything in Images and Videos",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/45c1f6a8cbf2da59ebf2c802b4f742cd-Abstract-Conference.html",
       "category": "paper",
-      "delta": 1278,
+      "delta": 1320,
       "stars": 0
     },
     {
@@ -58,7 +58,7 @@
       "title": "A Survey of Large Language Models",
       "url": "https://doi.org/10.1007/s11704-026-60308-3",
       "category": "paper",
-      "delta": 1162,
+      "delta": 1206,
       "stars": 0
     }
   ]
